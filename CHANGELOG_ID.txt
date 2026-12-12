@@ -1,0 +1,501 @@
+━━━━━━━━━━━━━━━━━━━━
+ANDROID DEBLOATER: CHANGELOG LENGKAP
+oleh GsmXteaM • Termux • Root + Shizuku
+━━━━━━━━━━━━━━━━━━━━
+
+Matikan aplikasi bawaan yang tidak pernah kamu pakai. Di perangkat
+non-root semuanya berjalan lewat Shizuku: aplikasi sistem hanya
+dinonaktifkan dan bisa dihidupkan lagi kapan saja dari Restore, dan
+aplikasi sponsor non-sistem bisa di-uninstall beserta datanya untuk
+mengosongkan penyimpanan, dengan label yang jelas sebelum kamu
+konfirmasi. Di perangkat root, script mendeteksi root secara otomatis
+dan membuka menu hapus permanen.
+
+📖 CARA MEMBACA DAFTARNYA
+• 🟢 SAFE: aman dimatikan, fungsi inti HP tetap berjalan
+• 🟡 CAUTION: bisa dimatikan, tapi ada fitur yang berhenti; baca dulu, ketik DISABLE untuk konfirmasi
+• 🔴 BLOCKED / LOCKED: tidak pernah disentuh, mematikannya bisa merusak HP
+• [uninstall + delete data]: bukan aplikasi sistem, dihapus diam-diam beserta datanya setelah kamu ketik UNINSTALL
+• [disable only]: aplikasi sistem, hanya dimatikan, Restore bisa mengembalikannya
+• [blocked]: dikunci demi keamananmu
+
+📊 RINGKASAN VERSI
+• v1.0: awal ColorOS, disable yang bisa dibatalkan, daftar SAFE / CAUTION / BLOCKED, scan, preview, restore
+• v1.1: multi-brand, 485 SAFE, 343 CAUTION, 145 LOCKED, 973 aplikasi, kategori, pencarian, keep list, fondasi preset, health check
+• v1.2: nama aplikasi asli untuk semua, checklist lebih pintar mulai dari kosong, 464 SAFE, 364 CAUTION, 145 LOCKED, 973 aplikasi, 10 fitur baru, 11 peningkatan UI, tema pertama
+• v1.3: lebih banyak brand, bahasa Inggris dan Indonesia, teks besar, kartu hasil, 685 SAFE, 644 CAUTION, 209 LOCKED, 1.538 aplikasi, 39 tema
+• v1.4: bahasa Korea, Jepang, dan Mandarin, Verizon, manager dan game booster ke CAUTION, UI imut dan tampan, 635 SAFE, 700 CAUTION, 236 LOCKED, 1.571 aplikasi, 75 tema
+• v1.5: 740 aplikasi baru, bloatware ROM region, uninstall diam-diam dengan label, daftar scan lengkap, 917 SAFE, 1.083 CAUTION, 311 LOCKED, 2.311 aplikasi, 75 tema, 5 bahasa
+• v1.6: Root Mode, satu script untuk perangkat root dan non-root, deteksi backend otomatis
+• v1.7: menu hapus permanen (Root), pasang ulang dari backup, menu reboot 5 mode, sinkronisasi bahasa penuh untuk menu baru
+
+━━━━━━━━━━━━━━━━━━━━
+🚀 v1.0: AWAL MULA (ColorOS)
+━━━━━━━━━━━━━━━━━━━━
+
+✨ Fitur
+• Rilis pertama: script Python untuk OPPO ColorOS, dijalankan di Termux dengan izin Shizuku
+• Dibuat untuk satu tugas: mematikan bloatware sistem dengan aman, tanpa bootloop setelah restart
+• Alur menu: siapkan Shizuku, scan paket, matikan SAFE, matikan CAUTION, restore, daftar yang dimatikan
+• Scan dulu: lihat aplikasi terdaftar mana yang benar-benar terpasang di HP-mu sebelum mengubah apa pun
+• Preview bernomor dengan nama aplikasi dan alasannya, supaya kamu tahu fungsi tiap aplikasi sebelum mencentangnya
+• Pengecualian: hilangkan centang apa pun yang ingin kamu pertahankan, hanya aplikasi tercentang yang dimatikan
+• Setiap aplikasi yang dimatikan dicatat, supaya Restore bisa menghidupkannya lagi nanti
+• Hanya paket terpasang yang terdaftar yang disentuh; aplikasi tidak dikenal tidak pernah disentuh
+
+🛡️ Keamanan
+• Metode yang bisa dibatalkan saja: aplikasi dinonaktifkan untuk pengguna (pm disable-user), tidak pernah di-uninstall
+• Tidak perlu root, tidak menghapus file sistem
+• Tiga daftar sejak hari pertama: SAFE, CAUTION, dan BLOCKED
+• BLOCKED mencakup bagian kritis saat boot: launcher, dialer, SMS, keyboard, inti keamanan/izin, telefoni, updater OTA, Play Services, Play Store, WebView, Google Messages, TalkBack
+• Proteksi aplikasi default: launcher, keyboard, dialer, aplikasi SMS, dan browser yang sedang kamu pakai dilindungi
+• Proteksi aplikasi terakhir: script tidak akan mematikan satu-satunya browser, galeri, file manager, kamera, keyboard, launcher, dialer, atau aplikasi SMS milikmu
+• CAUTION perlu mengetik DISABLE, jadi tidak bisa terjadi tanpa sengaja
+• Catatan ColorOS: kalau perintah gagal, aktifkan "Disable permission monitoring" di Opsi pengembang
+
+🎨 UI
+• Menu terminal bahasa Inggris sederhana, penanda ASCII yang tetap sejajar di font Termux
+• Bagian SAFE / CAUTION / BLOCKED yang jelas dengan jumlahnya
+
+━━━━━━━━━━━━━━━━━━━━
+📱 v1.1: MULTI-BRAND
+━━━━━━━━━━━━━━━━━━━━
+
+📱 Brand & paket
+• Tidak lagi khusus ColorOS: OPPO, OnePlus, Realme, Xiaomi, Samsung, Vivo, iQOO, Infinix, Tecno, itel, Google Pixel, ASUS ROG Phone, Black Shark, dan Red Magic
+• Semua versi ColorOS didukung, termasuk paket OPPO lama
+• Bloatware Google ditambahkan: aplikasi Google opsional SAFE, aplikasi Google utama/fitur CAUTION, Play Services / Play Store / WebView / Messages / TalkBack BLOCKED
+• Aplikasi Microsoft dan preload sponsor ditambahkan
+• Sapuan iklan, analitik, dan telemetri ditambahkan di semua brand
+• Sapuan paket lama untuk HP lama dari brand yang sama
+• Google Developer Verifier, Key Verifier, dan SafetyCore di SAFE; varian verifier Samsung SAFE, Samsung Auto Blocker / Device Security CAUTION
+• Daftar: 485 SAFE • 343 CAUTION • 145 LOCKED (973 aplikasi)
+
+✨ Fitur
+• Deteksi brand + ROM otomatis: brand, nama ROM, dan versinya dideteksi untukmu (MIUI vs HyperOS, One UI, Funtouch vs OriginOS, dan lainnya); label umum ditampilkan alih-alih menebak saat versinya tidak diketahui
+• Filter brand: hanya brand-mu plus preload Google/partner yang ditampilkan, brand lain tetap tersembunyi
+• Kategori: Ads & Analytics, Google Extras, Social & Partner Preloads, Microsoft & Sponsors, Financing (hanya yang sudah lunas), OEM Extras
+• Cari berdasarkan nama paket, matikan berdasarkan kategori
+• Peringatan ketergantungan: aplikasi yang terkait notifikasi push, pembayaran, akun, atau personalisasi memperingatkanmu dulu
+• Keep list dan pembelajaran pengecualian: aplikasi yang terus kamu hilangkan centangnya diingat
+• Restore selektif, restore berdasarkan sesi, titik restore otomatis, undo sesi terakhir
+• Health check, deteksi pengaktifan ulang OTA (aplikasi yang dihidupkan lagi oleh update), verifikasi backup
+• Ekspor/impor profil, ekspor log dan laporan
+• Pemeriksaan awal sebelum batch (baterai dan ruang kosong)
+• Mode otomatis untuk yang lebih suka alur cepat daripada menu
+• Opsi hapus data aplikasi per batch untuk mengosongkan penyimpanan: mati secara default, ditanyakan setiap kali, tidak bisa di-restore
+
+🛡️ Keamanan / klasifikasi
+• Game kompetitif/turnamen di CAUTION, supaya data unduhan besarnya tidak berisiko; game preload kasual seperti Candy Crush tetap SAFE
+• Aplikasi pembiayaan dan kunci perangkat CAUTION hanya untuk HP yang sudah lunas penuh dan dilepas penyedia
+• Samsung Knox Guard (kgclient) BLOCKED dengan sengaja: memaksanya mati bisa memicu kunci permanen; penyedia harus melepas pendaftarannya
+• Paket yang menyentuh push, pembayaran, akun, atau personalisasi sistem tetap CAUTION
+
+🎨 UI
+• Menu berkelompok lebih bersih, status dashboard, progres saat menonaktifkan
+• Teks bahasa Inggris di semua tempat, konfirmasi DISABLE untuk CAUTION
+
+━━━━━━━━━━━━━━━━━━━━
+✨ v1.2: CHECKLIST LEBIH PINTAR, LEBIH AMAN, LEBIH CANTIK
+━━━━━━━━━━━━━━━━━━━━
+
+🏷️ Nama aplikasi & daftar
+• Nama aplikasi resmi asli untuk setiap aplikasi terdaftar, tertanam di script dan benar secara offline
+• Nama deskriptif untuk komponen sistem yang tidak ada di store
+• Pencarian sekarang cocok dengan nama aplikasi resmi maupun nama paketnya
+• Cadangan nama online hanya untuk aplikasi tak terdaftar, dipercaya hanya pada kecocokan paket yang persis, dibatasi dan di-cache
+• Aplikasi media sosial dan e-commerce dipindah SAFE → CAUTION (Facebook, Instagram, TikTok, Snapchat, Pinterest, X, LinkedIn, Shopee, Tokopedia, Lazada, Amazon, eBay, AliExpress, dan lainnya), karena data cache/unduhannya besar
+• YouTube dan YouTube Music bawaan dipindah CAUTION → SAFE untuk pengguna Morphe
+• Daftar: 464 SAFE • 364 CAUTION • 145 LOCKED (973 aplikasi, semua dengan nama asli)
+• File backup, profil, laporan, dan scan sekarang tinggal di /sdcard/Debloater/
+
+✨ Fitur (10 ditambahkan)
+• Reboot di menu utama R; setelah batch script hanya menampilkan tips, tidak pernah memaksa prompt reboot
+• Info terakhir dipakai di preview CAUTION dan scan: tidak pernah dipakai, hari ini, atau N hari lalu
+• Ekspor aplikasi sistem tidak dikenal, supaya bloatware baru bisa dilaporkan untuk diklasifikasi
+• Restore dari titik restore: hidupkan lagi semua yang dimatikan setelah titik itu
+• Preset (menu P): Light (iklan/sponsor), Balanced (semua SAFE), Aggressive (SAFE + CAUTION minus pembiayaan), Privacy (iklan/analitik), Gaming (SAFE + sosial/e-commerce, alat game dipertahankan)
+• Matikan batch langsung dari hasil pencarian
+• Checklist pengelola keep list
+• Status Shizuku langsung di menu utama
+• Tampilan detail aplikasi di pencarian: versi, penginstal, tanggal, status, terakhir dipakai, izin sensitif
+• Audit izin (Tools b): aplikasi terdaftar yang memegang izin sensitif yang diberikan, dengan opsi matikan batch
+
+🎨 UI (11 peningkatan)
+• Header breadcrumb ringkas di submenu, banner penuh hanya di menu utama
+• Menu utama berkelompok: DEBLOAT / MANAGE / SYSTEM
+• Checklist toggle dengan kotak [x] / [ ], paginasi 15 per halaman (n/p), mode all / none / only 2,5 pilih-saja
+• CAUTION diurutkan yang tidak pernah dipakai dulu
+• Kotak ringkasan CONFIRM dan RESULT di setiap batch
+• Kotak ringkasan scan dulu, scan penuh disimpan ke /sdcard/Debloater/debloat-scan.txt
+• Status dinamis: jumlah dimatikan, jumlah keep, baterai, ruang kosong
+• Progress bar menampilkan nama aplikasi
+• Tema pertama: default, matrix, amber, ocean, mono (Tools d), disimpan untuk run berikutnya
+• Petunjuk prompt konsisten, q = kembali/batal di mana saja
+• Wizard penyiapan 4 langkah saat pertama run (Shizuku, scan, SAFE, reboot), bisa dijalankan ulang dari Tools
+• Desain Aurora: warna gradien, strip dashboard, menu kartu
+
+🛡️ Keamanan & perbaikan
+• Checklist mulai KOSONG di mana saja (SAFE, CAUTION, kategori, preset, pencarian, audit izin): centang aplikasi sendiri, Enter yang tidak sengaja tidak mematikan apa pun dan malah memperingatkan
+• Keep list tidak bisa terhapus oleh Enter kosong; mode otomatis yang disengaja tidak berubah
+• Penyiapan Shizuku sepenuhnya otomatis dan sederhana untuk pemula; kegagalan menampilkan checklist sederhana (internet menyala, Shizuku terpasang, Shizuku dijalankan)
+• Shizuku mode root terdeteksi (emulator/ruang virtual, uid=0), koneksi pertama yang lambat dicoba ulang otomatis
+• Ruang kosong ditampilkan dalam GB dengan satu desimal, bukan byte mentah
+• UI di tengah layar, membaca ulang lebar terminal di setiap gambar, menggambar ulang otomatis saat pinch zoom / keyboard berubah ukuran; rapi sampai sekitar 32 kolom
+• Audit penuh, 13 bug diperbaiki: tidak crash saat input tertutup, penyimpanan sdcard benar-benar terjadi dan kegagalan dilaporkan jujur, restore-all tidak lagi bisa menghidupkan ratusan aplikasi tanpa sengaja, restore memverifikasi tiap aplikasi benar-benar kembali, opsi tidak dikenal ditolak
+
+━━━━━━━━━━━━━━━━━━━━
+🌍 v1.3: LEBIH BANYAK BRAND, BAHASA, KARTU HASIL
+━━━━━━━━━━━━━━━━━━━━
+
+📱 Brand & paket
+• Brand baru: Nokia/HMD, POCO, Honor (+ Huawei/EMUI lama), nubia/ZTE, Advan, Motorola, Nothing/CMF
+• Diperluas: Realme, Redmi/Xiaomi, ASUS Zenfone/ZenUI (deteksi ASUS sekarang membedakan Zenfone, ROG Phone, dan ASUS umum)
+• Telemetri/pembunuh latar belakang Nokia Evenwell di SAFE; kamera, radio FM, dan push tetap CAUTION; OTA dan face unlock BLOCKED
+• POCO Store/Community SAFE, App Vault CAUTION, POCO Launcher BLOCKED
+• Push Honor CAUTION; HONOR Home, HONOR ID, dan updater BLOCKED
+• Iklan layar kunci Nothing Lock Glimpse SAFE; Glyph Composer dan Essential Space CAUTION; inti Glyph, launcher, dan OTA BLOCKED
+• Daftar: 685 SAFE • 644 CAUTION • 209 LOCKED (1.538 aplikasi, nama asli untuk semua)
+• Deteksi brand + ROM otomatis dan filter brand untuk setiap brand yang didukung
+
+✨ Fitur
+• Sakelar bahasa Inggris / Indonesia (Tools f), disimpan untuk run berikutnya; konfirmasi DISABLE tetap sama di keduanya
+• Mode teks besar (Tools g): jarak lebih besar, 8 aplikasi per halaman checklist, pilihan on/off eksplisit
+• Kartu hasil yang bisa dibagikan setelah tiap batch (Tools h): perangkat, tanggal, pembagian batch, kegagalan, data dihapus, total, rincian kategori, aplikasi teratas, ruang kosong, baterai; disimpan ke /sdcard/Debloater/
+• Kartu hasil dan file scan memakai format rata kiri rapi yang tetap terbaca di editor atau aplikasi chat mana pun
+
+🌈 Tema (39 total, 6 grup)
+• Classic: default, matrix, amber, ocean, mono
+• Ice Cream: vanilla, strawberry, mint-choco, matcha, taro, mango, bubblegum, cookies
+• Extra: sunset, sakura
+• Neon/Sci-Fi: cyberpunk, tron, vaporwave, synthwave, nebula, lava, frost, hologram
+• Tokyo: tokyo-night, shibuya, akihabara, shinjuku, asakusa, ginza, harajuku, sumida
+• Night: midnight, moonlight, starlight, aurora, eclipse, twilight, night-drive, firefly
+• Menu tema berpaginasi dengan bilah preview gradien, membuka di tema kamu saat ini
+
+🎨 UI & perbaikan
+• UI bahasa Indonesia diterjemahkan penuh dan sejajar; header di tengah; label dashboard tidak lagi menempel ke nilai
+• Dashboard teks besar menampilkan perangkat, Shizuku, dimatikan, keep list, baterai, ruang kosong, dan jumlah daftar, satu per baris
+• Pilihan menu bekerja sekali coba, q/0 kembali seketika, teks ketikan bertahan saat keyboard tampil/sembunyi
+• Prompt pause tidak lagi berduplikasi saat keyboard tampil/sembunyi atau layar berubah ukuran
+• Footer/prompt checklist tidak lagi menumpuk atau berduplikasi saat ganti halaman
+• File scan dan ekspor aplikasi tidak dikenal dirapikan: perangkat, tanggal, jumlah, bagian, nama aplikasi dulu, paket di bawah kalau panjang, info terakhir dipakai CAUTION, penanda dimatikan/dilindungi
+
+━━━━━━━━━━━━━━━━━━━━
+🎨 v1.4: IMUT, TAMPAN & LEBIH AMAN
+━━━━━━━━━━━━━━━━━━━━
+
+🌍 Bahasa
+• Bahasa Korea, Jepang, dan Mandarin Sederhana ditambahkan (Tools f), terjemahan UI penuh, disimpan untuk run berikutnya
+• Tata letak sadar karakter lebar (CJK) di mana saja: menu, dashboard, checklist, dan kotak tetap sejajar; ekspor dan kartu hasil mengikuti bahasa aktif; DISABLE tetap tidak berubah
+
+📱 Brand & paket
+• Aplikasi carrier Verizon ditambahkan (+31): promo/demo SAFE; My Verizon, Verizon Cloud, Verizon Messages, Call Filter, Protect, Digital Secure, Family, dan aplikasi akun CAUTION dengan peringatan; APN, provisioning, dan SIM-lock BLOCKED
+• Preset sekarang mencakup brand baru dan Verizon seperti brand lama: Light, Balanced, Aggressive, Privacy, Gaming
+• Daftar: 635 SAFE • 700 CAUTION • 236 LOCKED (1.571 aplikasi, nama asli untuk semua)
+
+🔀 Klasifikasi lebih aman
+• Manager HP/perangkat dipindah SAFE → CAUTION karena berguna untuk memeriksa kesehatan perangkat: Phone Manager, Transsion Phone Master Services, MIUI Cleaner, Mi Cleaner, realme Security Check, ColorOS Health Check, ASUS Device Health, nubia Process Manager dan Antivirus, Samsung Parental Controls, Honor Intelligent Diagnosis
+• iManager (vivo/iQOO) dan Phone Master (Infinix/Tecno/itel) ditambahkan ke CAUTION
+• Game booster/ruang game dipindah SAFE → CAUTION di ColorOS, OnePlus, vivo/iQOO, Black Shark, Transsion, Samsung, ASUS, Honor, Motorola, nubia, dan Xiaomi
+• Google Play Games dipindah SAFE → CAUTION
+• Toko/hub game murni, telemetri/pembunuh latar belakang, hub dukungan, dan antivirus percobaan pihak ketiga tetap SAFE
+
+🔍 Audit keamanan penuh & perbaikan
+• Wizard penyiapan, provisioning/OOBE, MDM/pengawasan, dan Samsung knoxguard dikunci (BLOCKED)
+• Aplikasi pembiayaan memperingatkan di preview: hanya setelah lunas penuh dan dilepas penyedia; preset Aggressive benar-benar mengecualikan aplikasi pembiayaan dan kunci akun (kebocoran diperbaiki)
+• Aplikasi akun memperingatkan untuk keluar dulu, supaya tidak ada kunci aktivasi berulang setelah reboot
+• Batch memeriksa penyiapan HP sudah selesai dulu; di mode otomatis ia memblokir kalau penyiapan belum lengkap
+• Proteksi launcher/keyboard diperkuat, plus grup aplikasi terakhir baru jam/alarm, kalender, dan kontak
+• Brand tidak dikenal sekarang fail-closed: hanya preload Google/partner yang ditampilkan, bukan semua aplikasi
+• Jalur penonaktifan ulang OTA dan restore difilter hanya ke aplikasi SAFE/CAUTION terdaftar; file backup/sesi divalidasi
+• Matikan tunggal dari pencarian sekarang memakai proteksi yang sama dan membuat titik restore/sesi seperti batch
+• Switch Access dan Sound Amplifier dipindah ke CAUTION; layanan aksesibilitas aktif dilindungi
+• Input checklist tidak bisa menggantung atau crash; tombol panah tidak lagi mengetik ke prompt
+• Restore-all bertanya dulu, hanya menghidupkan aplikasi yang benar-benar dimatikan, melewati sampah/BLOCKED dengan laporan
+• Label preset yang salah diperbaiki: Privacy tidak lagi menyertakan Chrome, Light tidak lagi menyertakan aplikasi konfigurasi carrier
+• Peringatan telefoni/IMS/carrier, autentikasi/biometrik/pembayaran, dan updater ekosistem ditambahkan
+• Aplikasi yang sudah dimatikan tidak dihitung sebagai baru dimatikan; menjalankan batch dua kali aman
+• Query paket yang gagal dibedakan dari hasil kosong
+• Penulisan file gagal dengan jujur tanpa crash di tengah batch; hasil penyimpanan sdcard dilaporkan apa adanya di mana saja
+• Pemeriksaan opsi ketat: opsi tidak dikenal atau berlebih dan pilihan bahasa atau tema tidak valid adalah error yang jelas
+• Impor profil menghilangkan duplikat, membatasi ukuran, memvalidasi entri, dan mengutamakan file valid yang lebih baru
+
+💫 Animasi
+• Animasi cantik di mana saja dengan gradien tema: kilau banner, pembatas sapuan, header mesin tik, hitung naik dashboard/hasil, spinner gradien, progress bar gradien dengan nama aplikasi, animasi centang sukses, checklist bertahap, indikator langkah wizard, sapuan penerapan tema, hitung mundur reboot, guncangan opsi tidak valid, meter baterai
+• Sakelar di Tools i; mati otomatis untuk no-color, tema mono, dan output non-terminal; lebih singkat di teks besar
+• Tekan tombol menyela animasi dan input ketikanmu tetap dipertahankan; batch lebih cepat
+
+🌈 Tema (36 baru, 75 total, 11 grup)
+• RGB: rgb-rainbow, rgb-wave, rgb-neon, rgb-fire, rgb-ice, rgb-sunset, rgb-galaxy, rgb-candy, rgb-toxic, rgb-royal, rgb-prism, rgb-laser
+• Kawaii: sakura-milk, peach-soda, lavender-milk, mint-candy, strawberry-milk, blueberry, honey, marshmallow
+• Anime: shonen, shojo, mecha, magical-girl, cyber-idol, retro-anime
+• Nature: forest, ocean-depth, desert, volcano, glacier, thunderstorm
+• Seasons: spring, summer, autumn, winter
+• Semua terbaca di latar hitam, bilah preview di menu tema, disimpan untuk run berikutnya
+
+🐱 Penampilan imut (Tools j)
+• Maskot ASCII kucing / kelinci / robot / mati, dengan ekspresi senang, mengantuk, terkejut, merayakan, dan berkedip
+• Gaya seni banner: rounded, block, minimal, cute
+• Ikon grup menu, efek partikel (bintang/hati ASCII) saat batch selesai dan tema berganti
+• Sapaan waktu di dashboard dalam bahasamu
+• Gaya progress bar: block, heart, star, arrow, wave (juga di meter baterai)
+• Tema otomatis berdasarkan waktu: pagi sakura-milk, siang mint-candy, sore twilight, malam cyberpunk
+• Lencana pencapaian kartu hasil: First Clean, 10/50/100/250 Apps Off, Privacy Hero, Gaming Ready, dan lainnya, dalam bahasamu
+• Menu penampilan punya preview langsung maskot, banner, tema, dan gaya progress
+
+🖼️ Tata letak tampan baru (semua menu)
+• Kartu dashboard melayang: maskot, sapaan, perangkat, Shizuku, dimatikan, keep list, meter gradien baterai dan penyimpanan, jumlah daftar
+• Menu utama dua kolom di terminal lebar dengan warna aksen per grup, jarak minimum, label singkat, dan cadangan satu kolom yang bersih
+• Chip nomor pill berwarna, penanda menu terakhir dibuka, rel aksen, pembatas pudar gradien
+• Header breadcrumb tab, prompt pill, footer berbingkai dengan petunjuk tombol dan status terpilih
+• Baris checklist kartu aplikasi: kotak centang besar, nama aplikasi berwarna, paket redup, lencana SAFE/CAUTION, info terakhir dipakai
+• Layar hasil trofi dengan maskot merayakan, angka hitung naik, lencana, dan partikel
+• Bilah kategori ringkasan scan dengan jumlah dan persen; daftar scan di layar dibatasi per grup, daftar penuh di file
+• Langkah wizard visual dengan langkah aktif menyala dan maskot di sampingnya
+• Mode fokus dengan gaya rampingnya sendiri: header ramping, pill status, menu elegan dengan pill catatan, maskot kecil, tanpa partikel
+• Kepadatan UI compact / normal / comfy dan bingkai layar rounded / double / minimal / none
+• Pill status di mana saja: Shizuku, baterai, penyimpanan, dimatikan, keep list, jumlah daftar, lencana
+• Semua menu konsisten di setiap bahasa dan lebar
+
+🧰 Perbaikan dashboard & file
+• Dashboard selalu menampilkan sapaan, Device, Shizuku, Disabled, Keep list, Battery, Storage, dan Lists, bahkan saat Shizuku mati
+• Semua maskot dan ekspresi satu ukuran rapi sejajar di dashboard, banner, wizard, hasil, dan preview
+• Info yang hilang dikembalikan di kartu hasil, ringkasan scan, health check, detail aplikasi, dan pemeriksaan awal
+• Semua file .txt/.log yang dihasilkan dipercantik dalam satu format konsisten: scan, laporan, kartu hasil, audit izin, aplikasi tidak dikenal, dan log, rapi di editor mana pun, dalam bahasamu
+
+━━━━━━━━━━━━━━━━━━━━
+📦 v1.5: APLIKASI REGION, UNINSTALL DIAM-DIAM, SCAN LENGKAP
+━━━━━━━━━━━━━━━━━━━━
+
+✨ v1.5 sekilas
+• 740 aplikasi baru ditambahkan, daftar sekarang 917 SAFE, 1.083 CAUTION, 311 BLOCKED, total 2.311 aplikasi dengan nama asli untuk semua
+• 5 bahasa: Inggris, Indonesia, Korea, Jepang, Mandarin Sederhana
+• Bloatware ROM region untuk Xiaomi dan brand lain, dengan region ditampilkan di nama perangkat
+• Uninstall diam-diam untuk aplikasi non-sistem, setiap aplikasi berlabel, daftar scan lengkap dan tidak pernah terpotong
+• 75 tema, animasi bersih, maskot imut, lencana, tata letak satu kolom tampan
+• Aplikasi perbankan, paylater, kesehatan, belajar, dan sosial dipindah ke CAUTION
+• Audit keamanan penuh dengan perbaikan fail-closed dan preset diperbarui
+
+🌍 Bahasa dan region
+• Bahasa Korea, Jepang, dan Mandarin Sederhana ditambahkan, terjemahan menu penuh, disimpan untuk run berikutnya
+• Tata letak tetap rapi dengan karakter CJK lebar di setiap menu, dashboard, checklist, dan kotak
+• File yang diekspor dan kartu hasil mengikuti bahasa yang kamu pilih
+• Kata DISABLE tetap sama di setiap bahasa, jadi konfirmasi tidak pernah berubah
+• Deteksi region: nama perangkat bisa menampilkan region ROM, contohnya OPPO ColorOS 16 (Indonesia), Samsung One UI (Indonesia), atau Xiaomi HyperOS (China)
+• Region hanya dibaca dari kode build atau CSC yang meyakinkan. Kalau tidak bisa dibuktikan, tidak ada region ditampilkan alih-alih menebak
+• Region Samsung berasal dari kode CSC-nya, dan region OPPO, Vivo, Honor, Motorola, Pixel Japan, ASUS, Nokia, Transsion, dan LG terdeteksi di mana HP melaporkannya dengan jelas
+
+📱 740 aplikasi baru
+• Lebih banyak carrier: Verizon, T-Mobile, AT&T, Metro, Cricket, UScellular, Vodafone, Orange, plus carrier Indonesia MyTelkomsel, myXL, myIM3, dan mySF
+• Aplikasi promo dan demo carrier adalah SAFE, aplikasi akun, cloud, pesan, filter panggilan, dan keluarga adalah CAUTION dengan peringatan, bagian aktivasi, APN, provisioning, dan SIM-lock tetap BLOCKED
+• Brand baru: Sony Xperia, LG, TCL, Sharp AQUOS, dan Fairphone, dengan deteksi brand dan bagian launcher, keyboard, dan penyiapannya dikunci
+• Aplikasi AI ditambahkan: bagian Galaxy AI, Xiaomi HyperAI dan XiaoAi, Breeno, vivo BlueLM Copilot, Honor YOYO, Nothing Essential Space, Pixel Studio, dan preload gaya Microsoft Copilot, CAUTION karena fitur AI berhenti
+• Preload Meta dan sponsor: Meta AI, WhatsApp dan WhatsApp Business, Disney+, JioHotstar, preload gaya Spotify dan Netflix
+• Preload Microsoft dan Amazon: Xbox Game Pass, Amazon Alexa, Audible, Amazon Music, plus preload gaya Outlook, OneDrive, Teams, Office, dan Kindle yang sudah tercakup
+• Browser dan toko pihak ketiga: UC Browser, Brave, APKPure, dan Aptoide, dengan proteksi browser supaya browser terakhirmu tidak pernah dihapus
+• Percobaan antivirus dan cleaner: Norton 360, Kaspersky, Clean Master, dan CCleaner
+• E-wallet dan keuangan: DANA, OVO, GoPay, ShopeePay, LinkAja, i.saku, Sakuku, paylater gaya Kredivo dan Akulaku, semua CAUTION dengan peringatan akun dan pembayaran
+• Game preload: game kasual tetap SAFE, game kompetitif tetap CAUTION supaya unduhan besar dan progres terlindungi
+• Hanya aplikasi asli terverifikasi yang ditambahkan. Nama paket tebakan dilewati, dan setiap aplikasi menampilkan nama store atau launcher aslinya
+
+🗺️ Bloatware ROM region
+• ROM Xiaomi China: aplikasi bawaan China, WeChat, QQ, Taobao, Pinduoduo, Alipay, Bilibili, Douyin, keyboard Baidu dan Sogou, Mi Wallet dan bagian pembayaran
+• ROM Xiaomi Global: Mi Doc Viewer, SHAREit, Opera News, Mi Fitness, Zepp Life, dan preload sponsor global
+• ROM Xiaomi Indonesia: J&T, JNE, SiCepat, Vidio, RCTI+, detikcom, Blibli, Bukalapak, BCA mobile, BRImo, Livin Mandiri, Halodoc, dan Ruangguru
+• ROM Xiaomi EU: aplikasi AppCloud carrier Eropa, Zalando, Vinted, Ryanair, easyJet, DB Navigator, dan SNCF Connect
+• Region Samsung: aplikasi Korea seperti KakaoTalk, NAVER, dan T map, aplikasi India seperti Samsung Pay mini dan My Galaxy, aplikasi Eropa seperti upday dan AppCloud
+• Aplikasi China dan Global OPPO, OnePlus, dan Realme: layanan HeyTap, bagian Breeno, OPPO Store, OnePlus Store, dan preload sosial dan belanja China
+• Aplikasi China Vivo dan iQOO OriginOS: vivo Wallet, iManager, Safety Center, App Clone, dan widget serta wallpaper China
+• Aplikasi China Honor MagicOS: YOYO, Honor Video, Honor Music, Honor Translator, dan Quick App Center
+• Aplikasi regional Transsion: Palm Store, AHA Games, Hi Browser, Boomplay, Infinix dan Tecno Wallet, Phone Master Security, dan XClub
+• Aplikasi Motorola China MyUI, aplikasi carrier LG Korea, dan aplikasi Sony, Sharp, dan Pixel Japan dengan bagian pembayaran FeliCa dan Osaifu-Keitai
+• Aplikasi region hanya tampil di brand miliknya. Brand tidak dikenal tetap fail-closed
+
+🔀 Klasifikasi lebih aman
+• Aplikasi perbankan dan paylater adalah CAUTION karena pengguna biasanya membutuhkannya, dengan peringatan akun dan pembayaran
+• Aplikasi kesehatan adalah CAUTION: Digital Wellbeing, OPPO Health, Pixel Watch, Galaxy Wearable, detak jantung, dan widget kesehatan
+• Aplikasi belajar dan pendidikan adalah CAUTION: Study Center, Translate, Play Books, Kindle, Mi Reader, Kids Mode, dan aplikasi membaca
+• Aplikasi media sosial, komunitas, dan chat adalah CAUTION, termasuk aplikasi sosial region, Google Meet, Skype, XClub, Xiaomi Community, dan Samsung Members
+• Manager HP dan perangkat adalah CAUTION: Phone Manager, iManager, Phone Master, MIUI Cleaner, Security Check, dan Health Check
+• Aplikasi game booster dan ruang game adalah CAUTION: Game Space, Ultra Game Mode, Samsung Game Tools dan Gaming Hub, Armoury Crate, Moto Gametime, dan Google Play Games
+• Game kecil non-kompetitif tetap SAFE, game kompetitif dan unduhan besar tetap CAUTION
+• Promo, iklan, telemetri, toko, duplikat streaming, berita, dan aplikasi percobaan tetap SAFE
+
+🗑️ Uninstall diam-diam dan label
+• Aplikasi sponsor dan preload non-sistem bisa di-uninstall diam-diam lewat Shizuku, beserta datanya, supaya berhenti memakan penyimpanan
+• Ini bekerja untuk aplikasi SAFE dan CAUTION yang terbukti aplikasi pengguna non-sistem. Kalau tidak bisa dibuktikan, script fail-closed dan hanya menonaktifkan
+• Setiap aplikasi berlabel di mana saja: [uninstall + delete data], [disable only], atau [blocked], di checklist, preview, scan, pencarian, detail aplikasi, dan file scan
+• Aplikasi terlindungi juga mempertahankan labelnya, jadi kamu selalu melihat apa yang akan terjadi sebelum mencentang apa pun
+• Layar konfirmasi memisahkan jumlah Will uninstall dan Will disable, memperingatkan bahwa akun, data, dan progres CAUTION dihapus, dan memintamu mengetik UNINSTALL sekali
+• Restore tidak bisa mengembalikan aplikasi yang di-uninstall. Pasang ulang dari store dan masuk lagi kalau kamu membutuhkannya
+• Aplikasi sistem tidak pernah di-uninstall, dan aplikasi BLOCKED atau terlindungi tidak pernah di-uninstall
+• Aplikasi yang di-uninstall dicatat di filenya sendiri, ditampilkan terpisah di hasil dan laporan, dan layar restore menjelaskan pemasangan ulang dari store dengan jelas
+• Pencarian juga bisa meng-uninstall satu aplikasi non-sistem, dengan konfirmasi ketik yang sama
+
+🔍 Scan, daftar lengkap
+• Daftar scan tidak lagi terpotong. Daftar SAFE, CAUTION, dan BLOCKED lengkap ditampilkan, halaman demi halaman
+• Ringkasan datang dulu dengan bilah daftar, bilah kategori, jumlah yang bisa di-uninstall, dan catatan file scan tersimpan
+• Setiap baris scan menampilkan nama aplikasi, paket, label tindakan, dan penanda dimatikan atau dilindungi
+• File scan penuh membawa label dan jumlah yang sama, rapi di editor mana pun
+
+🎨 Tema, animasi, maskot, tata letak
+• 36 tema baru, 75 tema dalam 11 grup: Classic, Ice Cream, Extra, Neon, Tokyo, Night, RGB, Kawaii, Anime, Nature, dan Seasons
+• Warna tema konsisten dan hidup di setiap elemen: chip, label, nilai, dashboard, footer, dan bingkai semua mengikuti tema
+• Animasi bersih: banner berkilau, progress gradien, hasil hitung naik, centang sukses, langkah wizard, hitung mundur reboot, dan spinner berputar rapi
+• Maskot imut kucing, kelinci, atau robot dengan ekspresi, gaya banner, gaya progress, partikel, sapaan waktu, tema otomatis berdasarkan waktu, dan lencana hasil
+• Menu utama satu kolom tampan dalam urutan numerik di dalam grup, chip nomor berwarna, pill catatan, breadcrumb tab, checklist kartu aplikasi, footer lengket, dan layar hasil trofi
+• Dashboard selalu menampilkan sapaan, perangkat dengan region, Shizuku, dimatikan, keep list, baterai, penyimpanan, dan jumlah daftar, bahkan saat Shizuku mati
+• Gaya bingkai rounded, double, minimal, dan none konsisten di setiap sisi, dan mode fokus mempertahankan menu dan informasi yang sama dengan dekorasi lebih sedikit
+• Tidak ada teks terpotong atau hilang di 5 bahasa mana pun, di lebar sempit atau normal, di teks besar atau mode fokus
+
+🛠️ Audit keamanan, preset, file
+• Audit keamanan penuh dijalankan berkali-kali, dan setiap error nyata yang ditemukan diperbaiki
+• Fail-closed di mana saja: kalau query paket gagal atau mengembalikan sampah, script berhenti dan melaporkannya alih-alih mengklaim sukses atau bertindak buta
+• Kesuksesan dinilai dari status paket nyata setelah disable, enable, atau uninstall, tidak pernah dari teks output saja
+• Pemeriksaan status Shizuku ketat, pencarian tidak bisa menghidupkan aplikasi BLOCKED, dan restore hanya menerima aplikasi SAFE dan CAUTION terdaftar
+• Preset diperbarui untuk semua bloatware baru: Light 335, Balanced 917, Aggressive 1.889, Privacy 158, Gaming 996
+• Aggressive mengecualikan aplikasi pembiayaan, paylater, perbankan, wallet, dan kunci akun, dengan kebocoran diperbaiki dan diperiksa
+• Gaming mempertahankan alat dan manager game, Light menangkap preload sponsor dan promo, Privacy menangkap iklan, analitik, dan telemetri
+• Checklist mulai kosong di mana saja, jadi Enter yang tidak sengaja tidak mematikan apa pun, dan keep list tidak bisa terhapus oleh Enter kosong
+• Penyiapan Shizuku otomatis dan diam, dengan checklist sederhana kalau gagal, tanpa perintah untuk disalin ke browser
+• File scan, laporan, kartu hasil, audit izin, aplikasi tidak dikenal, catatan uninstall, dan log dipercantik dalam satu format konsisten, dalam bahasamu
+• Titik restore, sesi, undo sesi terakhir, verifikasi backup, health check, dan deteksi pengaktifan ulang OTA diperkeras, dengan pesan kegagalan yang jujur
+
+━━━━━━━━━━━━━━━━━━━━
+👑 v1.6: ROOT MODE
+━━━━━━━━━━━━━━━━━━━━
+
+✨ Satu script, root dan non-root
+• Root Mode ditambahkan: script yang sama sekarang berjalan di perangkat root dan perangkat non-root
+• Deteksi backend otomatis: root dicoba dulu lewat su (uid=0), dan kalau tidak ada root ia beralih ke Shizuku (rish) secara otomatis
+• Deteksi di-cache, jadi popup izin Magisk / KernelSU / APatch hanya muncul sekali per run; ketuk Grant/Allow untuk Termux saat run pertama
+• Dashboard menampilkan mode aktif: di Root Mode labelnya berbunyi Mode dengan ( Devices Root (uid=0) ), di mode non-root tetap Shizuku
+• Paksa backend kapan saja: flag --root, --shizuku, atau --auto, atau variabel lingkungan DEBLOAT_MODE; flag bisa digabung dengan perintah yang ada seperti --dry-run dan --safe
+• Setiap fitur yang ada bekerja di kedua mode: scan, matikan SAFE/CAUTION, uninstall diam-diam, restore, preset, pencarian, audit izin, health check
+• Daftar kategori tidak berubah: 917 SAFE, 1.083 CAUTION, 311 BLOCKED, persis seperti v1.5
+
+🎨 Kata-kata UI
+• Petunjuk ":: 0 or q = back" yang ditampilkan dihapus; mengetik 0 atau q tetap kembali di mana saja
+• Pill banner sekarang berbunyi (Multi-Brand) (Termux) (Shell-GsmXteaM)
+
+━━━━━━━━━━━━━━━━━━━━
+💀 v1.7: HAPUS PERMANEN, PASANG ULANG, MENU REBOOT
+━━━━━━━━━━━━━━━━━━━━
+
+🗑️ Menu hapus permanen (menu X, khusus Root Mode)
+• Menu X Hapus Permanen baru muncul di menu utama hanya saat Devices Root aktif; di mode Shizuku ia tersembunyi, dan memaksanya terbuka ditolak dengan penjelasan
+• Hapus permanen daftar SAFE (direkomendasikan) atau daftar CAUTION (fitur bisa berhenti): file APK sistemnya sendiri yang dihapus, bukan hanya dinonaktifkan
+• APK di-backup dulu ke /sdcard/Debloater/permanent-backup/ sebelum apa pun dihapus, satu folder per paket, termasuk split APK
+• Preview menampilkan berapa paket yang akan dihapus, dan konfirmasi mengharuskan mengetik HAPUS PERMANEN (Indonesia) atau DELETE PERMANENT (bahasa lain)
+• Hanya paket SAFE/CAUTION terpasang yang disentuh; paket BLOCKED tidak pernah bisa dihapus permanen
+• Paket yang dihapus dicatat di debloat-permanent.txt, dan reboot ditawarkan saat selesai
+• Peringatan ditampilkan di awal: Restore tidak bisa mengembalikan ini, dan update OTA bisa gagal setelah file sistem dihapus
+
+♻️ Pasang ulang dari backup
+• Opsi baru di dalam menu X: Pasang ulang dari backup menampilkan setiap paket di folder permanent-backup dengan jumlah APK-nya
+• Pasang ulang satu paket, atau ketik a untuk memasang ulang semuanya sekaligus
+• Pasang sebagai aplikasi biasa (paling gampang, split APK ditangani otomatis) atau sebagai aplikasi sistem (APK disalin kembali ke /system/app, izin diatur, reboot ditawarkan)
+
+🔁 Menu reboot (menu R, 5 mode)
+• Menu R sekarang membuka submenu reboot alih-alih langsung reboot:
+  1. Soft Reboot: restart UI/zygote saja, tanpa restart kernel, cepat setelah menonaktifkan aplikasi sistem
+  2. Reboot Perangkat: restart normal
+  3. Reboot Recovery: mode recovery
+  4. Reboot Fastboot: mode fastbootd
+  5. Reboot Bootloader: mode bootloader, dan di perangkat Samsung ini otomatis menjadi Reboot Download Mode untuk Odin
+• Setiap mode meminta konfirmasi dulu dan bekerja di Root Mode maupun mode Shizuku
+
+🌍 Sinkronisasi bahasa untuk menu baru
+• Menu X dan menu R sepenuhnya mengikuti bahasa yang dipilih di kelima bahasa: Indonesia, Inggris, Korea, Jepang, dan Mandarin Sederhana
+• Label, petunjuk, peringatan, jumlah, dan hasil diterjemahkan; pill catatan duduk rapi di bawah tiap label, sejajar dengan cara yang sama
+• Kata konfirmasi hapus permanen juga mengikuti bahasa: HAPUS PERMANEN dalam bahasa Indonesia, DELETE PERMANENT dalam bahasa lainnya
+
+━━━━━━━━━━━━━━━━━━━━
+📚 DETAIL REFERENSI (saat ini)
+━━━━━━━━━━━━━━━━━━━━
+
+🏷️ Aturan klasifikasi
+• SAFE berarti aplikasinya adalah toko, browser dengan alternatif, tema, hub game, promo, iklan, analitik, telemetri, preload komunitas atau sponsor, duplikat media atau aplikasi hiburan, game kecil kasual, duplikat streaming, preload berita, percobaan antivirus/cleaner, atau aplikasi Google opsional yang kehilangannya tidak memengaruhi fungsi inti HP
+• CAUTION berarti aplikasi utama atau berfitur: galeri, file manager, catatan, jam dan alarm, kalkulator, cuaca, kesehatan, cloud dan backup, wallet dan pembayaran, asisten dan pencarian, berbagi file, perekaman layar, aplikasi terkait aksesibilitas, perbankan, paylater, e-wallet, belajar dan pendidikan, media sosial, manager HP/perangkat, game booster, game kompetitif, dan apa pun yang menyentuh notifikasi push, pembayaran, akun, atau personalisasi sistem
+• BLOCKED mencakup launcher bawaan, dialer, aplikasi SMS default, keyboard, pusat keamanan, pengontrol izin, penginstal paket, bagian telefoni dan konektivitas, updater OTA, komponen kritis saat boot, wizard penyiapan, provisioning, aplikasi MDM dan pengawasan, bagian inti akun dan autentikasi, Play Services, Play Store, WebView, Google Messages, TalkBack, kunci pendaftaran pembiayaan, dan bagian aktivasi/APN/provisioning/SIM-lock carrier
+• Aplikasi tidak dikenal tidak pernah disentuh, dan hanya aplikasi terpasang, relevan dengan brand, dan terdaftar yang disentuh
+
+🛡️ Proteksi
+• Proteksi aplikasi default mencakup launcher, keyboard, dialer, aplikasi SMS, dan browser saat ini
+• Proteksi aplikasi terakhir mencakup browser, galeri, file manager, kamera, keyboard, launcher, dialer, SMS, jam dan alarm, kalender, dan kontak
+• Layanan aksesibilitas aktif dilindungi, dan Switch Access serta Sound Amplifier duduk di CAUTION
+• Penyiapan harus selesai sebelum batch, supaya HP yang setengah disiapkan tidak di-debloat secara buta
+• Brand tidak dikenal fail-closed: hanya preload Google dan partner yang ditampilkan, dengan peringatan
+• Aplikasi bawaan region tetap di keluarga brand-nya sendiri
+• Entri backup, sesi, profil, dan keep-list divalidasi, jadi baris yang ditanam tidak bisa menjalankan perintah
+• Query paket yang gagal atau mengembalikan sampah diperlakukan sebagai error, tidak pernah sebagai daftar kosong atau sukses
+• Kesuksesan disable, enable, dan uninstall dinilai dari status paket nyata sesudahnya
+• Restore hanya menerima aplikasi SAFE dan CAUTION terdaftar, memverifikasi tiap aplikasi benar-benar kembali, dan melewati entri sampah atau BLOCKED dengan laporan
+• Tindakan pencarian memakai proteksi, titik restore, dan aturan konfirmasi yang sama dengan batch
+• Aplikasi yang sudah dimatikan tidak dihitung sebagai baru dimatikan, dan menjalankan batch dua kali tidak melakukan hal berbahaya pada kali kedua
+• Hapus permanen (Root Mode) hanya menerima paket SAFE/CAUTION terpasang, mem-backup setiap APK dulu, dan memvalidasi path APK sebelum menghapus
+
+🎛️ Preset (jumlah)
+• Light, 335 aplikasi: iklan, sponsor, promo, demo, dan ekstra preload, titik awal paling lembut
+• Balanced, 917 aplikasi: setiap aplikasi SAFE, pembersihan penuh yang direkomendasikan
+• Aggressive, 1.889 aplikasi: SAFE plus CAUTION, minus aplikasi pembiayaan, paylater, perbankan, wallet, dan kunci akun, selalu dikecualikan dan diperiksa kebocorannya
+• Privacy, 158 aplikasi: iklan, analitik, telemetri, pelacakan, rekomendasi, dan layanan log
+• Gaming, 996 aplikasi: SAFE plus aplikasi CAUTION sosial dan e-commerce, sementara alat game, game booster, dan manager dipertahankan
+• Setiap preset tetap membuka checklist kosong dan alur konfirmasi yang sama
+
+🌈 Katalog tema (75 tema, 11 grup)
+• Classic, 5: default, matrix, amber, ocean, mono
+• Ice Cream, 8: vanilla, strawberry, mint-choco, matcha, taro, mango, bubblegum, cookies
+• Extra, 2: sunset, sakura
+• Neon and Sci-Fi, 8: cyberpunk, tron, vaporwave, synthwave, nebula, lava, frost, hologram
+• Tokyo, 8: tokyo-night, shibuya, akihabara, shinjuku, asakusa, ginza, harajuku, sumida
+• Night, 8: midnight, moonlight, starlight, aurora, eclipse, twilight, night-drive, firefly
+• RGB, 12: rgb-rainbow, rgb-wave, rgb-neon, rgb-fire, rgb-ice, rgb-sunset, rgb-galaxy, rgb-candy, rgb-toxic, rgb-royal, rgb-prism, rgb-laser
+• Kawaii, 8: sakura-milk, peach-soda, lavender-milk, mint-candy, strawberry-milk, blueberry, honey, marshmallow
+• Anime, 6: shonen, shojo, mecha, magical-girl, cyber-idol, retro-anime
+• Nature, 6: forest, ocean-depth, desert, volcano, glacier, thunderstorm
+• Seasons, 4: spring, summer, autumn, winter
+• Mono dan no-color tetap benar-benar polos, termasuk setelah restart
+
+🌍 Bahasa
+• Inggris, Indonesia, Korea, Jepang, dan Mandarin Sederhana, terjemahan menu penuh, disimpan untuk run berikutnya
+• Karakter CJK lebar diukur dengan benar di menu, dashboard, checklist, kotak, pembungkusan, dan pemeriksaan pemotongan
+• Ekspor scan, laporan, kartu hasil, audit izin, aplikasi tidak dikenal, catatan uninstall, dan log mengikuti bahasa aktif
+• Nama aplikasi tetap sebagai nama store atau launcher aslinya di setiap bahasa
+• Kata konfirmasi DISABLE dan UNINSTALL tetap sama di setiap bahasa; kata hapus permanen mengikuti bahasa (HAPUS PERMANEN / DELETE PERMANENT)
+
+📱 Brand dan carrier yang tercakup
+• OPPO, OnePlus, Realme, Xiaomi, Redmi, POCO, Samsung, Vivo, iQOO, Infinix, Tecno, dan itel
+• Google Pixel, ASUS ROG Phone, ASUS Zenfone, Black Shark, Red Magic, nubia dan ZTE, Nokia dan HMD, Honor dengan Huawei lama, Advan, Motorola, dan Nothing dengan CMF
+• Sony Xperia, LG, TCL, Sharp AQUOS, dan Fairphone
+• Carrier termasuk Verizon, T-Mobile, AT&T, Metro, Cricket, UScellular, Vodafone, Orange, MyTelkomsel, myXL, myIM3, dan mySF
+• Preload Google, Microsoft, Amazon, Meta, sponsor, periklanan, analitik, dan telemetri di semua brand
+• Brand, nama ROM, versi, dan region terdeteksi otomatis, dengan label umum alih-alih tebakan saat tidak bisa dibuktikan
+
+🗂️ Catatan dan file
+• Aplikasi sistem yang dimatikan dicatat untuk Restore, dengan restore selektif, restore berdasarkan sesi, titik restore, dan undo sesi terakhir
+• Aplikasi non-sistem yang di-uninstall dicatat terpisah dan tidak pernah diklaim bisa di-restore
+• Aplikasi yang dihapus permanen dicatat di debloat-permanent.txt, dengan backup APK di /sdcard/Debloater/permanent-backup/ untuk Pasang ulang dari backup
+• Keep list mengingat aplikasi yang ingin kamu biarkan, dan pembelajaran pengecualian mengingat aplikasi yang terus kamu hilangkan centangnya
+• File scan, laporan, kartu hasil, audit izin, ekspor aplikasi tidak dikenal, dan log berbagi satu format yang dipercantik
+• File backup, profil, keep-list, dan sesi tetap bisa dibaca mesin, satu paket per baris, dengan header rapi
+• Penulisan file gagal dengan jujur: penyimpanan yang gagal dilaporkan sebagai gagal, tidak pernah sebagai sukses
+
+━━━━━━━━━━━━━━━━━━━━
+🛡️ KEAMANAN (setiap versi)
+━━━━━━━━━━━━━━━━━━━━
+
+• Non-root: tidak perlu root, tidak menghapus file sistem, aplikasi sistem hanya dinonaktifkan secara bisa-dibatalkan lewat Shizuku
+• Root Mode bersifat opsional dan terdeteksi otomatis; penghapusan permanen hanya ada di sana, di balik menu X, dengan backup APK dulu dan konfirmasi ketik
+• Aplikasi non-sistem berlabel uninstall dihapus diam-diam beserta datanya hanya setelah kamu mengetik UNINSTALL, pasang ulang dari store untuk mendapatkannya kembali
+• Aplikasi BLOCKED tidak pernah bisa dinonaktifkan, di-uninstall, atau dihapus permanen; aplikasi tidak dikenal tidak pernah disentuh
+• Hanya aplikasi terpasang, relevan dengan brand, dan terdaftar yang disentuh
+• Checklist mulai kosong: centang aplikasi sendiri, Enter yang tidak sengaja tidak mematikan apa pun; CAUTION perlu mengetik DISABLE
+• Proteksi aplikasi default dan aplikasi terakhir, keep list, peringatan ketergantungan
+• Titik restore otomatis, restore selektif/sesi, undo sesi terakhir, verifikasi restore
+• Health check, deteksi pengaktifan ulang OTA, verifikasi backup, pemeriksaan awal
+• Aplikasi pembiayaan/kunci perangkat hanya untuk HP yang sudah lunas penuh dan dilepas penyedia; kunci pendaftaran tidak pernah dipaksa mati
+• Menghapus data aplikasi bersifat opsional, mati secara default, dan tidak bisa di-restore
+• Reboot hanya dari menu R, tidak pernah dipaksa di tengah alur
+• Setelah setiap restart HP, Shizuku harus dijalankan lagi sebelum debloat di perangkat non-root; aplikasi yang dimatikan tetap dimatikan

@@ -1,0 +1,500 @@
+━━━━━━━━━━━━━━━━━━━━
+ANDROID DEBLOATER: FULL CHANGELOG
+by GsmXteaM • Termux • Root + Shizuku
+━━━━━━━━━━━━━━━━━━━━
+
+Turn off preinstalled apps you never use. On non-root devices everything
+runs through Shizuku: system apps are only disabled and can be turned
+back on anytime from Restore, and non-system sponsor apps can be
+uninstalled with their data to free storage, clearly labeled before you
+confirm. On rooted devices the script detects root automatically and
+unlocks the permanent-delete menu.
+
+📖 HOW TO READ THE LISTS
+• 🟢 SAFE: ok to turn off, core phone functions keep working
+• 🟡 CAUTION: you can turn it off, but a feature will stop; read first, type DISABLE to confirm
+• 🔴 BLOCKED / LOCKED: never touched, turning it off could break the phone
+• [uninstall + delete data]: not a system app, removed silently with its data after you type UNINSTALL
+• [disable only]: system app, only turned off, Restore can bring it back
+• [blocked]: locked for your safety
+
+📊 VERSION SUMMARY
+• v1.0: ColorOS beginning, reversible disable, SAFE / CAUTION / BLOCKED lists, scan, preview, restore
+• v1.1: multi-brand, 485 SAFE, 343 CAUTION, 145 LOCKED, 973 apps, categories, search, keep list, presets groundwork, health check
+• v1.2: real app names for all, smarter checklist starting empty, 464 SAFE, 364 CAUTION, 145 LOCKED, 973 apps, 10 new features, 11 UI upgrades, first themes
+• v1.3: more brands, English and Indonesian, large-text, result card, 685 SAFE, 644 CAUTION, 209 LOCKED, 1,538 apps, 39 themes
+• v1.4: Korean, Japanese, and Chinese, Verizon, managers and game boosters to CAUTION, cute and handsome UI, 635 SAFE, 700 CAUTION, 236 LOCKED, 1,571 apps, 75 themes
+• v1.5: 740 new apps, region ROM bloatware, silent uninstall with labels, complete scan list, 917 SAFE, 1,083 CAUTION, 311 LOCKED, 2,311 apps, 75 themes, 5 languages
+• v1.6: Root Mode, one script for rooted and non-rooted devices, automatic backend detection
+• v1.7: permanent delete menu (Root), reinstall from backup, 5-mode reboot menu, full language sync for new menus
+
+━━━━━━━━━━━━━━━━━━━━
+🚀 v1.0: THE BEGINNING (ColorOS)
+━━━━━━━━━━━━━━━━━━━━
+
+✨ Features
+• First release: a Python script for OPPO ColorOS, run in Termux with Shizuku permission
+• Made for one job: turn off system bloatware safely, with no bootloop after restart
+• Menu flow: set up Shizuku, scan packages, disable SAFE, disable CAUTION, restore, list disabled
+• Scan first: see which listed apps are actually installed on your phone before changing anything
+• Numbered preview with app names and reasons, so you know what each app does before ticking it
+• Exclusions: untick anything you want to keep, only ticked apps are disabled
+• Every disabled app is recorded, so Restore can turn it back on later
+• Only installed, listed packages are acted on; unknown apps are never touched
+
+🛡️ Safety
+• Reversible method only: apps are disabled for the user (pm disable-user), never uninstalled
+• No root needed, no deleting system files
+• Three lists from day one: SAFE, CAUTION, and BLOCKED
+• BLOCKED covers boot-critical parts: launcher, dialer, SMS, keyboard, security/permission core, telephony, OTA updater, Play Services, Play Store, WebView, Google Messages, TalkBack
+• Default-app protection: your current launcher, keyboard, dialer, SMS app, and browser are protected
+• Last-app protection: the script will not turn off your only browser, gallery, file manager, camera, keyboard, launcher, dialer, or SMS app
+• CAUTION needs typing DISABLE, so it cannot happen by accident
+• ColorOS note: if commands fail, enable "Disable permission monitoring" in Developer options
+
+🎨 UI
+• Simple English terminal menu, ASCII markers that stay aligned in Termux fonts
+• Clear SAFE / CAUTION / BLOCKED sections with counts
+
+━━━━━━━━━━━━━━━━━━━━
+📱 v1.1: MULTI-BRAND
+━━━━━━━━━━━━━━━━━━━━
+
+📱 Brands & packages
+• No longer ColorOS-only: OPPO, OnePlus, Realme, Xiaomi, Samsung, Vivo, iQOO, Infinix, Tecno, itel, Google Pixel, ASUS ROG Phone, Black Shark, and Red Magic
+• All ColorOS versions supported, including legacy OPPO packages
+• Google bloatware added: optional Google apps SAFE, main/feature Google apps CAUTION, Play Services / Play Store / WebView / Messages / TalkBack BLOCKED
+• Microsoft apps and sponsored preloads added
+• Ads, analytics, and telemetry sweep added across brands
+• Legacy package sweep for older phones from the same brands
+• Google Developer Verifier, Key Verifier, and SafetyCore in SAFE; Samsung verifier variants SAFE, Samsung Auto Blocker / Device Security CAUTION
+• Lists: 485 SAFE • 343 CAUTION • 145 LOCKED (973 apps)
+
+✨ Features
+• Auto brand + ROM detection: brand, ROM name, and version are detected for you (MIUI vs HyperOS, One UI, Funtouch vs OriginOS, and more); a generic label is shown instead of guessing when the version is unknown
+• Brand filter: only your brand plus Google/partner preloads are shown, other brands stay hidden
+• Categories: Ads & Analytics, Google Extras, Social & Partner Preloads, Microsoft & Sponsors, Financing (paid off only), OEM Extras
+• Search by package name, disable by category
+• Dependency warnings: apps tied to push notifications, payments, accounts, or personalization warn you first
+• Keep list and exclusion learning: apps you keep unticking are remembered
+• Selective restore, restore by session, automatic restore point, undo last session
+• Health check, OTA re-enable detection (apps an update turned back on), backup verification
+• Profile export/import, log and report export
+• Pre-flight check before batches (battery and free space)
+• Automatic mode for people who prefer a faster flow over menus
+• Optional clear app data per batch to free storage: off by default, asked every time, cannot be restored
+
+🛡️ Safety / classification
+• Competitive/tournament games in CAUTION, so their big downloaded data is not put at risk; casual preload games like Candy Crush stay SAFE
+• Financing and device-lock apps CAUTION for fully paid-off, provider-released phones only
+• Samsung Knox Guard (kgclient) BLOCKED on purpose: force-disabling it can trigger a persistent lock; the provider must release enrollment instead
+• Packages touching push, payments, accounts, or system personalization stay CAUTION
+
+🎨 UI
+• Cleaner grouped menus, dashboard status, progress while disabling
+• English text throughout, DISABLE confirmation for CAUTION
+
+━━━━━━━━━━━━━━━━━━━━
+✨ v1.2: SMARTER, SAFER CHECKLIST, PRETTIER
+━━━━━━━━━━━━━━━━━━━━
+
+🏷️ App names & lists
+• Real official app names for every listed app, embedded in the script and correct offline
+• Descriptive names for system components that have no store listing
+• Search now matches the official app name as well as the package name
+• Online name fallback for unlisted apps only, trusted only on an exact package match, capped and cached
+• Social media and e-commerce apps moved SAFE → CAUTION (Facebook, Instagram, TikTok, Snapchat, Pinterest, X, LinkedIn, Shopee, Tokopedia, Lazada, Amazon, eBay, AliExpress, and more), because their cached/downloaded data is large
+• Stock YouTube and YouTube Music moved CAUTION → SAFE for Morphe users
+• Lists: 464 SAFE • 364 CAUTION • 145 LOCKED (973 apps, all with real names)
+• Backup, profile, report, and scan files now live in /sdcard/Debloater/
+
+✨ Features (10 added)
+• Reboot on main-menu R; after batches the script only shows a tip, never forces a reboot prompt
+• Last-used info in CAUTION preview and scan: never used, today, or N days ago
+• Unknown system apps export, so new bloatware can be reported for classification
+• Restore from restore point: re-enable everything disabled after that point
+• Presets (menu P): Light (ads/sponsors), Balanced (all SAFE), Aggressive (SAFE + CAUTION minus financing), Privacy (ads/analytics), Gaming (SAFE + social/e-commerce, game tools kept)
+• Batch disable straight from search results
+• Keep-list manager checklist
+• Live Shizuku status in the main menu
+• App detail view in search: version, installer, dates, state, last used, sensitive permissions
+• Permission audit (Tools b): listed apps holding granted sensitive permissions, with optional batch disable
+
+🎨 UI (11 upgrades)
+• Compact breadcrumb headers in submenus, full banner only on the main menu
+• Grouped main menu: DEBLOAT / MANAGE / SYSTEM
+• Toggle checklist with [x] / [ ] boxes, pagination 15 per page (n/p), all / none / only 2,5 pick-only mode
+• CAUTION sorted never-used first
+• CONFIRM and RESULT summary boxes around every batch
+• Scan summary box first, full scan saved to /sdcard/Debloater/debloat-scan.txt
+• Dynamic status: disabled count, keep count, battery, free space
+• Progress bar showing app names
+• First themes: default, matrix, amber, ocean, mono (Tools d), saved for next runs
+• Consistent prompt hints, q = back/cancel everywhere
+• First-run 4-step setup wizard (Shizuku, scan, SAFE, reboot), rerunnable from Tools
+• Aurora design: gradient colors, dashboard strip, card menus
+
+🛡️ Safety & fixes
+• Checklist starts EMPTY everywhere (SAFE, CAUTION, category, preset, search, permission audit): tick apps yourself, a stray Enter disables nothing and warns instead
+• Keep list cannot be wiped by an empty Enter; deliberate automatic mode unchanged
+• Shizuku setup fully automatic and beginner-simple; failure shows a simple checklist (internet on, Shizuku installed, Shizuku started)
+• Root-mode Shizuku detected (emulators/virtual spaces, uid=0), slow first connection retried automatically
+• Free space shown in GB with one decimal, not raw bytes
+• UI centered on screen, re-reads terminal width on every draw, auto-redraws on pinch zoom / keyboard resize; tidy down to about 32 columns
+• Full audit, 13 bugs fixed: no crash on closed input, sdcard saves really happen and failures are reported honestly, restore-all can no longer switch on hundreds of apps by accident, restore verifies each app really came back, unknown options rejected
+
+━━━━━━━━━━━━━━━━━━━━
+🌍 v1.3: MORE BRANDS, LANGUAGES, RESULT CARD
+━━━━━━━━━━━━━━━━━━━━
+
+📱 Brands & packages
+• New brands: Nokia/HMD, POCO, Honor (+ legacy Huawei/EMUI), nubia/ZTE, Advan, Motorola, Nothing/CMF
+• Expanded: Realme, Redmi/Xiaomi, ASUS Zenfone/ZenUI (ASUS detection now tells Zenfone, ROG Phone, and generic ASUS apart)
+• Nokia Evenwell telemetry/background-killers in SAFE; cameras, FM radio, and push stay CAUTION; OTA and face unlock BLOCKED
+• POCO Store/Community SAFE, App Vault CAUTION, POCO Launcher BLOCKED
+• Honor push CAUTION; HONOR Home, HONOR ID, and updater BLOCKED
+• Nothing Lock Glimpse lock-screen ads SAFE; Glyph Composer and Essential Space CAUTION; Glyph core, launcher, and OTA BLOCKED
+• Lists: 685 SAFE • 644 CAUTION • 209 LOCKED (1,538 apps, real names for all)
+• Auto brand + ROM detection and brand filter for every supported brand
+
+✨ Features
+• English / Indonesian language toggle (Tools f), saved for next runs; DISABLE confirmation stays the same in both
+• Large-text mode (Tools g): bigger spacing, 8 apps per checklist page, explicit on/off choices
+• Shareable result card after each batch (Tools h): device, date, batch split, failures, data cleared, totals, category breakdown, top apps, free space, battery; saved to /sdcard/Debloater/
+• Result card and scan file use a neat left-aligned format that stays readable in any editor or chat app
+
+🌈 Themes (39 total, 6 groups)
+• Classic: default, matrix, amber, ocean, mono
+• Ice Cream: vanilla, strawberry, mint-choco, matcha, taro, mango, bubblegum, cookies
+• Extra: sunset, sakura
+• Neon/Sci-Fi: cyberpunk, tron, vaporwave, synthwave, nebula, lava, frost, hologram
+• Tokyo: tokyo-night, shibuya, akihabara, shinjuku, asakusa, ginza, harajuku, sumida
+• Night: midnight, moonlight, starlight, aurora, eclipse, twilight, night-drive, firefly
+• Paginated theme menu with gradient preview bars, opens at your current theme
+
+🎨 UI & fixes
+• Indonesian UI fully translated and aligned; header centered; dashboard labels no longer stick to values
+• Large-text dashboard shows device, Shizuku, disabled, keep list, battery, free space, and list counts, one per line
+• Menu picks work first try, q/0 goes back instantly, typed text survives keyboard show/hide
+• Pause prompt no longer duplicates when the keyboard shows/hides or the screen resizes
+• Checklist footer/prompt no longer stacks or duplicates on page changes
+• Scan file and unknown-apps export tidied: device, date, counts, sections, app name first, package below if long, CAUTION last-used info, disabled/protected markers
+
+━━━━━━━━━━━━━━━━━━━━
+🎨 v1.4: CUTE, HANDSOME & SAFER
+━━━━━━━━━━━━━━━━━━━━
+
+🌍 Languages
+• Korean, Japanese, and Simplified Chinese added (Tools f), full UI translation, saved for next runs
+• Layout is wide-character (CJK) aware everywhere: menus, dashboard, checklist, and boxes stay aligned; exports and result card follow the active language; DISABLE stays unchanged
+
+📱 Brands & packages
+• Verizon carrier apps added (+31): promo/demo SAFE; My Verizon, Verizon Cloud, Verizon Messages, Call Filter, Protect, Digital Secure, Family, and account apps CAUTION with warnings; APN, provisioning, and SIM-lock BLOCKED
+• Presets now cover newer brands and Verizon like older brands: Light, Balanced, Aggressive, Privacy, Gaming
+• Lists: 635 SAFE • 700 CAUTION • 236 LOCKED (1,571 apps, real names for all)
+
+🔀 Safer classification
+• Phone/device managers moved SAFE → CAUTION because they are useful for checking device health: Phone Manager, Transsion Phone Master Services, MIUI Cleaner, Mi Cleaner, realme Security Check, ColorOS Health Check, ASUS Device Health, nubia Process Manager and Antivirus, Samsung Parental Controls, Honor Intelligent Diagnosis
+• iManager (vivo/iQOO) and Phone Master (Infinix/Tecno/itel) added to CAUTION
+• Game boosters/game space moved SAFE → CAUTION across ColorOS, OnePlus, vivo/iQOO, Black Shark, Transsion, Samsung, ASUS, Honor, Motorola, nubia, and Xiaomi
+• Google Play Games moved SAFE → CAUTION
+• Pure game stores/hubs, telemetry/background-killers, support hubs, and third-party trial antivirus stay SAFE
+
+🔍 Full safety audit & fixes
+• Setup wizards, provisioning/OOBE, MDM/supervision, and Samsung knoxguard locked (BLOCKED)
+• Financing apps warn in preview: only after fully paid off and provider released; Aggressive preset truly excludes financing and account-lock apps (leak fixed)
+• Account apps warn to sign out first, so no repeated activation lock after reboot
+• Batch checks phone setup is finished first; in automatic mode it blocks if setup is incomplete
+• Launcher/keyboard protection strengthened, plus new clock/alarm, calendar, and contacts last-app groups
+• Unknown brand now fail-closed: only Google/partner preloads shown, not all apps
+• OTA re-disable and restore paths filtered to listed SAFE/CAUTION apps only; backup/session files validated
+• Search single-disable now uses the same protections and creates a restore point/session like batches
+• Switch Access and Sound Amplifier moved to CAUTION; active accessibility services are protected
+• Checklist input cannot hang or crash; arrow keys no longer type into prompts
+• Restore-all asks first, only re-enables apps that are really disabled, skips garbage/BLOCKED with a report
+• Preset mislabels fixed: Privacy no longer includes Chrome, Light no longer includes carrier-config apps
+• Telephony/IMS/carrier, auth/biometric/payment, and ecosystem-updater warnings added
+• Already-disabled apps are not counted as newly disabled; running a batch twice is safe
+• Failed package queries are told apart from empty results
+• File writes fail honestly without crashing mid-batch; sdcard save results reported truthfully everywhere
+• Strict option checking: unknown or extra options and invalid language or theme choices are clear errors
+• Profile import dedupes, caps size, validates entries, and prefers the valid newer file
+
+💫 Animations
+• Pretty animations everywhere with theme gradients: banner shimmer, sweep dividers, typewriter headers, dashboard/result count-up, gradient spinner, gradient progress bar with app names, success-check animation, checklist stagger, wizard step indicator, theme-apply sweep, reboot countdown, invalid-option shake, battery meter
+• Toggle in Tools i; off automatically for no-color, mono theme, and non-terminal output; shorter in large-text
+• Keypress interrupts animations and your typed input is kept; batches are faster
+
+🌈 Themes (36 new, 75 total, 11 groups)
+• RGB: rgb-rainbow, rgb-wave, rgb-neon, rgb-fire, rgb-ice, rgb-sunset, rgb-galaxy, rgb-candy, rgb-toxic, rgb-royal, rgb-prism, rgb-laser
+• Kawaii: sakura-milk, peach-soda, lavender-milk, mint-candy, strawberry-milk, blueberry, honey, marshmallow
+• Anime: shonen, shojo, mecha, magical-girl, cyber-idol, retro-anime
+• Nature: forest, ocean-depth, desert, volcano, glacier, thunderstorm
+• Seasons: spring, summer, autumn, winter
+• All readable on black, preview bars in the theme menu, saved for next runs
+
+🐱 Cute appearance (Tools j)
+• ASCII mascot cat / bunny / robot / off, with happy, sleepy, surprised, celebrate, and blink expressions
+• Banner art styles: rounded, block, minimal, cute
+• Menu group icons, particle effects (ASCII stars/hearts) on batch finish and theme change
+• Time greeting on the dashboard in your language
+• Progress bar styles: block, heart, star, arrow, wave (also on the battery meter)
+• Auto theme by time of day: morning sakura-milk, midday mint-candy, evening twilight, night cyberpunk
+• Result-card achievement badges: First Clean, 10/50/100/250 Apps Off, Privacy Hero, Gaming Ready, and more, in your language
+• Appearance menu has a live preview of mascot, banner, theme, and progress style
+
+🖼️ New handsome layout (all menus)
+• Floating dashboard card: mascot, greeting, device, Shizuku, disabled, keep list, battery and storage gradient meters, list counts
+• Two-column main menu on wide terminals with per-group accent colors, minimum gap, short labels, and clean single-column fallback
+• Colored pill number chips, last-opened menu marker, accent rails, gradient fade dividers
+• Tab breadcrumb headers, pill prompt, framed footer with key hints and selected status
+• App-card checklist rows: big checkbox, colored app name, dim package, SAFE/CAUTION badge, last-used info
+• Trophy result screen with celebrating mascot, count-up numbers, badge, and particles
+• Scan summary category bars with counts and percent; on-screen scan list capped per group, full list in the file
+• Visual wizard steps with the active step lit and mascot beside it
+• Focus mode with its own sleek style: slim header, status pills, elegant menu with note pills, small mascot, no particles
+• UI density compact / normal / comfy and screen frame rounded / double / minimal / none
+• Status pills everywhere: Shizuku, battery, storage, disabled, keep list, list counts, badges
+• All menus consistent in every language and width
+
+🧰 Dashboard & file fixes
+• Dashboard always shows greeting, Device, Shizuku, Disabled, Keep list, Battery, Storage, and Lists, even when Shizuku is off
+• All mascots and expressions one neat aligned size in dashboard, banner, wizard, result, and preview
+• Missing info restored on result card, scan summary, health check, app detail, and pre-flight
+• All generated .txt/.log files beautified in one consistent format: scan, report, result card, permission audit, unknown apps, and log, neat in any editor, in your language
+
+━━━━━━━━━━━━━━━━━━━━
+📦 v1.5: REGION APPS, SILENT UNINSTALL, COMPLETE SCAN
+━━━━━━━━━━━━━━━━━━━━
+
+✨ v1.5 at a glance
+• 740 new apps added, lists are now 917 SAFE, 1,083 CAUTION, 311 BLOCKED, 2,311 apps total with real names for all
+• 5 languages: English, Indonesian, Korean, Japanese, Simplified Chinese
+• Region ROM bloatware for Xiaomi and other brands, with region shown in the device name
+• Silent uninstall for non-system apps, every app labeled, scan list complete and never cut off
+• 75 themes, clean animations, cute mascot, badges, handsome single-column layout
+• Banking, paylater, health, learning, and social apps moved to CAUTION
+• Full safety audits with fail-closed fixes and updated presets
+
+🌍 Languages and region
+• Korean, Japanese, and Simplified Chinese added, full menu translation, saved for next runs
+• Layout stays neat with wide CJK characters in every menu, dashboard, checklist, and box
+• Exported files and the result card follow the language you picked
+• The word DISABLE stays the same in every language, so confirmations never change
+• Region detection: the device name can show the ROM region, for example OPPO ColorOS 16 (Indonesia), Samsung One UI (Indonesia), or Xiaomi HyperOS (China)
+• Region is read only from confident build or CSC codes. If it cannot be proven, no region is shown instead of guessing
+• Samsung region comes from its CSC code, and OPPO, Vivo, Honor, Motorola, Pixel Japan, ASUS, Nokia, Transsion, and LG regions are detected where the phone reports them clearly
+
+📱 740 new apps
+• More carriers: Verizon, T-Mobile, AT&T, Metro, Cricket, UScellular, Vodafone, Orange, plus Indonesian carriers MyTelkomsel, myXL, myIM3, and mySF
+• Carrier promo and demo apps are SAFE, account, cloud, messages, call filter, and family apps are CAUTION with warnings, activation, APN, provisioning, and SIM-lock parts stay BLOCKED
+• New brands: Sony Xperia, LG, TCL, Sharp AQUOS, and Fairphone, with brand detection and their launcher, keyboard, and setup parts locked
+• AI apps added: Galaxy AI parts, Xiaomi HyperAI and XiaoAi, Breeno, vivo BlueLM Copilot, Honor YOYO, Nothing Essential Space, Pixel Studio, and Microsoft Copilot style preloads, CAUTION because AI features stop
+• Meta and sponsor preloads: Meta AI, WhatsApp and WhatsApp Business, Disney+, JioHotstar, Spotify and Netflix style preloads
+• Microsoft and Amazon preloads: Xbox Game Pass, Amazon Alexa, Audible, Amazon Music, plus Outlook, OneDrive, Teams, Office, and Kindle style preloads already covered
+• Third-party browsers and stores: UC Browser, Brave, APKPure, and Aptoide, with browser protection so your last browser is never removed
+• Antivirus and cleaner trials: Norton 360, Kaspersky, Clean Master, and CCleaner
+• E-wallets and finance: DANA, OVO, GoPay, ShopeePay, LinkAja, i.saku, Sakuku, Kredivo and Akulaku style paylater, all CAUTION with account and payment warnings
+• Preload games: casual games stay SAFE, competitive games stay CAUTION so big downloads and progress are protected
+• Only verified real apps were added. Guessed package names were skipped, and every app shows its real store or launcher name
+
+🗺️ Region ROM bloatware
+• Xiaomi China ROM: China stock apps, WeChat, QQ, Taobao, Pinduoduo, Alipay, Bilibili, Douyin, Baidu and Sogou keyboards, Mi Wallet and payment parts
+• Xiaomi Global ROM: Mi Doc Viewer, SHAREit, Opera News, Mi Fitness, Zepp Life, and global sponsor preloads
+• Xiaomi Indonesia ROM: J&T, JNE, SiCepat, Vidio, RCTI+, detikcom, Blibli, Bukalapak, BCA mobile, BRImo, Livin Mandiri, Halodoc, and Ruangguru
+• Xiaomi EU ROM: European carrier AppCloud apps, Zalando, Vinted, Ryanair, easyJet, DB Navigator, and SNCF Connect
+• Samsung regions: Korea apps like KakaoTalk, NAVER, and T map, India apps like Samsung Pay mini and My Galaxy, Europe apps like upday and AppCloud
+• OPPO, OnePlus, and Realme China and Global apps: HeyTap services, Breeno parts, OPPO Store, OnePlus Store, and China social and shopping preloads
+• Vivo and iQOO OriginOS China apps: vivo Wallet, iManager, Safety Center, App Clone, and China widgets and wallpapers
+• Honor MagicOS China apps: YOYO, Honor Video, Honor Music, Honor Translator, and Quick App Center
+• Transsion regional apps: Palm Store, AHA Games, Hi Browser, Boomplay, Infinix and Tecno Wallet, Phone Master Security, and XClub
+• Motorola China MyUI apps, LG Korea carrier apps, and Sony, Sharp, and Pixel Japan apps with FeliCa and Osaifu-Keitai payment parts
+• Region apps only show on the brands they belong to. Unknown brands stay fail-closed
+
+🔀 Safer classification
+• Banking and paylater apps are CAUTION because users usually need them, with account and payment warnings
+• Health apps are CAUTION: Digital Wellbeing, OPPO Health, Pixel Watch, Galaxy Wearable, heart rate, and health widgets
+• Learning and education apps are CAUTION: Study Center, Translate, Play Books, Kindle, Mi Reader, Kids Mode, and reading apps
+• Social media, community, and chat apps are CAUTION, including region social apps, Google Meet, Skype, XClub, Xiaomi Community, and Samsung Members
+• Phone and device managers are CAUTION: Phone Manager, iManager, Phone Master, MIUI Cleaner, Security Check, and Health Check
+• Game boosters and game space apps are CAUTION: Game Space, Ultra Game Mode, Samsung Game Tools and Gaming Hub, Armoury Crate, Moto Gametime, and Google Play Games
+• Small non-competitive games stay SAFE, competitive and large-download games stay CAUTION
+• Promo, ads, telemetry, stores, streaming duplicates, news, and trial apps stay SAFE
+
+🗑️ Silent uninstall and labels
+• Non-system sponsor and preload apps can be uninstalled silently through Shizuku, together with their data, so they stop eating storage
+• This works for SAFE and CAUTION apps that are proven non-system user apps. If that cannot be proven, the script fails closed and only disables
+• Every app is labeled everywhere: [uninstall + delete data], [disable only], or [blocked], in checklists, preview, scan, search, app detail, and the scan file
+• Protected apps keep their label too, so you always see what would happen before ticking anything
+• The confirm screen separates Will uninstall and Will disable counts, warns that CAUTION accounts, data, and progress are deleted, and asks you to type UNINSTALL once
+• Restore cannot bring uninstalled apps back. Reinstall them from the store and log in again if you need them
+• System apps are never uninstalled, and BLOCKED or protected apps are never uninstalled
+• Uninstalled apps are recorded in their own file, shown separately in the result and report, and restore screens explain the store reinstall clearly
+• Search can uninstall a single non-system app too, with the same typed confirmation
+
+🔍 Scan, complete list
+• Scan list is no longer cut off. The complete SAFE, CAUTION, and BLOCKED list is shown, page by page
+• Summary comes first with list bars, category bars, uninstallable count, and the saved scan file note
+• Every scan row shows the app name, package, action label, and disabled or protected markers
+• The full scan file carries the same labels and counts, neat in any editor
+
+🎨 Themes, animations, mascot, layout
+• 36 new themes, 75 themes in 11 groups: Classic, Ice Cream, Extra, Neon, Tokyo, Night, RGB, Kawaii, Anime, Nature, and Seasons
+• Theme colors are consistent and vivid on every element: chips, labels, values, dashboard, footer, and frame all follow the theme
+• Clean animations: shimmer banner, gradient progress, count-up results, success check, wizard steps, reboot countdown, and a tidy rotating spinner
+• Cute mascot cat, bunny, or robot with expressions, banner styles, progress styles, particles, time greeting, auto theme by time of day, and result badges
+• Handsome single-column main menu in numeric order inside groups, colored number chips, note pills, tab breadcrumbs, app-card checklist, sticky footer, and trophy result screen
+• Dashboard always shows greeting, device with region, Shizuku, disabled, keep list, battery, storage, and list counts, even when Shizuku is off
+• Frame styles rounded, double, minimal, and none are consistent on every side, and focus mode keeps the same menus and information with less decoration
+• No text is truncated or missing in any of the 5 languages, at narrow or normal widths, in large-text or focus mode
+
+🛠️ Safety audits, presets, files
+• Full safety audits were run again and again, and every real error found was fixed
+• Fail-closed everywhere: if a package query fails or returns garbage, the script stops and reports it instead of claiming success or acting blind
+• Success is judged from the real package state after disable, enable, or uninstall, never from output text alone
+• Shizuku status check is strict, search cannot enable BLOCKED apps, and restore only accepts listed SAFE and CAUTION apps
+• Presets updated for all new bloatware: Light 335, Balanced 917, Aggressive 1,889, Privacy 158, Gaming 996
+• Aggressive excludes financing, paylater, banking, wallet, and account-lock apps, with leaks fixed and checked
+• Gaming keeps game tools and managers, Light catches sponsor and promo preloads, Privacy catches ads, analytics, and telemetry
+• Checklist starts empty everywhere, so a stray Enter disables nothing, and the keep list cannot be wiped by an empty Enter
+• Shizuku setup is automatic and silent, with a simple checklist if it fails, no commands to copy into a browser
+• Scan, report, result card, permission audit, unknown apps, uninstalled record, and log files are beautified in one consistent format, in your language
+• Restore points, sessions, undo last session, backup verification, health check, and OTA re-enable detection were hardened, with honest failure messages
+
+━━━━━━━━━━━━━━━━━━━━
+👑 v1.6: ROOT MODE
+━━━━━━━━━━━━━━━━━━━━
+
+✨ One script, rooted and non-rooted
+• Root Mode added: the same script now runs on rooted devices and non-rooted devices
+• Automatic backend detection: root is tried first through su (uid=0), and if there is no root it falls back to Shizuku (rish) automatically
+• Detection is cached, so the Magisk / KernelSU / APatch grant popup appears only once per run; tap Grant/Allow for Termux on first run
+• Dashboard shows the active mode: in Root Mode the label reads Mode with ( Devices Root (uid=0) ), in non-root mode it stays Shizuku
+• Force a backend anytime: --root, --shizuku, or --auto flags, or the DEBLOAT_MODE environment variable; flags combine with existing commands like --dry-run and --safe
+• Every existing feature works in both modes: scan, SAFE/CAUTION disable, silent uninstall, restore, presets, search, permission audit, health check
+• Category lists unchanged: 917 SAFE, 1,083 CAUTION, 311 BLOCKED, exactly as v1.5
+
+🎨 UI wording
+• The displayed ":: 0 or q = back" hint was removed; typing 0 or q still goes back everywhere
+• Banner pills now read (Multi-Brand) (Termux) (Shell-GsmXteaM)
+
+━━━━━━━━━━━━━━━━━━━━
+💀 v1.7: PERMANENT DELETE, REINSTALL, REBOOT MENU
+━━━━━━━━━━━━━━━━━━━━
+
+🗑️ Permanent delete menu (menu X, Root Mode only)
+• New menu X Permanent Delete appears in the main menu only when Devices Root is active; in Shizuku mode it is hidden, and forcing it open is refused with an explanation
+• Permanently delete the SAFE list (recommended) or the CAUTION list (features may stop): the system APK files themselves are removed, not just disabled
+• APKs are backed up first to /sdcard/Debloater/permanent-backup/ before anything is deleted, one folder per package, split APKs included
+• Preview shows how many packages will be deleted, and confirmation requires typing HAPUS PERMANEN (Indonesian) or DELETE PERMANENT (other languages)
+• Only installed SAFE/CAUTION packages are touched; BLOCKED packages can never be permanently deleted
+• Deleted packages are recorded in debloat-permanent.txt, and a reboot is offered when finished
+• Warnings are shown up front: Restore cannot bring these back, and OTA updates may fail after system files are removed
+
+♻️ Reinstall from backup
+• New option inside menu X: Reinstall from backup lists every package in the permanent-backup folder with its APK count
+• Reinstall one package, or type a to reinstall everything at once
+• Install as a regular app (easiest, split APKs handled automatically) or as a system app (APK copied back to /system/app, permissions set, reboot offered)
+
+🔁 Reboot menu (menu R, 5 modes)
+• Menu R now opens a reboot submenu instead of rebooting directly:
+  1. Soft Reboot: restart the UI/zygote only, no kernel restart, fast after disabling system apps
+  2. Reboot Device: normal restart
+  3. Reboot Recovery: recovery mode
+  4. Reboot Fastboot: fastbootd mode
+  5. Reboot Bootloader: bootloader mode, and on Samsung devices this automatically becomes Reboot Download Mode for Odin
+• Every mode asks for confirmation first and works in both Root Mode and Shizuku mode
+
+🌍 Language sync for new menus
+• Menu X and menu R fully follow the selected language in all 5 languages: Indonesian, English, Korean, Japanese, and Simplified Chinese
+• Labels, hints, warnings, counts, and results are translated; note pills sit neatly below each label, aligned the same way
+• The permanent-delete confirmation word follows the language too: HAPUS PERMANEN in Indonesian, DELETE PERMANENT in the others
+
+━━━━━━━━━━━━━━━━━━━━
+📚 REFERENCE DETAILS (current)
+━━━━━━━━━━━━━━━━━━━━
+
+🏷️ Classification rules
+• SAFE means the app is a store, browser with alternatives, theme, game hub, promo, ad, analytics, telemetry, community or sponsor preload, duplicate media or entertainment app, casual small game, streaming duplicate, news preload, trial antivirus/cleaner, or optional Google app whose loss does not affect core phone functions
+• CAUTION means a main or feature-bearing app: gallery, file manager, notes, clock and alarms, calculator, weather, health, cloud and backup, wallet and payment, assistant and search, file sharing, screen recording, accessibility-adjacent apps, banking, paylater, e-wallets, learning and education, social media, phone/device managers, game boosters, competitive games, and anything touching push notifications, payments, accounts, or system personalization
+• BLOCKED covers the stock launcher, dialer, default SMS app, keyboard, security center, permission controller, package installer, telephony and connectivity parts, OTA updater, boot-critical components, setup wizards, provisioning, MDM and supervision apps, account and authentication core parts, Play Services, Play Store, WebView, Google Messages, TalkBack, financing enrollment locks, and carrier activation/APN/provisioning/SIM-lock parts
+• Unknown apps are never touched, and only installed, brand-relevant, listed apps are acted on
+
+🛡️ Protections
+• Default-app protection covers the current launcher, keyboard, dialer, SMS app, and browser
+• Last-app protection covers browser, gallery, file manager, camera, keyboard, launcher, dialer, SMS, clock and alarms, calendar, and contacts
+• Active accessibility services are protected, and Switch Access and Sound Amplifier sit in CAUTION
+• Setup must be finished before batches, so a half-set-up phone is not debloated blindly
+• Unknown brand is fail-closed: only Google and partner preloads are shown, with a warning
+• Region stock apps stay on their own brand family
+• Backup, session, profile, and keep-list entries are validated, so a planted line cannot run commands
+• Package queries that fail or return garbage are treated as errors, never as empty lists or success
+• Disable, enable, and uninstall success is judged from the real package state afterwards
+• Restore only accepts listed SAFE and CAUTION apps, verifies each app really came back, and skips garbage or BLOCKED entries with a report
+• Search actions use the same protections, restore point, and confirmation rules as batches
+• Already-disabled apps are not counted as newly disabled, and running a batch twice does nothing harmful the second time
+• Permanent delete (Root Mode) only accepts installed SAFE/CAUTION packages, backs up every APK first, and validates APK paths before deleting
+
+🎛️ Presets (counts)
+• Light, 335 apps: ads, sponsors, promo, demo, and preload extras, the gentlest starting point
+• Balanced, 917 apps: every SAFE app, the recommended full clean
+• Aggressive, 1,889 apps: SAFE plus CAUTION, minus financing, paylater, banking, wallet, and account-lock apps, always excluded and checked for leaks
+• Privacy, 158 apps: ads, analytics, telemetry, tracking, recommendation, and log services
+• Gaming, 996 apps: SAFE plus social and e-commerce CAUTION apps, while game tools, game boosters, and managers are kept
+• Every preset still opens the same empty checklist and confirmation flow
+
+🌈 Theme catalogue (75 themes, 11 groups)
+• Classic, 5: default, matrix, amber, ocean, mono
+• Ice Cream, 8: vanilla, strawberry, mint-choco, matcha, taro, mango, bubblegum, cookies
+• Extra, 2: sunset, sakura
+• Neon and Sci-Fi, 8: cyberpunk, tron, vaporwave, synthwave, nebula, lava, frost, hologram
+• Tokyo, 8: tokyo-night, shibuya, akihabara, shinjuku, asakusa, ginza, harajuku, sumida
+• Night, 8: midnight, moonlight, starlight, aurora, eclipse, twilight, night-drive, firefly
+• RGB, 12: rgb-rainbow, rgb-wave, rgb-neon, rgb-fire, rgb-ice, rgb-sunset, rgb-galaxy, rgb-candy, rgb-toxic, rgb-royal, rgb-prism, rgb-laser
+• Kawaii, 8: sakura-milk, peach-soda, lavender-milk, mint-candy, strawberry-milk, blueberry, honey, marshmallow
+• Anime, 6: shonen, shojo, mecha, magical-girl, cyber-idol, retro-anime
+• Nature, 6: forest, ocean-depth, desert, volcano, glacier, thunderstorm
+• Seasons, 4: spring, summer, autumn, winter
+• Mono and no-color stay truly plain, including after a restart
+
+🌍 Languages
+• English, Indonesian, Korean, Japanese, and Simplified Chinese, full menu translation, saved for next runs
+• Wide CJK characters are measured correctly in menus, dashboard, checklist, boxes, wrapping, and truncation checks
+• Scan, report, result card, permission audit, unknown-apps, uninstalled record, and log exports follow the active language
+• App names stay as their real store or launcher names in every language
+• The confirmation words DISABLE and UNINSTALL stay the same in every language; the permanent-delete word follows the language (HAPUS PERMANEN / DELETE PERMANENT)
+
+📱 Brands and carriers covered
+• OPPO, OnePlus, Realme, Xiaomi, Redmi, POCO, Samsung, Vivo, iQOO, Infinix, Tecno, and itel
+• Google Pixel, ASUS ROG Phone, ASUS Zenfone, Black Shark, Red Magic, nubia and ZTE, Nokia and HMD, Honor with legacy Huawei, Advan, Motorola, and Nothing with CMF
+• Sony Xperia, LG, TCL, Sharp AQUOS, and Fairphone
+• Carriers including Verizon, T-Mobile, AT&T, Metro, Cricket, UScellular, Vodafone, Orange, MyTelkomsel, myXL, myIM3, and mySF
+• Google, Microsoft, Amazon, Meta, sponsor, advertising, analytics, and telemetry preloads across brands
+• Brand, ROM name, version, and region are detected automatically, with a generic label instead of a guess when they cannot be proven
+
+🗂️ Records and files
+• Disabled system apps are recorded for Restore, with selective restore, restore by session, restore point, and undo last session
+• Uninstalled non-system apps are recorded separately and never claimed as restorable
+• Permanently deleted apps are recorded in debloat-permanent.txt, with APK backups in /sdcard/Debloater/permanent-backup/ for Reinstall from backup
+• Keep list remembers apps you want left alone, and exclusion learning remembers apps you keep unticking
+• Scan file, report, result card, permission audit, unknown-apps export, and log share one beautified format
+• Backup, profile, keep-list, and session files stay machine-readable, one package per line, with neat headers
+• File writes fail honestly: a failed save is reported as failed, never as success
+
+━━━━━━━━━━━━━━━━━━━━
+🛡️ SAFETY (every version)
+━━━━━━━━━━━━━━━━━━━━
+
+• Non-root: no root needed, no deleting system files, system apps are only disabled reversibly through Shizuku
+• Root Mode is optional and detected automatically; permanent deletion exists only there, behind menu X, with APK backup first and a typed confirmation
+• Non-system apps labeled uninstall are removed silently with their data only after you type UNINSTALL, reinstall from the store to get them back
+• BLOCKED apps can never be disabled, uninstalled, or permanently deleted; unknown apps are never touched
+• Only installed, brand-relevant, listed apps are acted on
+• Checklist starts empty: tick apps yourself, a stray Enter disables nothing; CAUTION needs typing DISABLE
+• Default-app and last-app protection, keep list, dependency warnings
+• Automatic restore point, selective/session restore, undo last session, restore verification
+• Health check, OTA re-enable detection, backup verification, pre-flight check
+• Financing/device-lock apps only for fully paid-off, provider-released phones; enrollment locks are never force-disabled
+• Clearing app data is optional, off by default, and cannot be restored
+• Reboot only from menu R, never forced mid-flow
+• After every phone restart, Shizuku must be started again before debloating on non-root devices; disabled apps stay disabled
