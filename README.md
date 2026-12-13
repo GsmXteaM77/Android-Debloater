@@ -66,6 +66,8 @@ cd Android-Debloater
 python Android-Debloater.py
 ```
 
+Versi obfuscated (isi script dikaburkan) juga tersedia: `python Android-Debloater-obfuscated.py`
+
 - **Non-root:** pasang dan jalankan [Shizuku](https://github.com/RikkaApps/Shizuku) dulu, script akan memandu setup-nya otomatis.
 - **Root:** saat pertama jalan akan muncul popup izin Magisk/KernelSU/APatch untuk Termux, tap **Grant/Allow**. Popup hanya muncul sekali per run.
 
