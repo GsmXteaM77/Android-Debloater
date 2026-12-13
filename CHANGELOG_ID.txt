@@ -387,9 +387,12 @@ dan membuka menu hapus permanen.
 • Menu X Hapus Permanen baru muncul di menu utama hanya saat Devices Root aktif; di mode Shizuku ia tersembunyi, dan memaksanya terbuka ditolak dengan penjelasan
 • Hapus permanen daftar SAFE (direkomendasikan) atau daftar CAUTION (fitur bisa berhenti): file APK sistemnya sendiri yang dihapus, bukan hanya dinonaktifkan
 • APK di-backup dulu ke /sdcard/Debloater/permanent-backup/ sebelum apa pun dihapus, satu folder per paket, termasuk split APK
+• Backup wajib terverifikasi per APK sebelum penghapusan; kalau backup gagal, penghapusan dibatalkan dan tidak ada perintah destruktif yang dijalankan
+• Sukses permanen hanya dicatat kalau semua file APK terverifikasi hilang; kalau file masih ada, tidak dicatat sebagai permanen
 • Preview menampilkan berapa paket yang akan dihapus, dan konfirmasi mengharuskan mengetik HAPUS PERMANEN (Indonesia) atau DELETE PERMANENT (bahasa lain)
 • Hanya paket SAFE/CAUTION terpasang yang disentuh; paket BLOCKED tidak pernah bisa dihapus permanen
 • Paket yang dihapus dicatat di debloat-permanent.txt, dan reboot ditawarkan saat selesai
+• Opsi baru: hapus permanen satu paket, dipilih dengan nomor dari daftar SAFE/CAUTION terpasang dengan paging, backup dan konfirmasi ketik yang sama, ideal untuk uji pertama yang aman di HP root
 • Peringatan ditampilkan di awal: Restore tidak bisa mengembalikan ini, dan update OTA bisa gagal setelah file sistem dihapus
 
 ♻️ Pasang ulang dari backup

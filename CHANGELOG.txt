@@ -386,6 +386,8 @@ unlocks the permanent-delete menu.
 • New menu X Permanent Delete appears in the main menu only when Devices Root is active; in Shizuku mode it is hidden, and forcing it open is refused with an explanation
 • Permanently delete the SAFE list (recommended) or the CAUTION list (features may stop): the system APK files themselves are removed, not just disabled
 • APKs are backed up first to /sdcard/Debloater/permanent-backup/ before anything is deleted, one folder per package, split APKs included
+• Backup is verified per APK before deletion; if backup fails, deletion is cancelled and no destructive command runs
+• Permanent success is recorded only when every APK file is verified gone; if files remain, it is not recorded as permanent
 • Preview shows how many packages will be deleted, and confirmation requires typing HAPUS PERMANEN (Indonesian) or DELETE PERMANENT (other languages)
 • Only installed SAFE/CAUTION packages are touched; BLOCKED packages can never be permanently deleted
 • Deleted packages are recorded in debloat-permanent.txt, and a reboot is offered when finished
