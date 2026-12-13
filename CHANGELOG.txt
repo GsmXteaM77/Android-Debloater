@@ -118,7 +118,7 @@ unlocks the permanent-delete menu.
 • Keep-list manager checklist
 • Live Shizuku status in the main menu
 • App detail view in search: version, installer, dates, state, last used, sensitive permissions
-• Permission audit (Tools b): listed apps holding granted sensitive permissions, with optional batch disable
+• Permission audit (Tools 11): listed apps holding granted sensitive permissions, with optional batch disable
 
 🎨 UI (11 upgrades)
 • Compact breadcrumb headers in submenus, full banner only on the main menu
@@ -129,7 +129,7 @@ unlocks the permanent-delete menu.
 • Scan summary box first, full scan saved to /sdcard/Debloater/debloat-scan.txt
 • Dynamic status: disabled count, keep count, battery, free space
 • Progress bar showing app names
-• First themes: default, matrix, amber, ocean, mono (Tools d), saved for next runs
+• First themes: default, matrix, amber, ocean, mono (Tools 12), saved for next runs
 • Consistent prompt hints, q = back/cancel everywhere
 • First-run 4-step setup wizard (Shizuku, scan, SAFE, reboot), rerunnable from Tools
 • Aurora design: gradient colors, dashboard strip, card menus
@@ -158,9 +158,9 @@ unlocks the permanent-delete menu.
 • Auto brand + ROM detection and brand filter for every supported brand
 
 ✨ Features
-• English / Indonesian language toggle (Tools f), saved for next runs; DISABLE confirmation stays the same in both
-• Large-text mode (Tools g): bigger spacing, 8 apps per checklist page, explicit on/off choices
-• Shareable result card after each batch (Tools h): device, date, batch split, failures, data cleared, totals, category breakdown, top apps, free space, battery; saved to /sdcard/Debloater/
+• English / Indonesian language toggle (Tools 14), saved for next runs; DISABLE confirmation stays the same in both
+• Large-text mode (Tools 15): bigger spacing, 8 apps per checklist page, explicit on/off choices
+• Shareable result card after each batch (Tools 16): device, date, batch split, failures, data cleared, totals, category breakdown, top apps, free space, battery; saved to /sdcard/Debloater/
 • Result card and scan file use a neat left-aligned format that stays readable in any editor or chat app
 
 🌈 Themes (39 total, 6 groups)
@@ -185,7 +185,7 @@ unlocks the permanent-delete menu.
 ━━━━━━━━━━━━━━━━━━━━
 
 🌍 Languages
-• Korean, Japanese, and Simplified Chinese added (Tools f), full UI translation, saved for next runs
+• Korean, Japanese, and Simplified Chinese added (Tools 14), full UI translation, saved for next runs
 • Layout is wide-character (CJK) aware everywhere: menus, dashboard, checklist, and boxes stay aligned; exports and result card follow the active language; DISABLE stays unchanged
 
 📱 Brands & packages
@@ -222,7 +222,7 @@ unlocks the permanent-delete menu.
 
 💫 Animations
 • Pretty animations everywhere with theme gradients: banner shimmer, sweep dividers, typewriter headers, dashboard/result count-up, gradient spinner, gradient progress bar with app names, success-check animation, checklist stagger, wizard step indicator, theme-apply sweep, reboot countdown, invalid-option shake, battery meter
-• Toggle in Tools i; off automatically for no-color, mono theme, and non-terminal output; shorter in large-text
+• Toggle in Tools 17; off automatically for no-color, mono theme, and non-terminal output; shorter in large-text
 • Keypress interrupts animations and your typed input is kept; batches are faster
 
 🌈 Themes (36 new, 75 total, 11 groups)
@@ -233,7 +233,7 @@ unlocks the permanent-delete menu.
 • Seasons: spring, summer, autumn, winter
 • All readable on black, preview bars in the theme menu, saved for next runs
 
-🐱 Cute appearance (Tools j)
+🐱 Cute appearance (Tools 18)
 • ASCII mascot cat / bunny / robot / off, with happy, sleepy, surprised, celebrate, and blink expressions
 • Banner art styles: rounded, block, minimal, cute
 • Menu group icons, particle effects (ASCII stars/hearts) on batch finish and theme change
@@ -409,7 +409,7 @@ unlocks the permanent-delete menu.
 • Menu X and menu R fully follow the selected language in all 5 languages: Indonesian, English, Korean, Japanese, and Simplified Chinese
 • Labels, hints, warnings, counts, and results are translated; note pills sit neatly below each label, aligned the same way
 • Mascot styles grew from 3 to 20: cat, bunny, robot, owl, wolf, dragon, panda, ghost, skull, penguin, alien, ninja, bug, hacker, terminal, fox, frog, bear, octopus, and rocket, each with 5 expressions and names in all 5 languages; menu number chips are aligned to the same width
-• New Changelog menu in Tools (menu k) with Indonesian and English options, readable page by page inside the script, wrapped to terminal width with gradient headings and aligned bullets
+• New Changelog menu in Tools (menu 19) with Indonesian and English options, readable page by page inside the script, wrapped to terminal width with gradient headings and aligned bullets
 • Menu navigation fixed everywhere: finishing a feature returns to that feature's own menu (Tools, menu X, menu R, Changelog, Category, Preset, Restore, Keep List), and 0/q goes up one level instead of jumping straight to the main menu
 • The permanent-delete confirmation word follows the language too: HAPUS PERMANEN in Indonesian, DELETE PERMANENT in the others
 

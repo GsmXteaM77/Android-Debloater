@@ -119,7 +119,7 @@ dan membuka menu hapus permanen.
 • Checklist pengelola keep list
 • Status Shizuku langsung di menu utama
 • Tampilan detail aplikasi di pencarian: versi, penginstal, tanggal, status, terakhir dipakai, izin sensitif
-• Audit izin (Tools b): aplikasi terdaftar yang memegang izin sensitif yang diberikan, dengan opsi matikan batch
+• Audit izin (Tools 11): aplikasi terdaftar yang memegang izin sensitif yang diberikan, dengan opsi matikan batch
 
 🎨 UI (11 peningkatan)
 • Header breadcrumb ringkas di submenu, banner penuh hanya di menu utama
@@ -130,7 +130,7 @@ dan membuka menu hapus permanen.
 • Kotak ringkasan scan dulu, scan penuh disimpan ke /sdcard/Debloater/debloat-scan.txt
 • Status dinamis: jumlah dimatikan, jumlah keep, baterai, ruang kosong
 • Progress bar menampilkan nama aplikasi
-• Tema pertama: default, matrix, amber, ocean, mono (Tools d), disimpan untuk run berikutnya
+• Tema pertama: default, matrix, amber, ocean, mono (Tools 12), disimpan untuk run berikutnya
 • Petunjuk prompt konsisten, q = kembali/batal di mana saja
 • Wizard penyiapan 4 langkah saat pertama run (Shizuku, scan, SAFE, reboot), bisa dijalankan ulang dari Tools
 • Desain Aurora: warna gradien, strip dashboard, menu kartu
@@ -159,9 +159,9 @@ dan membuka menu hapus permanen.
 • Deteksi brand + ROM otomatis dan filter brand untuk setiap brand yang didukung
 
 ✨ Fitur
-• Sakelar bahasa Inggris / Indonesia (Tools f), disimpan untuk run berikutnya; konfirmasi DISABLE tetap sama di keduanya
-• Mode teks besar (Tools g): jarak lebih besar, 8 aplikasi per halaman checklist, pilihan on/off eksplisit
-• Kartu hasil yang bisa dibagikan setelah tiap batch (Tools h): perangkat, tanggal, pembagian batch, kegagalan, data dihapus, total, rincian kategori, aplikasi teratas, ruang kosong, baterai; disimpan ke /sdcard/Debloater/
+• Sakelar bahasa Inggris / Indonesia (Tools 14), disimpan untuk run berikutnya; konfirmasi DISABLE tetap sama di keduanya
+• Mode teks besar (Tools 15): jarak lebih besar, 8 aplikasi per halaman checklist, pilihan on/off eksplisit
+• Kartu hasil yang bisa dibagikan setelah tiap batch (Tools 16): perangkat, tanggal, pembagian batch, kegagalan, data dihapus, total, rincian kategori, aplikasi teratas, ruang kosong, baterai; disimpan ke /sdcard/Debloater/
 • Kartu hasil dan file scan memakai format rata kiri rapi yang tetap terbaca di editor atau aplikasi chat mana pun
 
 🌈 Tema (39 total, 6 grup)
@@ -186,7 +186,7 @@ dan membuka menu hapus permanen.
 ━━━━━━━━━━━━━━━━━━━━
 
 🌍 Bahasa
-• Bahasa Korea, Jepang, dan Mandarin Sederhana ditambahkan (Tools f), terjemahan UI penuh, disimpan untuk run berikutnya
+• Bahasa Korea, Jepang, dan Mandarin Sederhana ditambahkan (Tools 14), terjemahan UI penuh, disimpan untuk run berikutnya
 • Tata letak sadar karakter lebar (CJK) di mana saja: menu, dashboard, checklist, dan kotak tetap sejajar; ekspor dan kartu hasil mengikuti bahasa aktif; DISABLE tetap tidak berubah
 
 📱 Brand & paket
@@ -223,7 +223,7 @@ dan membuka menu hapus permanen.
 
 💫 Animasi
 • Animasi cantik di mana saja dengan gradien tema: kilau banner, pembatas sapuan, header mesin tik, hitung naik dashboard/hasil, spinner gradien, progress bar gradien dengan nama aplikasi, animasi centang sukses, checklist bertahap, indikator langkah wizard, sapuan penerapan tema, hitung mundur reboot, guncangan opsi tidak valid, meter baterai
-• Sakelar di Tools i; mati otomatis untuk no-color, tema mono, dan output non-terminal; lebih singkat di teks besar
+• Sakelar di Tools 17; mati otomatis untuk no-color, tema mono, dan output non-terminal; lebih singkat di teks besar
 • Tekan tombol menyela animasi dan input ketikanmu tetap dipertahankan; batch lebih cepat
 
 🌈 Tema (36 baru, 75 total, 11 grup)
@@ -234,7 +234,7 @@ dan membuka menu hapus permanen.
 • Seasons: spring, summer, autumn, winter
 • Semua terbaca di latar hitam, bilah preview di menu tema, disimpan untuk run berikutnya
 
-🐱 Penampilan imut (Tools j)
+🐱 Penampilan imut (Tools 18)
 • Maskot ASCII kucing / kelinci / robot / mati, dengan ekspresi senang, mengantuk, terkejut, merayakan, dan berkedip
 • Gaya seni banner: rounded, block, minimal, cute
 • Ikon grup menu, efek partikel (bintang/hati ASCII) saat batch selesai dan tema berganti
@@ -411,7 +411,7 @@ dan membuka menu hapus permanen.
 • Label, petunjuk, peringatan, jumlah, dan hasil diterjemahkan; pill catatan duduk rapi di bawah tiap label, sejajar dengan cara yang sama
 • Kata konfirmasi hapus permanen juga mengikuti bahasa: HAPUS PERMANEN dalam bahasa Indonesia, DELETE PERMANENT dalam bahasa lainnya
 • Gaya maskot bertambah dari 3 menjadi 20: kucing, kelinci, robot, burung hantu, serigala, naga, panda, hantu, tengkorak, penguin, alien, ninja, bug, hacker, terminal, rubah, kodok, beruang, gurita, dan roket, masing-masing 5 ekspresi dan nama di 5 bahasa; chip nomor menu disejajarkan sama lebar
-• Menu Changelog baru di Tools (menu k) dengan opsi bahasa Indonesia dan Inggris, bisa dibaca halaman demi halaman di dalam script, teks mengikuti lebar terminal dengan judul gradien dan bullet sejajar
+• Menu Changelog baru di Tools (menu 19) dengan opsi bahasa Indonesia dan Inggris, bisa dibaca halaman demi halaman di dalam script, teks mengikuti lebar terminal dengan judul gradien dan bullet sejajar
 • Navigasi menu diperbaiki di semua menu: selesai menjalankan fitur kembali ke menu fitur itu sendiri (Tools, menu X, menu R, Changelog, Kategori, Preset, Restore, Keep List), dan 0/q naik satu tingkat, tidak lagi langsung loncat ke menu utama
 
 ━━━━━━━━━━━━━━━━━━━━
