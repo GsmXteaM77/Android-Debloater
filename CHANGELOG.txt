@@ -384,6 +384,7 @@ unlocks the permanent-delete menu.
 
 🗑️ Permanent delete menu (menu X, Root Mode only)
 • Reinstall as system app now uses a KernelSU/Magisk module overlay for EROFS partitions, active after reboot
+• Tools menu 20: Delete Debloater folder (/sdcard/Debloater) with permanent-backup warning and typed DELETE confirmation
 • Time greeting fixed: morning 05-11, afternoon 11-15, evening 15-18, night 18-05
 • Follow-up navigation audit: checklist option 0 now exits, invalid choices in scan and search now show a warning
 • Menu X: read-only EROFS partitions are now handled with a KernelSU/Magisk module whiteout overlay plus bind mount, and Reinstall removes that overlay again

@@ -385,6 +385,7 @@ dan membuka menu hapus permanen.
 
 🗑️ Menu hapus permanen (menu X, khusus Root Mode)
 • Pasang Ulang sebagai aplikasi sistem kini lewat overlay modul KernelSU/Magisk untuk partisi EROFS, aktif setelah reboot
+• Tools menu 20: Hapus folder Debloater (/sdcard/Debloater) dengan peringatan backup permanen ikut terhapus dan konfirmasi ketik HAPUS
 • Sapaan waktu diperbaiki: pagi 05-11, siang 11-15, sore 15-18, malam 18-05
 • Audit navigasi lanjutan: checklist opsi 0 kini keluar, pilihan tidak valid di scan dan pencarian kini menampilkan peringatan
 • Menu X: partisi EROFS read-only kini ditangani overlay whiteout modul KernelSU/Magisk plus bind mount, dan Pasang Ulang menghapus overlay itu lagi
