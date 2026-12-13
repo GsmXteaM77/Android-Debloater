@@ -1,5 +1,5 @@
 # Android-Debloater v1.7 - obfuscated build by GsmXteaM
-# Isi script dikaburkan; versi sumber tetap di repo Android-Debloater.
+# Isi script dikaburkan (obfuscated build).
 import base64 as _b, hashlib as _h, zlib as _z
 _k=_h.sha256(b"GsmXteaM77-Android-Debloater-v1.7").digest()
 _p=[
