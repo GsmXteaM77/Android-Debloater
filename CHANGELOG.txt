@@ -389,6 +389,7 @@ unlocks the permanent-delete menu.
 • Preview shows how many packages will be deleted, and confirmation requires typing HAPUS PERMANEN (Indonesian) or DELETE PERMANENT (other languages)
 • Only installed SAFE/CAUTION packages are touched; BLOCKED packages can never be permanently deleted
 • Deleted packages are recorded in debloat-permanent.txt, and a reboot is offered when finished
+• New option: permanently delete one package, picked by number from the installed SAFE/CAUTION list with paging, same backup and typed confirmation, ideal for a safe first test on a rooted phone
 • Warnings are shown up front: Restore cannot bring these back, and OTA updates may fail after system files are removed
 
 ♻️ Reinstall from backup

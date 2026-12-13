@@ -581,6 +581,8 @@ def write_ui_config(**updates):
 
 STRINGS = {
     "en": {
+        "perm_single": "Permanently delete one package", "perm_single_hint": "pick from list",
+        "perm_pick": "Type the package number to permanently delete:",
         "rb_title": "Reboot Menu", "rb_soft": "Soft Reboot", "rb_soft_hint": "restart UI only",
         "rb_normal": "Reboot Device", "rb_normal_hint": "normal restart",
         "rb_recovery": "Reboot Recovery", "rb_recovery_hint": "recovery mode",
@@ -996,6 +998,8 @@ STRINGS = {
         "action_disable_protected": "disable only (protected)"
     },
     "id": {
+        "perm_single": "Hapus permanen satu paket", "perm_single_hint": "pilih dari daftar",
+        "perm_pick": "Ketik nomor paket yang akan dihapus permanen:",
         "rb_title": "Menu Reboot", "rb_soft": "Soft Reboot", "rb_soft_hint": "restart UI saja",
         "rb_normal": "Reboot Perangkat", "rb_normal_hint": "restart normal",
         "rb_recovery": "Reboot Recovery", "rb_recovery_hint": "mode recovery",
@@ -1414,6 +1418,8 @@ STRINGS = {
         "action_disable_protected": "hanya matikan (dilindungi)"
     },
     "ko": {
+        "perm_single": "패키지 하나 영구 삭제", "perm_single_hint": "목록에서 선택",
+        "perm_pick": "영구 삭제할 패키지 번호 입력:",
         "rb_title": "재부팅 메뉴", "rb_soft": "소프트 재부팅", "rb_soft_hint": "UI만 재시작",
         "rb_normal": "기기 재부팅", "rb_normal_hint": "일반 재시작",
         "rb_recovery": "리커버리 재부팅", "rb_recovery_hint": "리커버리 모드",
@@ -1770,6 +1776,8 @@ STRINGS = {
         "action_disable_protected": "끄기만 (보호됨)"
     },
     "ja": {
+        "perm_single": "1件だけ完全削除", "perm_single_hint": "リストから選択",
+        "perm_pick": "完全削除するパッケージ番号を入力：",
         "rb_title": "再起動メニュー", "rb_soft": "ソフト再起動", "rb_soft_hint": "UIのみ再起動",
         "rb_normal": "デバイス再起動", "rb_normal_hint": "通常再起動",
         "rb_recovery": "リカバリ再起動", "rb_recovery_hint": "リカバリモード",
@@ -2119,6 +2127,8 @@ STRINGS = {
         "action_disable_protected": "無効化のみ(保護中)"
     },
     "zh": {
+        "perm_single": "永久删除单个软件包", "perm_single_hint": "从列表选择",
+        "perm_pick": "输入要永久删除的软件包编号：",
         "rb_title": "重启菜单", "rb_soft": "软重启", "rb_soft_hint": "仅重启界面",
         "rb_normal": "重启设备", "rb_normal_hint": "正常重启",
         "rb_recovery": "重启到Recovery", "rb_recovery_hint": "恢复模式",
@@ -12867,6 +12877,73 @@ def permanent_remove_pkg(pkg, installed):
     return False
 
 
+
+def permanent_single():
+    header(T("perm_single"))
+    section(T("perm_single"), C.RED)
+    if detect_backend(force=True) != "root":
+        err(T("perm_root_only"))
+        pause()
+        return False
+    installed = installed_packages_result()
+    if installed is None:
+        err(T("shizuku_not_running"))
+        pause()
+        return False
+    pool = ([(pkg, "SAFE") for pkg in SAFE
+             if pkg in installed and not is_never(pkg)]
+            + [(pkg, "CAUTION") for pkg in CAUTION
+               if pkg in installed and not is_never(pkg)])
+    if not pool:
+        ok(T("perm_none_del"))
+        pause()
+        return False
+    per_page = 15
+    page = 0
+    total_pages = (len(pool) + per_page - 1) // per_page
+    while True:
+        start = page * per_page
+        for i, (pkg, tag) in enumerate(pool[start:start + per_page],
+                                       start + 1):
+            color = C.GREEN if tag == "SAFE" else C.YELLOW
+            list_row(f"  {C.GRAY}{i:3d}.{C.RESET} {color}{tag:7s}{C.RESET} "
+                     f"{app_label(pkg, online=False)}")
+            list_row(f"       {C.DIM}{C.GRAY}{pkg}{C.RESET}")
+        dim(f"    ( {start + 1}-{min(start + per_page, len(pool))} / "
+            f"{len(pool)} )  {page + 1}/{total_pages}  n/p")
+        answer = prompt(
+            f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('perm_pick')}{C.RESET} "
+        ).strip().lower()
+        if answer in ("0", "q", ""):
+            return False
+        if answer == "n" and page + 1 < total_pages:
+            page += 1
+            continue
+        if answer == "p" and page > 0:
+            page -= 1
+            continue
+        if answer.isdigit() and 1 <= int(answer) <= len(pool):
+            pkg, tag = pool[int(answer) - 1]
+            break
+        warn(T("invalid"))
+    section(T("perm_count", n=1), C.RED)
+    list_row(f"  {tag}  {app_label(pkg, online=False)}")
+    list_row(f"  {C.DIM}{C.GRAY}{pkg}{C.RESET}")
+    print()
+    confirm = prompt(
+        f"{C.RED}{T('perm_confirm')}{C.RESET} ").strip()
+    if confirm.upper() != T("perm_confirm_word"):
+        warn(T("cancelled"))
+        pause()
+        return False
+    done = permanent_remove_pkg(pkg, installed)
+    ok(T("perm_done", done=1 if done else 0, total=1))
+    dim("    " + T("perm_backup_at"))
+    offer_reboot()
+    pause()
+    return done
+
+
 def permanent_menu():
     while True:
         header(T("perm_menu"))
@@ -12886,11 +12963,16 @@ def permanent_menu():
                    note_below=True)
         choice_row(2, T("perm_caution"), T("perm_features"),
                    note_below=True)
-        choice_row(3, T("perm_reinstall"), T("perm_restore_hint"),
+        choice_row(3, T("perm_single"), T("perm_single_hint"),
+                   note_below=True)
+        choice_row(4, T("perm_reinstall"), T("perm_restore_hint"),
                    note_below=True)
         choice_row(0, T("back"), color=C.RED)
         choice = prompt(f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} ").strip()
         if choice == "3":
+            permanent_single()
+            continue
+        if choice == "4":
             reinstall_from_backup()
             continue
         if choice not in ("1", "2"):
@@ -15719,57 +15801,58 @@ CHANGELOG_EN_B64 = (
     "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"
-    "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"
-    "6Mk="
+    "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"
+    "H3V9rixH3OT/H9AeL+A="
 )
 
 
