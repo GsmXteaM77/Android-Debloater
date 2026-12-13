@@ -384,7 +384,7 @@ dan membuka menu hapus permanen.
 ━━━━━━━━━━━━━━━━━━━━
 
 🗑️ Menu hapus permanen (menu X, khusus Root Mode)
-• Menu X Hapus Permanen baru muncul di menu utama hanya saat Devices Root aktif; di mode Shizuku ia tersembunyi, dan memaksanya terbuka ditolak dengan penjelasan
+• Menu X Hapus Permanen selalu tampil di menu utama; membukanya tanpa Devices Root aktif ditolak dengan penjelasan
 • Hapus permanen daftar SAFE (direkomendasikan) atau daftar CAUTION (fitur bisa berhenti): file APK sistemnya sendiri yang dihapus, bukan hanya dinonaktifkan
 • APK di-backup dulu ke /sdcard/Debloater/permanent-backup/ sebelum apa pun dihapus, satu folder per paket, termasuk split APK
 • Backup wajib terverifikasi per APK sebelum penghapusan; kalau backup gagal, penghapusan dibatalkan dan tidak ada perintah destruktif yang dijalankan
@@ -415,6 +415,7 @@ dan membuka menu hapus permanen.
 • Kata konfirmasi hapus permanen juga mengikuti bahasa: HAPUS PERMANEN dalam bahasa Indonesia, DELETE PERMANENT dalam bahasa lainnya
 • Gaya maskot bertambah dari 3 menjadi 20: kucing, kelinci, robot, burung hantu, serigala, naga, panda, hantu, tengkorak, penguin, alien, ninja, bug, hacker, terminal, rubah, kodok, beruang, gurita, dan roket, masing-masing 5 ekspresi dan nama di 5 bahasa; chip nomor menu disejajarkan sama lebar
 • Menu Changelog baru di Tools (menu 19) dengan opsi bahasa Indonesia dan Inggris, bisa dibaca halaman demi halaman di dalam script, teks mengikuti lebar terminal dengan judul gradien dan bullet sejajar
+• Perbaikan navigasi: menu 5 opsi 0/q kini kembali ke menu utama, preset tidak lagi mengulang tanpa henti, menu kategori/preset tidak terjebak saat backend gagal, dan pilihan tidak valid di menu X/R/Changelog/Kategori/Preset/Keep List memberi pesan invalid, bukan keluar diam-diam
 • Navigasi menu diperbaiki di semua menu: selesai menjalankan fitur kembali ke menu fitur itu sendiri (Tools, menu X, menu R, Changelog, Kategori, Preset, Restore, Keep List), dan 0/q naik satu tingkat, tidak lagi langsung loncat ke menu utama
 
 ━━━━━━━━━━━━━━━━━━━━
