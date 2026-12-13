@@ -408,6 +408,9 @@ unlocks the permanent-delete menu.
 🌍 Language sync for new menus
 • Menu X and menu R fully follow the selected language in all 5 languages: Indonesian, English, Korean, Japanese, and Simplified Chinese
 • Labels, hints, warnings, counts, and results are translated; note pills sit neatly below each label, aligned the same way
+• Mascot styles grew from 3 to 20: cat, bunny, robot, owl, wolf, dragon, panda, ghost, skull, penguin, alien, ninja, bug, hacker, terminal, fox, frog, bear, octopus, and rocket, each with 5 expressions and names in all 5 languages; menu number chips are aligned to the same width
+• New Changelog menu in Tools (menu k) with Indonesian and English options, readable page by page inside the script, wrapped to terminal width with gradient headings and aligned bullets
+• Menu navigation fixed everywhere: finishing a feature returns to that feature's own menu (Tools, menu X, menu R, Changelog, Category, Preset, Restore, Keep List), and 0/q goes up one level instead of jumping straight to the main menu
 • The permanent-delete confirmation word follows the language too: HAPUS PERMANEN in Indonesian, DELETE PERMANENT in the others
 
 ━━━━━━━━━━━━━━━━━━━━

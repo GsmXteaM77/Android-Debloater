@@ -949,6 +949,15 @@ STRINGS = {
         'mascot': 'Mascot', 'mascot_hint': 'pick a mascot style, or turn it off',
         'mascot_off': 'Off', 'mascot_cat': 'Cat',
         'mascot_bunny': 'Bunny', 'mascot_robot': 'Robot',
+        'mascot_owl': 'Owl', 'mascot_wolf': 'Wolf',
+        'mascot_dragon': 'Dragon', 'mascot_panda': 'Panda',
+        'mascot_ghost': 'Ghost', 'mascot_skull': 'Skull',
+        'mascot_penguin': 'Penguin', 'mascot_alien': 'Alien',
+        'mascot_ninja': 'Ninja', 'mascot_bug': 'Bug',
+        'mascot_hacker': 'Hacker', 'mascot_terminal': 'Terminal',
+        'mascot_fox': 'Fox', 'mascot_frog': 'Frog',
+        'mascot_bear': 'Bear', 'mascot_octopus': 'Octopus',
+        'mascot_rocket': 'Rocket',
         'mascot_set': 'Mascot set to {name}.', 'mascot_happy_line': 'ready when you are!',
         'mascot_sleepy_line': 'start Shizuku to wake me...', 'mascot_caution_line': 'careful, features will stop!',
         'mascot_done_line': 'yay, all done!', 'banner_style': 'Banner style',
@@ -1358,6 +1367,15 @@ STRINGS = {
         'mascot': 'Maskot', 'mascot_hint': 'pilih gaya maskot, atau matikan',
         'mascot_off': 'Mati', 'mascot_cat': 'Kucing',
         'mascot_bunny': 'Kelinci', 'mascot_robot': 'Robot',
+        'mascot_owl': 'Burung Hantu', 'mascot_wolf': 'Serigala',
+        'mascot_dragon': 'Naga', 'mascot_panda': 'Panda',
+        'mascot_ghost': 'Hantu', 'mascot_skull': 'Tengkorak',
+        'mascot_penguin': 'Penguin', 'mascot_alien': 'Alien',
+        'mascot_ninja': 'Ninja', 'mascot_bug': 'Bug',
+        'mascot_hacker': 'Hacker', 'mascot_terminal': 'Terminal',
+        'mascot_fox': 'Rubah', 'mascot_frog': 'Kodok',
+        'mascot_bear': 'Beruang', 'mascot_octopus': 'Gurita',
+        'mascot_rocket': 'Roket',
         'mascot_set': 'Maskot diatur ke {name}.', 'mascot_happy_line': 'siap kapan pun kamu siap!',
         'mascot_sleepy_line': 'nyalakan Shizuku biar aku bangun...', 'mascot_caution_line': 'hati-hati, fitur akan berhenti!',
         'mascot_done_line': 'yay, selesai!', 'banner_style': 'Gaya banner',
@@ -1705,6 +1723,15 @@ STRINGS = {
         'mascot': '마스코트', 'mascot_hint': '마스코트 스타일 선택 또는 끄기',
         'mascot_off': '끄기', 'mascot_cat': '고양이',
         'mascot_bunny': '토끼', 'mascot_robot': '로봇',
+        'mascot_owl': '부엉이', 'mascot_wolf': '늑대',
+        'mascot_dragon': '용', 'mascot_panda': '판다',
+        'mascot_ghost': '유령', 'mascot_skull': '해골',
+        'mascot_penguin': '펭귄', 'mascot_alien': '외계인',
+        'mascot_ninja': '닌자', 'mascot_bug': '버그',
+        'mascot_hacker': '해커', 'mascot_terminal': '터미널',
+        'mascot_fox': '여우', 'mascot_frog': '개구리',
+        'mascot_bear': '곰', 'mascot_octopus': '문어',
+        'mascot_rocket': '로켓',
         'mascot_set': '마스코트: {name}.', 'mascot_happy_line': '준비됐어요!',
         'mascot_sleepy_line': 'Shizuku를 켜서 깨워 주세요...', 'mascot_caution_line': '조심하세요, 기능이 멈춰요!',
         'mascot_done_line': '야호, 다 됐어요!', 'banner_style': '배너 스타일',
@@ -2045,6 +2072,15 @@ STRINGS = {
         'mascot': 'マスコット', 'mascot_hint': 'スタイル選択、またはオフ',
         'mascot_off': 'オフ', 'mascot_cat': 'ねこ',
         'mascot_bunny': 'うさぎ', 'mascot_robot': 'ロボット',
+        'mascot_owl': 'ふくろう', 'mascot_wolf': 'おおかみ',
+        'mascot_dragon': 'ドラゴン', 'mascot_panda': 'パンダ',
+        'mascot_ghost': 'おばけ', 'mascot_skull': 'どくろ',
+        'mascot_penguin': 'ペンギン', 'mascot_alien': 'エイリアン',
+        'mascot_ninja': 'にんじゃ', 'mascot_bug': 'バグ',
+        'mascot_hacker': 'ハッカー', 'mascot_terminal': 'ターミナル',
+        'mascot_fox': 'きつね', 'mascot_frog': 'かえる',
+        'mascot_bear': 'くま', 'mascot_octopus': 'たこ',
+        'mascot_rocket': 'ロケット',
         'mascot_set': 'マスコット: {name}。', 'mascot_happy_line': 'いつでも準備OK!',
         'mascot_sleepy_line': 'Shizukuを起こして...', 'mascot_caution_line': '注意、機能が止まります!',
         'mascot_done_line': 'やった、完了!', 'banner_style': 'バナー形式',
@@ -2366,6 +2402,15 @@ STRINGS = {
         'mascot': '吉祥物', 'mascot_hint': '选择吉祥物样式，或关闭',
         'mascot_off': '关', 'mascot_cat': '猫咪',
         'mascot_bunny': '兔子', 'mascot_robot': '机器人',
+        'mascot_owl': '猫头鹰', 'mascot_wolf': '狼',
+        'mascot_dragon': '龙', 'mascot_panda': '熊猫',
+        'mascot_ghost': '幽灵', 'mascot_skull': '骷髅',
+        'mascot_penguin': '企鹅', 'mascot_alien': '外星人',
+        'mascot_ninja': '忍者', 'mascot_bug': '漏洞',
+        'mascot_hacker': '黑客', 'mascot_terminal': '终端',
+        'mascot_fox': '狐狸', 'mascot_frog': '青蛙',
+        'mascot_bear': '熊', 'mascot_octopus': '章鱼',
+        'mascot_rocket': '火箭',
         'mascot_set': '吉祥物已设为 {name}。', 'mascot_happy_line': '随时准备好了!',
         'mascot_sleepy_line': '启动 Shizuku 叫醒我...', 'mascot_caution_line': '小心，功能会停止!',
         'mascot_done_line': '太棒了，完成了!', 'banner_style': '标题样式',
@@ -2523,7 +2568,11 @@ LANG = "en"
 LARGE_TEXT = False
 ANIM_PREF = True
 _ANIM_EXPLICIT = False
-MASCOT_STYLES = ("cat", "bunny", "robot", "off")
+MASCOT_STYLES = ("cat", "bunny", "robot", "owl", "wolf",
+                 "dragon", "panda", "ghost", "skull", "penguin",
+                 "alien", "ninja", "bug", "hacker", "terminal",
+                 "fox", "frog", "bear", "octopus", "rocket",
+                 "off")
 BANNER_STYLES = ("rounded", "block", "minimal", "cute")
 PROGRESS_STYLES = ("block", "heart", "star", "arrow", "wave")
 MASCOT_STYLE = "cat"
@@ -3116,7 +3165,7 @@ def _contrast_fg(rgb):
 
 
 def _chip(key, color, highlight=False):
-    text = f"[ {key} ]"
+    text = f"[ {str(key):>2} ]"
     if not USE_COLOR:
         return text
     rgb = (250, 204, 21) if highlight else _ansi_rgb(color)
@@ -3238,6 +3287,57 @@ MASCOT_FACES = {
     "robot": {"happy": "[o_o]", "sleepy": "[-_-]z",
               "surprised": "[O_O]!", "celebrate": "\\[o_o]/",
               "blink": "[-_-]"},
+    "owl": {"happy": "{o,o}", "sleepy": "{-,-}z",
+            "surprised": "{O,O}!", "celebrate": "\\{o,o}/",
+            "blink": "{-,o}"},
+    "wolf": {"happy": "/o.o\\", "sleepy": "/-.-\\z",
+             "surprised": "/O.O\\!", "celebrate": "\\/o.o\\/",
+             "blink": "/-.-\\"},
+    "dragon": {"happy": "<o.o>", "sleepy": "<-.- >z",
+               "surprised": "<O.O>!", "celebrate": "\\<o.o>/",
+               "blink": "<-.- >"},
+    "panda": {"happy": "(o.o)", "sleepy": "(-.-)z",
+              "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+              "blink": "(-.-)"},
+    "ghost": {"happy": "~o.o~", "sleepy": "~-.-~z",
+              "surprised": "~O.O~!", "celebrate": "\\~o.o~/",
+              "blink": "~-.-~"},
+    "skull": {"happy": "[x_x]", "sleepy": "[x_x]z",
+              "surprised": "[O_O]!", "celebrate": "\\[x_x]/",
+              "blink": "[-_-]"},
+    "penguin": {"happy": "(o.o)", "sleepy": "(-.-)z",
+                "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+                "blink": "(-.-)"},
+    "alien": {"happy": "{o_o}", "sleepy": "{-_-}z",
+              "surprised": "{O_O}!", "celebrate": "\\{o_o}/",
+              "blink": "{-_-}"},
+    "ninja": {"happy": "[o_o]", "sleepy": "[-_-]z",
+              "surprised": "[O_O]!", "celebrate": "\\[o_o]/",
+              "blink": "[-_-]"},
+    "bug": {"happy": "/o.o\\", "sleepy": "/-.-\\z",
+            "surprised": "/O.O\\!", "celebrate": "\\/o.o\\/",
+            "blink": "/-.-\\"},
+    "hacker": {"happy": "(o_o)", "sleepy": "(-_-)z",
+               "surprised": "(O_O)!", "celebrate": "\\(o_o)/",
+               "blink": "(-_-)"},
+    "terminal": {"happy": "[>_]", "sleepy": "[>_]z",
+                 "surprised": "[>O]!", "celebrate": "\\[>_]/",
+                 "blink": "[>-]"},
+    "fox": {"happy": "/o.o\\", "sleepy": "/-.-\\z",
+            "surprised": "/O.O\\!", "celebrate": "\\/o.o\\/",
+            "blink": "/-.-\\"},
+    "frog": {"happy": "(o.o)", "sleepy": "(-.-)z",
+             "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+             "blink": "(-.-)"},
+    "bear": {"happy": "(o.o)", "sleepy": "(-.-)z",
+             "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+             "blink": "(-.-)"},
+    "octopus": {"happy": "(o.o)", "sleepy": "(-.-)z",
+                "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+                "blink": "(-.-)"},
+    "rocket": {"happy": "(o.o)", "sleepy": "(-.-)z",
+               "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+               "blink": "(-.-)"},
 }
 
 
@@ -3259,6 +3359,23 @@ MASCOT_ART = {
     "cat": ("  /\\_/\\  ", "  > ^ <  "),
     "bunny": ("  (\\_/)  ", "  (> <)  "),
     "robot": ("   ___   ", "  |___|  "),
+    "owl": ("  /\\_/\\  ", "  > v <  "),
+    "wolf": ("  /\\_/\\  ", "  \\___/  "),
+    "dragon": ("  /\\^/\\  ", "  \\vvv/  "),
+    "panda": ("  ()_()  ", "  > w <  "),
+    "ghost": ("   ___   ", "  ~~~~~  "),
+    "skull": ("   ___   ", "  |_|_|  "),
+    "penguin": ("   .--.  ", "  <(  )> "),
+    "alien": ("   ___   ", "  \\___/  "),
+    "ninja": ("  _____  ", "  |###|  "),
+    "bug": ("  \\ | /  ", "  /_|_\\  "),
+    "hacker": ("   ___   ", "  /___\\  "),
+    "terminal": ("  _____  ", "  |___|  "),
+    "fox": ("  /\\_/\\  ", "  \\ v /  "),
+    "frog": ("  @   @  ", "  >___<  "),
+    "bear": ("  ()_()  ", "  > w <  "),
+    "octopus": ("   ___   ", "  /|/|\\  "),
+    "rocket": ("    ^    ", "  /___\\  "),
 }
 MASCOT_ART_FACES = {
     "cat": {"happy": "(=^w^=)", "sleepy": "(=-.-=)z",
@@ -3270,6 +3387,57 @@ MASCOT_ART_FACES = {
     "robot": {"happy": "[o_o]", "sleepy": "[-_-]z",
               "surprised": "[O_O]!", "celebrate": "\\[o_o]/",
               "blink": "[-_-]"},
+    "owl": {"happy": "{o,o}", "sleepy": "{-,-}z",
+            "surprised": "{O,O}!", "celebrate": "\\{o,o}/",
+            "blink": "{-,o}"},
+    "wolf": {"happy": "/o.o\\", "sleepy": "/-.-\\z",
+             "surprised": "/O.O\\!", "celebrate": "\\/o.o\\/",
+             "blink": "/-.-\\"},
+    "dragon": {"happy": "<o.o>", "sleepy": "<-.- >z",
+               "surprised": "<O.O>!", "celebrate": "\\<o.o>/",
+               "blink": "<-.- >"},
+    "panda": {"happy": "(o.o)", "sleepy": "(-.-)z",
+              "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+              "blink": "(-.-)"},
+    "ghost": {"happy": "~o.o~", "sleepy": "~-.-~z",
+              "surprised": "~O.O~!", "celebrate": "\\~o.o~/",
+              "blink": "~-.-~"},
+    "skull": {"happy": "[x_x]", "sleepy": "[x_x]z",
+              "surprised": "[O_O]!", "celebrate": "\\[x_x]/",
+              "blink": "[-_-]"},
+    "penguin": {"happy": "(o.o)", "sleepy": "(-.-)z",
+                "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+                "blink": "(-.-)"},
+    "alien": {"happy": "{o_o}", "sleepy": "{-_-}z",
+              "surprised": "{O_O}!", "celebrate": "\\{o_o}/",
+              "blink": "{-_-}"},
+    "ninja": {"happy": "[o_o]", "sleepy": "[-_-]z",
+              "surprised": "[O_O]!", "celebrate": "\\[o_o]/",
+              "blink": "[-_-]"},
+    "bug": {"happy": "/o.o\\", "sleepy": "/-.-\\z",
+            "surprised": "/O.O\\!", "celebrate": "\\/o.o\\/",
+            "blink": "/-.-\\"},
+    "hacker": {"happy": "(o_o)", "sleepy": "(-_-)z",
+               "surprised": "(O_O)!", "celebrate": "\\(o_o)/",
+               "blink": "(-_-)"},
+    "terminal": {"happy": "[>_]", "sleepy": "[>_]z",
+                 "surprised": "[>O]!", "celebrate": "\\[>_]/",
+                 "blink": "[>-]"},
+    "fox": {"happy": "/o.o\\", "sleepy": "/-.-\\z",
+            "surprised": "/O.O\\!", "celebrate": "\\/o.o\\/",
+            "blink": "/-.-\\"},
+    "frog": {"happy": "(o.o)", "sleepy": "(-.-)z",
+             "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+             "blink": "(-.-)"},
+    "bear": {"happy": "(o.o)", "sleepy": "(-.-)z",
+             "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+             "blink": "(-.-)"},
+    "octopus": {"happy": "(o.o)", "sleepy": "(-.-)z",
+                "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+                "blink": "(-.-)"},
+    "rocket": {"happy": "(o.o)", "sleepy": "(-.-)z",
+               "surprised": "(O.O)!", "celebrate": "\\(o.o)/",
+               "blink": "(-.-)"},
 }
 
 
@@ -12700,64 +12868,67 @@ def permanent_remove_pkg(pkg, installed):
 
 
 def permanent_menu():
-    header(T("perm_menu"))
-    section(T("perm_title_del"), C.RED)
-    if detect_backend(force=True) != "root":
-        err(T("perm_root_only"))
-        dim("    " + T("perm_shizuku_note"))
+    while True:
+        header(T("perm_menu"))
+        section(T("perm_title_del"), C.RED)
+        if detect_backend(force=True) != "root":
+            err(T("perm_root_only"))
+            dim("    " + T("perm_shizuku_note"))
+            pause()
+            break
+        warn(T("perm_warn"))
+        dim("    " + T("perm_note1"))
+        dim("    " + T("perm_note2"))
+        dim("    " + T("perm_note3"))
+        dim("    " + T("perm_note4"))
+        print()
+        choice_row(1, T("perm_safe"), T("perm_recommended"),
+                   note_below=True)
+        choice_row(2, T("perm_caution"), T("perm_features"),
+                   note_below=True)
+        choice_row(3, T("perm_reinstall"), T("perm_restore_hint"),
+                   note_below=True)
+        choice_row(0, T("back"), color=C.RED)
+        choice = prompt(f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} ").strip()
+        if choice == "3":
+            reinstall_from_backup()
+            continue
+        if choice not in ("1", "2"):
+            break
+        targets_list = SAFE if choice == "1" else CAUTION
+        installed = installed_packages_result()
+        if installed is None:
+            err(T("shizuku_not_running"))
+            pause()
+            continue
+        targets = [p for p in targets_list
+                   if p in installed and not is_never(p)]
+        if not targets:
+            ok(T("perm_none_del"))
+            pause()
+            continue
+        section(T("perm_count", n=len(targets)), C.RED)
+        for pkg in targets[:30]:
+            list_row(f"  {pkg}")
+        if len(targets) > 30:
+            dim("    " + T("perm_more", n=len(targets) - 30))
+        print()
+        confirm = prompt(
+            f"{C.RED}{T('perm_confirm')}{C.RESET} ").strip()
+        if confirm.upper() != T("perm_confirm_word"):
+            warn(T("cancelled"))
+            pause()
+            continue
+        done = 0
+        for pkg in targets:
+            if permanent_remove_pkg(pkg, installed):
+                done += 1
+        ok(T("perm_done", done=done, total=len(targets)))
+        dim("    " + T("perm_backup_at"))
+        offer_reboot()
         pause()
-        return False
-    warn(T("perm_warn"))
-    dim("    " + T("perm_note1"))
-    dim("    " + T("perm_note2"))
-    dim("    " + T("perm_note3"))
-    dim("    " + T("perm_note4"))
-    print()
-    choice_row(1, T("perm_safe"), T("perm_recommended"),
-               note_below=True)
-    choice_row(2, T("perm_caution"), T("perm_features"),
-               note_below=True)
-    choice_row(3, T("perm_reinstall"), T("perm_restore_hint"),
-               note_below=True)
-    choice_row(0, T("back"), color=C.RED)
-    choice = prompt(f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} ").strip()
-    if choice == "3":
-        return reinstall_from_backup()
-    if choice not in ("1", "2"):
-        return False
-    targets_list = SAFE if choice == "1" else CAUTION
-    installed = installed_packages_result()
-    if installed is None:
-        err(T("shizuku_not_running"))
-        pause()
-        return False
-    targets = [p for p in targets_list
-               if p in installed and not is_never(p)]
-    if not targets:
-        ok(T("perm_none_del"))
-        pause()
-        return True
-    section(T("perm_count", n=len(targets)), C.RED)
-    for pkg in targets[:30]:
-        list_row(f"  {pkg}")
-    if len(targets) > 30:
-        dim("    " + T("perm_more", n=len(targets) - 30))
-    print()
-    confirm = prompt(
-        f"{C.RED}{T('perm_confirm')}{C.RESET} ").strip()
-    if confirm.upper() != T("perm_confirm_word"):
-        warn(T("cancelled"))
-        pause()
-        return False
-    done = 0
-    for pkg in targets:
-        if permanent_remove_pkg(pkg, installed):
-            done += 1
-    ok(T("perm_done", done=done, total=len(targets)))
-    dim("    " + T("perm_backup_at"))
-    offer_reboot()
-    pause()
-    return done > 0
+        done > 0
+        continue
 
 
 def _permanent_backup_packages():
@@ -12871,35 +13042,37 @@ def disable_caution():
 
 
 def category_menu():
-    header("Disable by category")
-    section("Disable by category", C.CYAN)
-    if not check_rish():
-        pause()
-        return False
-    installed = installed_packages()
-    if installed is None:
-        err(T("query_failed"))
-        pause()
-        return False
-    pool = [p for p in SAFE + CAUTION if p in installed and brand_relevant(p)]
-    counts = [len([p for p in pool if categorize(p) == cat])
-              for cat in CATEGORIES]
-    def render():
+    while True:
         header("Disable by category")
         section("Disable by category", C.CYAN)
-        for i, cat in enumerate(CATEGORIES, 1):
-            choice_row(i, cat_name(cat), f"({counts[i - 1]} {T('installed')})")
-        choice_row(0, T("back"), color=C.RED)
-    render()
-    choice = menu_prompt(
-        f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_category')}{C.RESET}",
-        render).strip()
-    picked = safe_int(choice, 1, len(CATEGORIES))
-    if picked is None:
-        return False
-    cat = CATEGORIES[picked - 1]
-    targets = [p for p in SAFE + CAUTION if categorize(p) == cat]
-    return _disable_batch(targets, cat)
+        if not check_rish():
+            pause()
+            continue
+        installed = installed_packages()
+        if installed is None:
+            err(T("query_failed"))
+            pause()
+            continue
+        pool = [p for p in SAFE + CAUTION if p in installed and brand_relevant(p)]
+        counts = [len([p for p in pool if categorize(p) == cat])
+                  for cat in CATEGORIES]
+        def render():
+            header("Disable by category")
+            section("Disable by category", C.CYAN)
+            for i, cat in enumerate(CATEGORIES, 1):
+                choice_row(i, cat_name(cat), f"({counts[i - 1]} {T('installed')})")
+            choice_row(0, T("back"), color=C.RED)
+        render()
+        choice = menu_prompt(
+            f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_category')}{C.RESET}",
+            render).strip()
+        picked = safe_int(choice, 1, len(CATEGORIES))
+        if picked is None:
+            break
+        cat = CATEGORIES[picked - 1]
+        targets = [p for p in SAFE + CAUTION if categorize(p) == cat]
+        _disable_batch(targets, cat)
+        continue
 
 
 def restore_packages(pkgs, label):
@@ -12960,180 +13133,187 @@ def restore_packages(pkgs, label):
 
 
 def restore_menu():
-    header("Restore / undo")
-    section("Restore / undo", C.CYAN)
-    if not check_rish():
-        pause()
-        return False
-    backup = backup_record()
-    sessions = sorted(SESSION_DIR.glob("session-*.txt")) if SESSION_DIR.exists() else []
-    points = sorted(SESSION_DIR.glob("restore-point-*.txt")) if SESSION_DIR.exists() else []
-    if YES_MODE:
-        disabled_now = disabled_packages_result()
-        if disabled_now is None:
-            err(T("query_failed"))
-            return False
-        ready = [pkg for pkg in dict.fromkeys(backup)
-                 if pkg in disabled_now
-                 and (pkg in SAFE_SET or pkg in CAUTION_SET)]
-        if not ready:
-            ready = sorted(p for p in disabled_now
-                           if p in SAFE_SET or p in CAUTION_SET)
-        if not ready:
-            warn(T("nothing_restore"))
-            return False
-        return restore_packages(ready, "all")
-    def render():
+    while True:
         header("Restore / undo")
         section("Restore / undo", C.CYAN)
-        choice_row(1, T("restore_all"), f"({len(backup)} {T('packages')})")
-        choice_row(2, T("restore_selected"))
-        choice_row(3, T("restore_session"), f"({len(sessions)} {T('sessions')})")
-        choice_row(4, T("restore_point_menu"), f"({len(points)} {T('points')})")
-        choice_row(0, T("back"), color=C.RED)
-        if uninstalled_record():
-            warn(T("restore_uninstalled_note",
-                   n=len(uninstalled_record())))
-    render()
-    choice = menu_prompt(
-        f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} ",
-        render).strip()
-    if choice == "1":
-        if backup:
+        if not check_rish():
+            pause()
+            break
+        backup = backup_record()
+        sessions = sorted(SESSION_DIR.glob("session-*.txt")) if SESSION_DIR.exists() else []
+        points = sorted(SESSION_DIR.glob("restore-point-*.txt")) if SESSION_DIR.exists() else []
+        if YES_MODE:
             disabled_now = disabled_packages_result()
             if disabled_now is None:
                 err(T("query_failed"))
-                pause()
-                return False
+                break
             ready = [pkg for pkg in dict.fromkeys(backup)
-                     if valid_package(pkg) and not is_never(pkg)
-                     and pkg in disabled_now]
-            skipped = len(set(backup)) - len(ready)
-            if skipped:
-                warn(T("restore_skipped", n=skipped))
+                     if pkg in disabled_now
+                     and (pkg in SAFE_SET or pkg in CAUTION_SET)]
+            if not ready:
+                ready = sorted(p for p in disabled_now
+                               if p in SAFE_SET or p in CAUTION_SET)
             if not ready:
                 warn(T("nothing_restore"))
-                pause()
-                return False
-            for pkg in ready:
-                list_row(f"  {C.CYAN}<{C.RESET} {app_label(pkg)} {C.DIM}{C.GRAY}{pkg}{C.RESET}")
-            if prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('restore_all_q', n=len(ready))}{C.RESET}").strip().lower() == "y":
-                return restore_packages(ready, "all")
-            warn(T("cancelled"))
-            pause()
-            return False
-        else:
-            disabled_result = disabled_packages_result()
-            if disabled_result is None:
-                err(T("query_failed"))
-                pause()
-                return False
-            disabled_now = sorted(p for p in disabled_result
-                                  if p in SAFE or p in CAUTION)
-            if not disabled_now:
-                ok(T("backup_empty_ok"))
-                pause()
-                return False
-            warn(T("backup_empty_disabled", n=len(disabled_now)))
-            for pkg in disabled_now:
-                list_row(f"  {C.CYAN}<{C.RESET} {app_label(pkg)} {C.DIM}{C.GRAY}{pkg}{C.RESET}")
-            dim("    " + T("outside_note"))
-            if prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('enable_these_q', n=len(disabled_now))}{C.RESET}").strip().lower() == "y":
-                return restore_packages(disabled_now, "currently disabled")
-            warn(T("cancelled"))
-            pause()
-            return False
-    elif choice == "2":
-        if not backup:
-            warn(T("backup_empty"))
-            pause()
-            return False
-        for i, p in enumerate(backup, 1):
-            list_row(f"  {C.GRAY}{i:3d}.{C.RESET} {p}")
-        prompt_hint(T("numbers_hint"))
-        answer = prompt(f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('restore_numbers')}{C.RESET}").strip()
-        if answer.lower() == "q":
-            return False
-        picked = parse_exclude(answer, len(backup))
-        chosen = [backup[i - 1] for i in sorted(picked)]
-        if not chosen:
-            warn(T("nothing_restore"))
-            pause()
-            return False
-        for pkg in chosen:
-            list_row(f"  {C.CYAN}<{C.RESET} {app_label(pkg)} {C.DIM}{C.GRAY}{pkg}{C.RESET}")
-        if prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('restore_all_q', n=len(chosen))}{C.RESET}").strip().lower() != "y":
-            warn(T("cancelled"))
-            pause()
-            return False
-        return restore_packages(chosen, "selected")
-    elif choice == "3":
-        if not sessions:
-            warn(T("no_sessions"))
-            pause()
-            return False
-        for i, f in enumerate(sessions, 1):
-            list_row(f"  {C.GRAY}{i:3d}.{C.RESET} {f.name} {C.GRAY}({len(read_package_file(f))} {T('packages')}){C.RESET}")
-        answer = prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('session_number')}{C.RESET}").strip()
-        picked = safe_int(answer, 1, len(sessions))
-        if picked is None:
-            return False
-        chosen = read_package_file(sessions[picked - 1])
-        if not chosen:
-            warn(T("nothing_restore"))
-            pause()
-            return False
-        for pkg in chosen:
-            list_row(f"  {C.CYAN}<{C.RESET} {app_label(pkg)} {C.DIM}{C.GRAY}{pkg}{C.RESET}")
-        if prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('restore_all_q', n=len(chosen))}{C.RESET}").strip().lower() != "y":
-            warn(T("cancelled"))
-            pause()
-            return False
-        return restore_packages(chosen, sessions[picked - 1].name)
-    elif choice == "4":
-        if not points:
-            warn(T("no_points"))
-            pause()
-            return False
-        for i, f in enumerate(points, 1):
-            list_row(f"  {C.GRAY}{i:3d}.{C.RESET} {f.name}")
-        answer = prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('point_number')}{C.RESET}").strip()
-        picked = safe_int(answer, 1, len(points))
-        if picked is None:
-            return False
-        if True:
-            point = points[picked - 1]
-            disabled_then = set()
-            in_disabled = False
-            for line in (read_text_safe(point) or "").splitlines():
-                if line.startswith("# Disabled packages"):
-                    in_disabled = True
+                break
+            restore_packages(ready, "all")
+            break
+        def render():
+            header("Restore / undo")
+            section("Restore / undo", C.CYAN)
+            choice_row(1, T("restore_all"), f"({len(backup)} {T('packages')})")
+            choice_row(2, T("restore_selected"))
+            choice_row(3, T("restore_session"), f"({len(sessions)} {T('sessions')})")
+            choice_row(4, T("restore_point_menu"), f"({len(points)} {T('points')})")
+            choice_row(0, T("back"), color=C.RED)
+            if uninstalled_record():
+                warn(T("restore_uninstalled_note",
+                       n=len(uninstalled_record())))
+        render()
+        choice = menu_prompt(
+            f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} ",
+            render).strip()
+        if choice == "1":
+            if backup:
+                disabled_now = disabled_packages_result()
+                if disabled_now is None:
+                    err(T("query_failed"))
+                    pause()
                     continue
-                if not in_disabled:
+                ready = [pkg for pkg in dict.fromkeys(backup)
+                         if valid_package(pkg) and not is_never(pkg)
+                         and pkg in disabled_now]
+                skipped = len(set(backup)) - len(ready)
+                if skipped:
+                    warn(T("restore_skipped", n=skipped))
+                if not ready:
+                    warn(T("nothing_restore"))
+                    pause()
                     continue
-                line = line.strip().lstrip("#").strip()
-                if valid_package(line):
-                    disabled_then.add(line)
-            now_result = disabled_packages_result()
-            if now_result is None:
-                err(T("query_failed"))
+                for pkg in ready:
+                    list_row(f"  {C.CYAN}<{C.RESET} {app_label(pkg)} {C.DIM}{C.GRAY}{pkg}{C.RESET}")
+                if prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('restore_all_q', n=len(ready))}{C.RESET}").strip().lower() == "y":
+                    restore_packages(ready, "all")
+                    continue
+                warn(T("cancelled"))
                 pause()
-                return False
-            now = {p for p in now_result if p in SAFE or p in CAUTION}
-            revert = sorted(now - disabled_then)
-            if not revert:
-                ok(T("nothing_after_point"))
+                continue
+            else:
+                disabled_result = disabled_packages_result()
+                if disabled_result is None:
+                    err(T("query_failed"))
+                    pause()
+                    continue
+                disabled_now = sorted(p for p in disabled_result
+                                      if p in SAFE or p in CAUTION)
+                if not disabled_now:
+                    ok(T("backup_empty_ok"))
+                    pause()
+                    continue
+                warn(T("backup_empty_disabled", n=len(disabled_now)))
+                for pkg in disabled_now:
+                    list_row(f"  {C.CYAN}<{C.RESET} {app_label(pkg)} {C.DIM}{C.GRAY}{pkg}{C.RESET}")
+                dim("    " + T("outside_note"))
+                if prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('enable_these_q', n=len(disabled_now))}{C.RESET}").strip().lower() == "y":
+                    restore_packages(disabled_now, "currently disabled")
+                    continue
+                warn(T("cancelled"))
                 pause()
-                return False
-            info(T("disabled_after_point", n=len(revert), name=point.name))
-            for pkg in revert:
+                continue
+        elif choice == "2":
+            if not backup:
+                warn(T("backup_empty"))
+                pause()
+                continue
+            for i, p in enumerate(backup, 1):
+                list_row(f"  {C.GRAY}{i:3d}.{C.RESET} {p}")
+            prompt_hint(T("numbers_hint"))
+            answer = prompt(f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('restore_numbers')}{C.RESET}").strip()
+            if answer.lower() == "q":
+                continue
+            picked = parse_exclude(answer, len(backup))
+            chosen = [backup[i - 1] for i in sorted(picked)]
+            if not chosen:
+                warn(T("nothing_restore"))
+                pause()
+                continue
+            for pkg in chosen:
                 list_row(f"  {C.CYAN}<{C.RESET} {app_label(pkg)} {C.DIM}{C.GRAY}{pkg}{C.RESET}")
-            if prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('enable_them_q')}{C.RESET}").strip().lower() == "y":
-                return restore_packages(revert, f"restore point {point.name}")
-            warn(T("cancelled"))
-            pause()
-            return False
-    return False
+            if prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('restore_all_q', n=len(chosen))}{C.RESET}").strip().lower() != "y":
+                warn(T("cancelled"))
+                pause()
+                continue
+            restore_packages(chosen, "selected")
+            continue
+        elif choice == "3":
+            if not sessions:
+                warn(T("no_sessions"))
+                pause()
+                continue
+            for i, f in enumerate(sessions, 1):
+                list_row(f"  {C.GRAY}{i:3d}.{C.RESET} {f.name} {C.GRAY}({len(read_package_file(f))} {T('packages')}){C.RESET}")
+            answer = prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('session_number')}{C.RESET}").strip()
+            picked = safe_int(answer, 1, len(sessions))
+            if picked is None:
+                continue
+            chosen = read_package_file(sessions[picked - 1])
+            if not chosen:
+                warn(T("nothing_restore"))
+                pause()
+                continue
+            for pkg in chosen:
+                list_row(f"  {C.CYAN}<{C.RESET} {app_label(pkg)} {C.DIM}{C.GRAY}{pkg}{C.RESET}")
+            if prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('restore_all_q', n=len(chosen))}{C.RESET}").strip().lower() != "y":
+                warn(T("cancelled"))
+                pause()
+                continue
+            restore_packages(chosen, sessions[picked - 1].name)
+            continue
+        elif choice == "4":
+            if not points:
+                warn(T("no_points"))
+                pause()
+                continue
+            for i, f in enumerate(points, 1):
+                list_row(f"  {C.GRAY}{i:3d}.{C.RESET} {f.name}")
+            answer = prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('point_number')}{C.RESET}").strip()
+            picked = safe_int(answer, 1, len(points))
+            if picked is None:
+                continue
+            if True:
+                point = points[picked - 1]
+                disabled_then = set()
+                in_disabled = False
+                for line in (read_text_safe(point) or "").splitlines():
+                    if line.startswith("# Disabled packages"):
+                        in_disabled = True
+                        continue
+                    if not in_disabled:
+                        continue
+                    line = line.strip().lstrip("#").strip()
+                    if valid_package(line):
+                        disabled_then.add(line)
+                now_result = disabled_packages_result()
+                if now_result is None:
+                    err(T("query_failed"))
+                    pause()
+                    continue
+                now = {p for p in now_result if p in SAFE or p in CAUTION}
+                revert = sorted(now - disabled_then)
+                if not revert:
+                    ok(T("nothing_after_point"))
+                    pause()
+                    continue
+                info(T("disabled_after_point", n=len(revert), name=point.name))
+                for pkg in revert:
+                    list_row(f"  {C.CYAN}<{C.RESET} {app_label(pkg)} {C.DIM}{C.GRAY}{pkg}{C.RESET}")
+                if prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('enable_them_q')}{C.RESET}").strip().lower() == "y":
+                    restore_packages(revert, f"restore point {point.name}")
+                    continue
+                warn(T("cancelled"))
+                pause()
+                continue
+        continue
 
 
 def search_package(keyword=None):
@@ -13936,31 +14116,33 @@ def reboot_device(ask=True, mode="normal"):
 
 
 def reboot_menu():
-    header(T("rb_title"))
-    section(T("rb_title"), C.CYAN)
-    samsung = (getprop("ro.product.brand") or "").lower() == "samsung"
-    choice_row(1, T("rb_soft"), T("rb_soft_hint"), note_below=True)
-    choice_row(2, T("rb_normal"), T("rb_normal_hint"), note_below=True)
-    choice_row(3, T("rb_recovery"), T("rb_recovery_hint"), note_below=True)
-    choice_row(4, T("rb_fastboot"), T("rb_fastboot_hint"), note_below=True)
-    if samsung:
-        choice_row(5, T("rb_download"), T("rb_download_hint"),
-                   note_below=True)
-    else:
-        choice_row(5, T("rb_bootloader"), T("rb_bootloader_hint"),
-                   note_below=True)
-    choice_row(0, T("back"), color=C.RED)
-    choice = prompt(
-        f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} "
-    ).strip()
-    modes = {"1": "soft", "2": "normal", "3": "recovery",
-             "4": "fastboot",
-             "5": "download" if samsung else "bootloader"}
-    if choice not in modes:
-        return False
-    result = reboot_device(ask=True, mode=modes[choice])
-    pause()
-    return result
+    while True:
+        header(T("rb_title"))
+        section(T("rb_title"), C.CYAN)
+        samsung = (getprop("ro.product.brand") or "").lower() == "samsung"
+        choice_row(1, T("rb_soft"), T("rb_soft_hint"), note_below=True)
+        choice_row(2, T("rb_normal"), T("rb_normal_hint"), note_below=True)
+        choice_row(3, T("rb_recovery"), T("rb_recovery_hint"), note_below=True)
+        choice_row(4, T("rb_fastboot"), T("rb_fastboot_hint"), note_below=True)
+        if samsung:
+            choice_row(5, T("rb_download"), T("rb_download_hint"),
+                       note_below=True)
+        else:
+            choice_row(5, T("rb_bootloader"), T("rb_bootloader_hint"),
+                       note_below=True)
+        choice_row(0, T("back"), color=C.RED)
+        choice = prompt(
+            f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} "
+        ).strip()
+        modes = {"1": "soft", "2": "normal", "3": "recovery",
+                 "4": "fastboot",
+                 "5": "download" if samsung else "bootloader"}
+        if choice not in modes:
+            break
+        result = reboot_device(ask=True, mode=modes[choice])
+        pause()
+        result
+        continue
 
 
 def offer_reboot():
@@ -14144,46 +14326,48 @@ PRESETS = [
 
 
 def preset_menu(name=None):
-    header("Preset profiles")
-    section("Preset profiles", C.PURPLE)
-    if not check_rish():
-        pause()
-        return False
-    installed = installed_packages()
-    if installed is None:
-        err(T("query_failed"))
-        pause()
-        return False
-    if not name:
-        counts = [len([p for p in preset_packages(key)
-                       if p in installed and brand_relevant(p)])
-                  for key, desc in PRESETS]
-        def render():
-            header("Preset profiles")
-            section("Preset profiles", C.PURPLE)
-            for i, (key, desc) in enumerate(PRESETS, 1):
-                choice_row(i, key.capitalize(), f"({counts[i - 1]} {T('installed')})")
-                dim("       " + T("preset_" + key))
-                if LARGE_TEXT:
-                    print()
-            choice_row(0, T("back"), color=C.RED)
-        render()
-        choice = menu_prompt(
-            f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_preset')}{C.RESET}",
-            render).strip()
-        picked = safe_int(choice, 1, len(PRESETS))
-        if picked is None:
-            return False
-        name = PRESETS[picked - 1][0]
-    targets = preset_packages(name)
-    if not targets:
-        err(T("unknown_preset", name=name))
-        pause()
-        return False
-    if name == "aggressive":
-        warn(T("aggressive_warn"))
-        dim("    " + T("aggressive_note"))
-    return _disable_batch(targets, f"Preset: {name.capitalize()}")
+    while True:
+        header("Preset profiles")
+        section("Preset profiles", C.PURPLE)
+        if not check_rish():
+            pause()
+            continue
+        installed = installed_packages()
+        if installed is None:
+            err(T("query_failed"))
+            pause()
+            continue
+        if not name:
+            counts = [len([p for p in preset_packages(key)
+                           if p in installed and brand_relevant(p)])
+                      for key, desc in PRESETS]
+            def render():
+                header("Preset profiles")
+                section("Preset profiles", C.PURPLE)
+                for i, (key, desc) in enumerate(PRESETS, 1):
+                    choice_row(i, key.capitalize(), f"({counts[i - 1]} {T('installed')})")
+                    dim("       " + T("preset_" + key))
+                    if LARGE_TEXT:
+                        print()
+                choice_row(0, T("back"), color=C.RED)
+            render()
+            choice = menu_prompt(
+                f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_preset')}{C.RESET}",
+                render).strip()
+            picked = safe_int(choice, 1, len(PRESETS))
+            if picked is None:
+                break
+            name = PRESETS[picked - 1][0]
+        targets = preset_packages(name)
+        if not targets:
+            err(T("unknown_preset", name=name))
+            pause()
+            continue
+        if name == "aggressive":
+            warn(T("aggressive_warn"))
+            dim("    " + T("aggressive_note"))
+        _disable_batch(targets, f"Preset: {name.capitalize()}")
+        continue
 
 
 def save_keep_list(pkgs):
@@ -14200,84 +14384,88 @@ def save_keep_list(pkgs):
 
 
 def keep_list_menu():
-    keep = keep_list()
-    def render():
-        section("Keep list manager", C.CYAN)
-        if keep:
-            info(T("keep_current", n=len(keep)))
-            for pkg in sorted(keep):
-                list_row(f"  {C.CYAN}*{C.RESET} {app_label(pkg, online=False)} {C.DIM}{C.GRAY}{pkg}{C.RESET}")
-        else:
-            dim(T("keep_empty"))
-        print()
-        choice_row(1, T("keep_add"))
-        choice_row(2, T("keep_remove"))
-        choice_row(3, T("keep_template"))
-        choice_row(0, T("back"), color=C.RED)
-    render()
-    choice = menu_prompt(
-        f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} ",
-        render).strip()
-    if choice == "1":
-        installed = installed_packages()
-        if installed is None:
-            err(T("query_failed"))
+    while True:
+        keep = keep_list()
+        def render():
+            section("Keep list manager", C.CYAN)
+            if keep:
+                info(T("keep_current", n=len(keep)))
+                for pkg in sorted(keep):
+                    list_row(f"  {C.CYAN}*{C.RESET} {app_label(pkg, online=False)} {C.DIM}{C.GRAY}{pkg}{C.RESET}")
+            else:
+                dim(T("keep_empty"))
+            print()
+            choice_row(1, T("keep_add"))
+            choice_row(2, T("keep_remove"))
+            choice_row(3, T("keep_template"))
+            choice_row(0, T("back"), color=C.RED)
+        render()
+        choice = menu_prompt(
+            f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} ",
+            render).strip()
+        if choice == "1":
+            installed = installed_packages()
+            if installed is None:
+                err(T("query_failed"))
+                pause()
+                continue
+            pool = [p for p in SAFE + CAUTION
+                    if p in installed and brand_relevant(p) and p not in keep]
+            if not pool:
+                warn(T("no_add_left"))
+                pause()
+                continue
+            for i, pkg in enumerate(pool, 1):
+                tag = "CAUTION" if pkg in CAUTION else "SAFE"
+                list_row(f"  {C.GRAY}{i:3d}.{C.RESET} {tag:7s} {app_label(pkg)}")
+                list_row(f"       {C.DIM}{C.GRAY}{pkg}{C.RESET}")
+            prompt_hint(T("numbers_hint"))
+            answer = prompt(f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('add_numbers')}{C.RESET}").strip()
+            picked = parse_exclude(answer, len(pool))
+            if not picked:
+                warn(T("nothing_added"))
+                pause()
+                continue
+            added = [pool[i - 1] for i in sorted(picked)]
+            saved = save_keep_list(keep | set(added))
+            if not saved:
+                warn(T("write_failed", path=str(KEEP_FILE)))
+            else:
+                ok(T("added_keep", n=len(added)))
+            log_event(f"KEEP LIST ADD {','.join(added)}")
             pause()
-            return False
-        pool = [p for p in SAFE + CAUTION
-                if p in installed and brand_relevant(p) and p not in keep]
-        if not pool:
-            warn(T("no_add_left"))
+            saved
+            continue
+        elif choice == "2":
+            if not keep:
+                warn(T("keep_empty"))
+                pause()
+                continue
+            current = sorted(keep)
+            for i, pkg in enumerate(current, 1):
+                list_row(f"  {C.GRAY}{i:3d}.{C.RESET} {app_label(pkg, online=False)}")
+                list_row(f"       {C.DIM}{C.GRAY}{pkg}{C.RESET}")
+            prompt_hint(T("numbers_hint"))
+            answer = prompt(f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('remove_numbers')}{C.RESET}").strip()
+            picked = parse_exclude(answer, len(current))
+            if not picked:
+                warn(T("nothing_removed"))
+                pause()
+                continue
+            removed = [current[i - 1] for i in sorted(picked)]
+            saved = save_keep_list(keep - set(removed))
+            if not saved:
+                warn(T("write_failed", path=str(KEEP_FILE)))
+            else:
+                ok(T("removed_keep", n=len(removed)))
+            log_event(f"KEEP LIST REMOVE {','.join(removed)}")
             pause()
-            return False
-        for i, pkg in enumerate(pool, 1):
-            tag = "CAUTION" if pkg in CAUTION else "SAFE"
-            list_row(f"  {C.GRAY}{i:3d}.{C.RESET} {tag:7s} {app_label(pkg)}")
-            list_row(f"       {C.DIM}{C.GRAY}{pkg}{C.RESET}")
-        prompt_hint(T("numbers_hint"))
-        answer = prompt(f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('add_numbers')}{C.RESET}").strip()
-        picked = parse_exclude(answer, len(pool))
-        if not picked:
-            warn(T("nothing_added"))
-            pause()
-            return False
-        added = [pool[i - 1] for i in sorted(picked)]
-        saved = save_keep_list(keep | set(added))
-        if not saved:
-            warn(T("write_failed", path=str(KEEP_FILE)))
-        else:
-            ok(T("added_keep", n=len(added)))
-        log_event(f"KEEP LIST ADD {','.join(added)}")
-        pause()
-        return saved
-    elif choice == "2":
-        if not keep:
-            warn(T("keep_empty"))
-            pause()
-            return False
-        current = sorted(keep)
-        for i, pkg in enumerate(current, 1):
-            list_row(f"  {C.GRAY}{i:3d}.{C.RESET} {app_label(pkg, online=False)}")
-            list_row(f"       {C.DIM}{C.GRAY}{pkg}{C.RESET}")
-        prompt_hint(T("numbers_hint"))
-        answer = prompt(f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('remove_numbers')}{C.RESET}").strip()
-        picked = parse_exclude(answer, len(current))
-        if not picked:
-            warn(T("nothing_removed"))
-            pause()
-            return False
-        removed = [current[i - 1] for i in sorted(picked)]
-        saved = save_keep_list(keep - set(removed))
-        if not saved:
-            warn(T("write_failed", path=str(KEEP_FILE)))
-        else:
-            ok(T("removed_keep", n=len(removed)))
-        log_event(f"KEEP LIST REMOVE {','.join(removed)}")
-        pause()
-        return saved
-    elif choice == "3":
-        return create_keep_template()
-    return False
+            saved
+            continue
+        elif choice == "3":
+            create_keep_template()
+            continue
+        break
 
 
 SENSITIVE_PERMISSIONS = {
@@ -15034,99 +15222,753 @@ def appearance_menu():
             pause()
 
 
-def tools_menu():
-    def render():
-        header("Tools & profile")
-        section("Tools & profile", C.CYAN)
-        choice_row(1, T("tools_ota"))
-        choice_row(2, T("export_profile"))
-        choice_row(3, T("import_profile"))
-        choice_row(4, T("view_log"))
-        choice_row(5, T("export_report"))
-        choice_row(6, T("health"))
-        choice_row(7, T("keep_list"))
-        choice_row(8, T("undo_session"))
-        choice_row(9, T("verify_backup"))
-        choice_row("a", T("export_unknown"))
-        choice_row("b", T("permission_audit"))
-        choice_row("d", T("theme"))
-        choice_row("e", T("run_wizard"))
-        choice_row("f", T("language"), f"({LANG})")
-        choice_row("g", T("large_text"),
-                   f"({T('on') if LARGE_TEXT else T('off')})")
-        choice_row("h", T("result_card"))
-        choice_row("i", T("animations"),
-                   f"({T('on') if ANIM_PREF else T('off')})")
-        choice_row("j", T("appearance"),
-                   f"({T('mascot_' + MASCOT_STYLE)})")
+CHANGELOG_ID_B64 = (
+    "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"
+)
+CHANGELOG_EN_B64 = (
+    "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"
+)
+
+
+def changelog_menu():
+    while True:
+        header("Changelog")
+        section("Changelog", C.CYAN)
+        choice_row(1, "Bahasa Indonesia", "v1.0 - v1.7", note_below=True)
+        choice_row(2, "English", "v1.0 - v1.7", note_below=True)
         choice_row(0, T("back"), color=C.RED)
-    render()
-    choice = menu_prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} ", render).strip()
-    if choice.lower() == "f":
-        language_menu()
-        return
-    if choice.lower() == "g":
-        large_text_menu()
-        return
-    if choice.lower() == "i":
-        animations_menu()
-        return
-    if choice.lower() == "j":
-        appearance_menu()
-        return
-    if choice.lower() in ("0", "q", ""):
-        return
-    if choice.lower() == "d":
-        theme_menu()
-        return
-    if choice.lower() == "e":
-        setup_wizard()
-        return
-    if choice.lower() == "h":
-        show_result_card(pause_after=True)
-        return
-    if choice not in ("1", "2", "3", "4", "5", "6", "7", "8", "9") and choice.lower() not in ("a", "b"):
-        warn(T("invalid"))
+        choice = prompt(
+            f"{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} "
+        ).strip()
+        if choice not in ("1", "2"):
+            break
+        import base64 as _b64
+        import zlib as _zlib
+        raw = CHANGELOG_ID_B64 if choice == "1" else CHANGELOG_EN_B64
+        text = _zlib.decompress(_b64.b64decode(raw)).decode("utf-8")
+        refresh_width()
+        width = max(32, WIDTH - 2)
+        merged = []
+        for raw_line in text.splitlines():
+            s = raw_line.strip()
+            plain = (s and not s.startswith(("•", "━"))
+                     and not (s[0].isdigit() and ". " in s[:4])
+                     and not s.startswith(("ANDROID DEBLOATER", "v1.", "📖",
+                                           "📊", "🚀", "📱", "✨", "🌍",
+                                           "🎨", "📦", "👑", "💀", "📚",
+                                           "🛡️", "🏷️", "🎛️", "🌈", "🗂️",
+                                           "🗑️", "♻️", "🔁", "🔀", "🔍",
+                                           "🛠️", "🗺️", "💫", "🐱", "🖼️",
+                                           "🧰"))
+                     and not s.isupper())
+            prev = merged[-1].strip() if merged else ""
+            prev_plain = (prev and not prev.startswith(
+                ("•", "━", "ANDROID DEBLOATER", "v1.", "📖", "📊", "🚀",
+                 "📱", "✨", "🌍", "🎨", "📦", "👑", "💀", "📚", "🛡️",
+                 "🏷️", "🎛️", "🌈", "🗂️", "🗑️", "♻️", "🔁", "🔀", "🔍",
+                 "🛠️", "🗺️", "💫", "🐱", "🖼️", "🧰"))
+                and not prev.isupper())
+            if plain and prev_plain:
+                merged[-1] = merged[-1].rstrip() + " " + s
+            else:
+                merged.append(raw_line)
+        rendered = []
+        for line in merged:
+            stripped = line.strip()
+            if not stripped:
+                if rendered and rendered[-1]:
+                    rendered.append("")
+                continue
+            if set(stripped) == {"━"}:
+                rendered.append(
+                    f"{C.BOLD}{gradient('━' * width)}{C.RESET}")
+                continue
+            if stripped.startswith("•"):
+                body = stripped[1:].strip()
+                chunks = _wrap_text(body, width - 4)
+                for i, chunk in enumerate(chunks):
+                    mark = f"{C.CYAN}•{C.RESET}" if i == 0 else " "
+                    rendered.append(f" {mark} {C.WHITE}{chunk}{C.RESET}")
+                continue
+            if stripped[0].isdigit() and ". " in stripped[:4]:
+                body = stripped.split(". ", 1)[1]
+                chunks = _wrap_text(body, width - 6)
+                for i, chunk in enumerate(chunks):
+                    mark = (f"{C.CYAN}{stripped.split('.')[0]}.{C.RESET}"
+                            if i == 0 else "  ")
+                    rendered.append(f" {mark} {C.WHITE}{chunk}{C.RESET}")
+                continue
+            is_heading = (
+                stripped.startswith(("ANDROID DEBLOATER", "v1.", "📖", "📊",
+                                     "🚀", "📱", "✨", "🌍", "🎨", "📦",
+                                     "👑", "💀", "📚", "🛡️", "🏷️", "🎛️",
+                                     "🌈", "🗂️", "🗑️", "♻️", "🔁", "🔀",
+                                     "🔍", "🛠️", "🗺️", "💫", "🐱", "🖼️",
+                                     "🧰", "🌍"))
+                or stripped.isupper())
+            for chunk in _wrap_text(stripped, width - 2):
+                if is_heading:
+                    rendered.append(
+                        f" {C.BOLD}{gradient(chunk)}{C.RESET}")
+                else:
+                    rendered.append(f" {C.GRAY}{chunk}{C.RESET}")
+        per_page = 22
+        total = (len(rendered) + per_page - 1) // per_page
+        for page in range(total):
+            print()
+            for line in rendered[page * per_page:(page + 1) * per_page]:
+                print(line)
+            print(f"{C.GRAY}{'─' * width}{C.RESET}")
+            if page + 1 < total:
+                answer = prompt(
+                    f"{C.CYAN}>>{C.RESET} ( {page + 1}/{total} ) "
+                    f"Enter = lanjut, q = selesai: ").strip().lower()
+                if answer == "q":
+                    break
         pause()
-        return
-    if not check_rish():
-        pause()
-        return
-    if choice == "1":
-        check_reenabled()
-    elif choice == "2":
-        export_profile()
-    elif choice == "3":
-        import_profile()
-    elif choice == "4":
-        section("Log", C.BLUE)
-        try:
-            for line in LOG_FILE.read_text(errors="replace").splitlines()[-40:]:
-                list_row(f"  {C.GRAY}{line}{C.RESET}")
-        except Exception:
-            dim(T("no_log"))
-        pause()
-    elif choice == "5":
-        export_report()
-    elif choice == "6":
-        health_check()
-        pause()
-    elif choice == "7":
-        keep_list_menu()
-    elif choice == "8":
-        undo_last_session()
-    elif choice == "9":
-        verify_backup()
-    elif choice.lower() == "a":
-        export_unknown_system_apps()
-    elif choice.lower() == "b":
-        permission_audit()
-    elif choice.lower() == "d":
-        theme_menu()
-    elif choice.lower() == "e":
-        setup_wizard()
-    elif choice.lower() == "h":
-        show_result_card(pause_after=True)
+        continue
+
+
+def tools_menu():
+    while True:
+        def render():
+            header("Tools & profile")
+            section("Tools & profile", C.CYAN)
+            choice_row(1, T("tools_ota"))
+            choice_row(2, T("export_profile"))
+            choice_row(3, T("import_profile"))
+            choice_row(4, T("view_log"))
+            choice_row(5, T("export_report"))
+            choice_row(6, T("health"))
+            choice_row(7, T("keep_list"))
+            choice_row(8, T("undo_session"))
+            choice_row(9, T("verify_backup"))
+            choice_row("a", T("export_unknown"))
+            choice_row("b", T("permission_audit"))
+            choice_row("d", T("theme"))
+            choice_row("e", T("run_wizard"))
+            choice_row("f", T("language"), f"({LANG})")
+            choice_row("g", T("large_text"),
+                       f"({T('on') if LARGE_TEXT else T('off')})")
+            choice_row("h", T("result_card"))
+            choice_row("i", T("animations"),
+                       f"({T('on') if ANIM_PREF else T('off')})")
+            choice_row("j", T("appearance"),
+                       f"({T('mascot_' + MASCOT_STYLE)})")
+            choice_row("k", "Changelog", "(ID / EN)")
+            choice_row(0, T("back"), color=C.RED)
+        render()
+        choice = menu_prompt(f"\n{C.CYAN}>>{C.RESET} {C.BOLD}{T('select_option')}{C.RESET} ", render).strip()
+        if choice.lower() == "f":
+            language_menu()
+            continue
+        if choice.lower() == "g":
+            large_text_menu()
+            continue
+        if choice.lower() == "i":
+            animations_menu()
+            continue
+        if choice.lower() == "j":
+            appearance_menu()
+            continue
+        if choice.lower() == "k":
+            changelog_menu()
+            continue
+        if choice.lower() in ("0", "q", ""):
+            break
+        if choice.lower() == "d":
+            theme_menu()
+            continue
+        if choice.lower() == "e":
+            setup_wizard()
+            continue
+        if choice.lower() == "h":
+            show_result_card(pause_after=True)
+            continue
+        if choice not in ("1", "2", "3", "4", "5", "6", "7", "8", "9") and choice.lower() not in ("a", "b"):
+            warn(T("invalid"))
+            pause()
+            continue
+        if not check_rish():
+            pause()
+            continue
+        if choice == "1":
+            check_reenabled()
+        elif choice == "2":
+            export_profile()
+        elif choice == "3":
+            import_profile()
+        elif choice == "4":
+            section("Log", C.BLUE)
+            try:
+                for line in LOG_FILE.read_text(errors="replace").splitlines()[-40:]:
+                    list_row(f"  {C.GRAY}{line}{C.RESET}")
+            except Exception:
+                dim(T("no_log"))
+            pause()
+        elif choice == "5":
+            export_report()
+        elif choice == "6":
+            health_check()
+            pause()
+        elif choice == "7":
+            keep_list_menu()
+        elif choice == "8":
+            undo_last_session()
+        elif choice == "9":
+            verify_backup()
+        elif choice.lower() == "a":
+            export_unknown_system_apps()
+        elif choice.lower() == "b":
+            permission_audit()
+        elif choice.lower() == "d":
+            theme_menu()
+        elif choice.lower() == "e":
+            setup_wizard()
+        elif choice.lower() == "h":
+            show_result_card(pause_after=True)
 
 
 def list_disabled():

@@ -51,7 +51,9 @@ Setiap aplikasi diberi label: `[uninstall + delete data]` untuk aplikasi non-sis
 - **Menu X Hapus Permanen (khusus Root)** — hapus file APK sistem daftar SAFE/CAUTION, dibackup dulu ke `/sdcard/Debloater/permanent-backup/`, plus **Pasang Ulang dari Backup** sebagai aplikasi biasa atau aplikasi sistem
 - **Menu R Reboot 5 mode** — Soft Reboot, Reboot Perangkat, Recovery, Fastboot, Bootloader (Samsung otomatis jadi Download Mode untuk Odin)
 - **5 bahasa** — Indonesia, English, 한국어, 日本語, 中文, semua menu mengikuti bahasa yang dipilih
-- **75 tema**, maskot lucu, animasi, result card, health check, permission audit, dan banyak lagi
+- **75 tema**, 20 gaya maskot (kucing, burung hantu, penguin Linux, hacker, terminal, dan lainnya), animasi, result card, health check, permission audit
+- **Menu Changelog** di Tools dengan opsi bahasa Indonesia dan Inggris, bisa dibaca langsung di dalam script tanpa internet
+- Navigasi menu rapi: selesai menjalankan fitur kembali ke menu fitur itu, 0/q naik satu tingkat
 
 ## 🚀 Cara Install & Jalankan
 

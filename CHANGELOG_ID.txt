@@ -410,6 +410,9 @@ dan membuka menu hapus permanen.
 • Menu X dan menu R sepenuhnya mengikuti bahasa yang dipilih di kelima bahasa: Indonesia, Inggris, Korea, Jepang, dan Mandarin Sederhana
 • Label, petunjuk, peringatan, jumlah, dan hasil diterjemahkan; pill catatan duduk rapi di bawah tiap label, sejajar dengan cara yang sama
 • Kata konfirmasi hapus permanen juga mengikuti bahasa: HAPUS PERMANEN dalam bahasa Indonesia, DELETE PERMANENT dalam bahasa lainnya
+• Gaya maskot bertambah dari 3 menjadi 20: kucing, kelinci, robot, burung hantu, serigala, naga, panda, hantu, tengkorak, penguin, alien, ninja, bug, hacker, terminal, rubah, kodok, beruang, gurita, dan roket, masing-masing 5 ekspresi dan nama di 5 bahasa; chip nomor menu disejajarkan sama lebar
+• Menu Changelog baru di Tools (menu k) dengan opsi bahasa Indonesia dan Inggris, bisa dibaca halaman demi halaman di dalam script, teks mengikuti lebar terminal dengan judul gradien dan bullet sejajar
+• Navigasi menu diperbaiki di semua menu: selesai menjalankan fitur kembali ke menu fitur itu sendiri (Tools, menu X, menu R, Changelog, Kategori, Preset, Restore, Keep List), dan 0/q naik satu tingkat, tidak lagi langsung loncat ke menu utama
 
 ━━━━━━━━━━━━━━━━━━━━
 📚 DETAIL REFERENSI (saat ini)
