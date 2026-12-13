@@ -383,6 +383,7 @@ unlocks the permanent-delete menu.
 ━━━━━━━━━━━━━━━━━━━━
 
 🗑️ Permanent delete menu (menu X, Root Mode only)
+• Menu X: read-only EROFS partitions are now handled with a KernelSU/Magisk module whiteout overlay plus bind mount, and Reinstall removes that overlay again
 • Menu X Permanent Delete is shown in the main menu only when Devices Root is active; the last-opened marker now also records menu X
 • Permanently delete the SAFE list (recommended) or the CAUTION list (features may stop): the system APK files themselves are removed, not just disabled
 • APKs are backed up first to /sdcard/Debloater/permanent-backup/ before anything is deleted, one folder per package, split APKs included
