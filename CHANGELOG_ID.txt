@@ -370,7 +370,7 @@ dan membuka menu hapus permanen.
 • Root Mode ditambahkan: script yang sama sekarang berjalan di perangkat root dan perangkat non-root
 • Deteksi backend otomatis: root dicoba dulu lewat su (uid=0), dan kalau tidak ada root ia beralih ke Shizuku (rish) secara otomatis
 • Deteksi di-cache, jadi popup izin Magisk / KernelSU / APatch hanya muncul sekali per run; ketuk Grant/Allow untuk Termux saat run pertama
-• Dashboard menampilkan mode aktif: di Root Mode labelnya berbunyi Mode dengan ( Devices Root (uid=0) ), di mode non-root tetap Shizuku
+• Dashboard menampilkan mode aktif: di Root Mode labelnya berbunyi Mode dengan ( Devices Root ), di mode non-root tetap Shizuku
 • Paksa backend kapan saja: flag --root, --shizuku, atau --auto, atau variabel lingkungan DEBLOAT_MODE; flag bisa digabung dengan perintah yang ada seperti --dry-run dan --safe
 • Setiap fitur yang ada bekerja di kedua mode: scan, matikan SAFE/CAUTION, uninstall diam-diam, restore, preset, pencarian, audit izin, health check
 • Daftar kategori tidak berubah: 917 SAFE, 1.083 CAUTION, 311 BLOCKED, persis seperti v1.5

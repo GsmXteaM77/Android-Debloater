@@ -369,7 +369,7 @@ unlocks the permanent-delete menu.
 • Root Mode added: the same script now runs on rooted devices and non-rooted devices
 • Automatic backend detection: root is tried first through su (uid=0), and if there is no root it falls back to Shizuku (rish) automatically
 • Detection is cached, so the Magisk / KernelSU / APatch grant popup appears only once per run; tap Grant/Allow for Termux on first run
-• Dashboard shows the active mode: in Root Mode the label reads Mode with ( Devices Root (uid=0) ), in non-root mode it stays Shizuku
+• Dashboard shows the active mode: in Root Mode the label reads Mode with ( Devices Root ), in non-root mode it stays Shizuku
 • Force a backend anytime: --root, --shizuku, or --auto flags, or the DEBLOAT_MODE environment variable; flags combine with existing commands like --dry-run and --safe
 • Every existing feature works in both modes: scan, SAFE/CAUTION disable, silent uninstall, restore, presets, search, permission audit, health check
 • Category lists unchanged: 917 SAFE, 1,083 CAUTION, 311 BLOCKED, exactly as v1.5
