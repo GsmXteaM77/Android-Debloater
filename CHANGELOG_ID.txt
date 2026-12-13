@@ -385,6 +385,7 @@ dan membuka menu hapus permanen.
 
 🗑️ Menu hapus permanen (menu X, khusus Root Mode)
 • Pasang Ulang sebagai aplikasi sistem kini lewat overlay modul KernelSU/Magisk untuk partisi EROFS, aktif setelah reboot
+• Audit navigasi lanjutan: checklist opsi 0 kini keluar, pilihan tidak valid di scan dan pencarian kini menampilkan peringatan
 • Menu X: partisi EROFS read-only kini ditangani overlay whiteout modul KernelSU/Magisk plus bind mount, dan Pasang Ulang menghapus overlay itu lagi
 • Menu X Hapus Permanen tampil di menu utama hanya saat Devices Root aktif; penanda terakhir dibuka kini juga mencatat menu X
 • Hapus permanen daftar SAFE (direkomendasikan) atau daftar CAUTION (fitur bisa berhenti): file APK sistemnya sendiri yang dihapus, bukan hanya dinonaktifkan

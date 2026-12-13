@@ -384,6 +384,7 @@ unlocks the permanent-delete menu.
 
 🗑️ Permanent delete menu (menu X, Root Mode only)
 • Reinstall as system app now uses a KernelSU/Magisk module overlay for EROFS partitions, active after reboot
+• Follow-up navigation audit: checklist option 0 now exits, invalid choices in scan and search now show a warning
 • Menu X: read-only EROFS partitions are now handled with a KernelSU/Magisk module whiteout overlay plus bind mount, and Reinstall removes that overlay again
 • Menu X Permanent Delete is shown in the main menu only when Devices Root is active; the last-opened marker now also records menu X
 • Permanently delete the SAFE list (recommended) or the CAUTION list (features may stop): the system APK files themselves are removed, not just disabled
