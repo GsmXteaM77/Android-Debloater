@@ -383,7 +383,7 @@ unlocks the permanent-delete menu.
 ━━━━━━━━━━━━━━━━━━━━
 
 🗑️ Permanent delete menu (menu X, Root Mode only)
-• Menu X Permanent Delete is always shown in the main menu; opening it without Devices Root active is refused with an explanation
+• Menu X Permanent Delete is shown in the main menu only when Devices Root is active; the last-opened marker now also records menu X
 • Permanently delete the SAFE list (recommended) or the CAUTION list (features may stop): the system APK files themselves are removed, not just disabled
 • APKs are backed up first to /sdcard/Debloater/permanent-backup/ before anything is deleted, one folder per package, split APKs included
 • Backup is verified per APK before deletion; if backup fails, deletion is cancelled and no destructive command runs

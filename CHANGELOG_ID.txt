@@ -384,7 +384,7 @@ dan membuka menu hapus permanen.
 ━━━━━━━━━━━━━━━━━━━━
 
 🗑️ Menu hapus permanen (menu X, khusus Root Mode)
-• Menu X Hapus Permanen selalu tampil di menu utama; membukanya tanpa Devices Root aktif ditolak dengan penjelasan
+• Menu X Hapus Permanen tampil di menu utama hanya saat Devices Root aktif; penanda terakhir dibuka kini juga mencatat menu X
 • Hapus permanen daftar SAFE (direkomendasikan) atau daftar CAUTION (fitur bisa berhenti): file APK sistemnya sendiri yang dihapus, bukan hanya dinonaktifkan
 • APK di-backup dulu ke /sdcard/Debloater/permanent-backup/ sebelum apa pun dihapus, satu folder per paket, termasuk split APK
 • Backup wajib terverifikasi per APK sebelum penghapusan; kalau backup gagal, penghapusan dibatalkan dan tidak ada perintah destruktif yang dijalankan
