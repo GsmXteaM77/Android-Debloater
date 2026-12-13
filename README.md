@@ -49,6 +49,7 @@ Setiap aplikasi diberi label: `[uninstall + delete data]` untuk aplikasi non-sis
 - **Restore lengkap** — selective restore, restore per sesi, restore point otomatis, undo sesi terakhir
 - **Preset** Light, Balanced, Aggressive, Privacy, Gaming
 - **Menu X Hapus Permanen (khusus Root)** — hapus file APK sistem daftar SAFE/CAUTION, dibackup dulu ke `/sdcard/Debloater/permanent-backup/`, plus **Pasang Ulang dari Backup** sebagai aplikasi biasa atau aplikasi sistem
+- ✅ **Menu X teruji di perangkat nyata** — Samsung SM-X115 (Galaxy Tab A9, Android 16 One UI 8, partisi EROFS, root sementara DirtyFrag + KernelSU): hapus permanen satu paket, backup terverifikasi, overlay modul KernelSU, pasang ulang aplikasi sistem, dan boot normal semuanya lulus
 - **Menu R Reboot 5 mode** — Soft Reboot, Reboot Perangkat, Recovery, Fastboot, Bootloader (Samsung otomatis jadi Download Mode untuk Odin)
 - **5 bahasa** — Indonesia, English, 한국어, 日本語, 中文, semua menu mengikuti bahasa yang dipilih
 - **75 tema**, 20 gaya maskot (kucing, burung hantu, penguin Linux, hacker, terminal, dan lainnya), animasi, result card, health check, permission audit
