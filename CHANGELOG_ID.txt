@@ -385,6 +385,7 @@ dan membuka menu hapus permanen.
 
 🗑️ Menu hapus permanen (menu X, khusus Root Mode)
 • Pasang Ulang sebagai aplikasi sistem kini lewat overlay modul KernelSU/Magisk untuk partisi EROFS, aktif setelah reboot
+• Soft Reboot diperbaiki: restart framework penuh (stop/start terlepas) menggantikan ctl.restart zygote yang bisa stuck logo di Samsung
 • Menu Hapus folder Debloater kini juga menghapus debloat-log.txt dan debloat-scan.txt dari home Termux
 • Tools menu 20: Hapus folder Debloater (/sdcard/Debloater) dengan peringatan backup permanen ikut terhapus dan konfirmasi Enter
 • Sapaan waktu diperbaiki: pagi 05-11, siang 11-15, sore 15-18, malam 18-05

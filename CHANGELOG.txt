@@ -384,6 +384,7 @@ unlocks the permanent-delete menu.
 
 🗑️ Permanent delete menu (menu X, Root Mode only)
 • Reinstall as system app now uses a KernelSU/Magisk module overlay for EROFS partitions, active after reboot
+• Soft Reboot fixed: full framework restart (detached stop/start) replaces ctl.restart zygote which could stick at logo on Samsung
 • Delete Debloater folder menu now also removes debloat-log.txt and debloat-scan.txt from Termux home
 • Tools menu 20: Delete Debloater folder (/sdcard/Debloater) with permanent-backup warning and Enter confirmation
 • Time greeting fixed: morning 05-11, afternoon 11-15, evening 15-18, night 18-05
