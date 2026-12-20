@@ -17437,6 +17437,7 @@ dan membuka menu hapus permanen.
 • v1.5: 740 aplikasi baru, bloatware ROM region, uninstall diam-diam dengan label, daftar scan lengkap, 917 SAFE, 1.083 CAUTION, 311 LOCKED, 2.311 aplikasi, 75 tema, 5 bahasa
 • v1.6: Root Mode, satu script untuk perangkat root dan non-root, deteksi backend otomatis
 • v1.7: menu hapus permanen (Root), pasang ulang dari backup, menu reboot 5 mode, sinkronisasi bahasa penuh untuk menu baru
+• v1.7 (build 20 Desember 2026): script dirilis tanpa obfuscation, source terbuka penuh; sinkronisasi bahasa tampilan penuh 5 bahasa (637 kunci sama, termasuk 431 peringatan dependensi); menu Pembaruan Sistem di Tools 21 untuk menonaktifkan aplikasi pembaruan sistem per brand (root maupun Shizuku); Hapus Folder mengecualikan debloat-disabled-backup.txt; changelog bawaan teks polos
 
 ━━━━━━━━━━━━━━━━━━━━
 🚀 v1.0: AWAL MULA (ColorOS)
@@ -17952,6 +17953,7 @@ unlocks the permanent-delete menu.
 • v1.5: 740 new apps, region ROM bloatware, silent uninstall with labels, complete scan list, 917 SAFE, 1,083 CAUTION, 311 LOCKED, 2,311 apps, 75 themes, 5 languages
 • v1.6: Root Mode, one script for rooted and non-rooted devices, automatic backend detection
 • v1.7: permanent delete menu (Root), reinstall from backup, 5-mode reboot menu, full language sync for new menus
+• v1.7 (20 December 2026 build): script released without obfuscation, fully open source; full display-language sync across 5 languages (637 matching keys, including 431 dependency warnings); System Updates menu in Tools 21 to disable system update apps per brand (root or Shizuku); Delete Folder keeps debloat-disabled-backup.txt; built-in changelog is plain text
 
 ━━━━━━━━━━━━━━━━━━━━
 🚀 v1.0: THE BEGINNING (ColorOS)

@@ -1,20 +1,3 @@
-<div align="center">
-
-```
- █████╗ ███╗   ██╗██████╗ ██████╗  ██████╗ ██╗██████╗
-██╔══██╗████╗  ██║██╔══██╗██╔══██╗██╔═══██╗██║██╔══██╗
-███████║██╔██╗ ██║██║  ██║██████╔╝██║   ██║██║██║  ██║
-██╔══██║██║╚██╗██║██║  ██║██╔══██╗██║   ██║██║██║  ██║
-██║  ██║██║ ╚████║██████╔╝██║  ██║╚██████╔╝██║██████╔╝
-╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚═╝╚═════╝
-██████╗ ███████╗██████╗ ██╗      ██████╗  █████╗ ████████╗███████╗██████╗
-██╔══██╗██╔════╝██╔══██╗██║     ██╔═══██╗██╔══██╗╚══██╔══╝██╔════╝██╔══██╗
-██║  ██║█████╗  ██████╔╝██║     ██║   ██║███████║   ██║   █████╗  ██████╔╝
-██║  ██║██╔══╝  ██╔══██╗██║     ██║   ██║██╔══██║   ██║   ██╔══╝  ██╔══██╗
-██████╔╝███████╗██████╔╝███████╗╚██████╔╝██║  ██║   ██║   ███████╗██║  ██║
-╚═════╝ ╚══════╝╚═════╝ ╚══════╝ ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝
-```
-
 # 👾 ANDROID DEBLOATER v1.7
 
 **by GsmXteaM • Termux • Root + Shizuku**
@@ -25,8 +8,6 @@
 [![Magisk](https://img.shields.io/badge/Root-Magisk_/_KernelSU_/_APatch-00B0FF?style=for-the-badge)](https://github.com/topjohnwu/Magisk)
 
 *Matikan bloatware bawaan yang tidak pernah kamu pakai, dengan aman dan bisa dikembalikan.*
-
-</div>
 
 ---
 
@@ -49,11 +30,13 @@ Setiap aplikasi diberi label: `[uninstall + delete data]` untuk aplikasi non-sis
 - **Restore lengkap** — selective restore, restore per sesi, restore point otomatis, undo sesi terakhir
 - **Preset** Light, Balanced, Aggressive, Privacy, Gaming
 - **Menu X Hapus Permanen (khusus Root)** — hapus file APK sistem daftar SAFE/CAUTION, dibackup dulu ke `/sdcard/Debloater/permanent-backup/`, plus **Pasang Ulang dari Backup** sebagai aplikasi biasa atau aplikasi sistem
-- ✅ **Menu X teruji di perangkat nyata** — Samsung SM-X115 (Galaxy Tab A9, Android 16 One UI 8, partisi EROFS, root sementara DirtyFrag + KernelSU): hapus permanen satu paket, backup terverifikasi, overlay modul KernelSU, pasang ulang aplikasi sistem, dan boot normal semuanya lulus
+- ✅ **Menu X teruji di perangkat nyata** — Samsung SM-X115 (Galaxy Tab A9, Android 16 One UI 8, partisi EROFS, root sementara DirtyFrag + KernelSU)
 - **Menu R Reboot 5 mode** — Soft Reboot, Reboot Perangkat, Recovery, Fastboot, Bootloader (Samsung otomatis jadi Download Mode untuk Odin)
-- **5 bahasa** — Indonesia, English, 한국어, 日本語, 中文, semua menu mengikuti bahasa yang dipilih
-- **75 tema**, 20 gaya maskot (kucing, burung hantu, penguin Linux, hacker, terminal, dan lainnya), animasi, result card, health check, permission audit
+- **Menu Pembaruan Sistem (Tools 21)** — nonaktifkan aplikasi pembaruan sistem per brand, root maupun Shizuku/no-root, dengan konfirmasi dan catatan backup; bisa diaktifkan kembali
+- **5 bahasa** — Indonesia, English, 한국어, 日本語, 中文, semua teks tampilan mengikuti bahasa yang dipilih (637 kunci sinkron di semua bahasa)
+- **75 tema**, 20 gaya maskot, animasi, result card, health check, permission audit
 - **Menu Changelog** di Tools dengan opsi bahasa Indonesia dan Inggris, bisa dibaca langsung di dalam script tanpa internet
+- **Hapus Folder** membersihkan folder Debloater tetapi mengecualikan `debloat-disabled-backup.txt`
 - Navigasi menu rapi: selesai menjalankan fitur kembali ke menu fitur itu, 0/q naik satu tingkat
 
 ## 🚀 Cara Install & Jalankan
@@ -67,7 +50,7 @@ cd Android-Debloater
 python Android-Debloater.py
 ```
 
-Script `Android-Debloater.py` dirilis dalam versi obfuscated (isi dikaburkan).
+Script `Android-Debloater.py` dirilis **tanpa obfuscation** — source terbuka penuh, silakan dibaca dan diaudit.
 
 - **Non-root:** pasang dan jalankan [Shizuku](https://github.com/RikkaApps/Shizuku) dulu, script akan memandu setup-nya otomatis.
 - **Root:** saat pertama jalan akan muncul popup izin Magisk/KernelSU/APatch untuk Termux, tap **Grant/Allow**. Popup hanya muncul sekali per run.
@@ -86,10 +69,6 @@ Riwayat lengkap dari v1.0 sampai v1.7 ada di [CHANGELOG_ID.txt](CHANGELOG_ID.txt
 
 ---
 
-<div align="center">
-
 *Bongkar untuk memahami, bukan untuk merusak. Be ethical hacking, not a criminal.*
 
 **☆ GsmXteaM ☆**
-
-</div>

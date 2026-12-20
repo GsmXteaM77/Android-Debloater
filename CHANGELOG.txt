@@ -27,6 +27,7 @@ unlocks the permanent-delete menu.
 • v1.5: 740 new apps, region ROM bloatware, silent uninstall with labels, complete scan list, 917 SAFE, 1,083 CAUTION, 311 LOCKED, 2,311 apps, 75 themes, 5 languages
 • v1.6: Root Mode, one script for rooted and non-rooted devices, automatic backend detection
 • v1.7: permanent delete menu (Root), reinstall from backup, 5-mode reboot menu, full language sync for new menus
+• v1.7 (20 December 2026 build): script released without obfuscation, fully open source; full display-language sync across 5 languages (637 matching keys, including 431 dependency warnings); System Updates menu in Tools 21 to disable system update apps per brand (root or Shizuku); Delete Folder keeps debloat-disabled-backup.txt; built-in changelog is plain text
 
 ━━━━━━━━━━━━━━━━━━━━
 🚀 v1.0: THE BEGINNING (ColorOS)
